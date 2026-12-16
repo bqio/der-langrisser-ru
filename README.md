@@ -19,7 +19,7 @@
 | :---: | :---: |
 | ![Люширис во вступительной сцене](assets/screenshots/intro.png) | ![Русская клавиатура ввода имени](assets/screenshots/name-entry.png) |
 | **Подготовка к бою** | **Первый сценарий** |
-| ![Меню подготовки и карточка командира](assets/screenshots/battle-preparation.png) | ![Реплика Бальдо в первом сценарии](assets/screenshots/scenario-1.png) |
+| ![Меню подготовки и карточка командира](assets/screenshots/battle-preparation.png) | ![Элвин спрашивает Хэйна, что случилось](assets/screenshots/scenario-1.png) |
 | **Боевое меню** | |
 | ![Команды и характеристики командира в бою](assets/screenshots/battle-menu.png) | |
 

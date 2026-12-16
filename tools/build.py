@@ -14,7 +14,7 @@ from urllib.request import urlopen
 from zipfile import ZipFile
 import zlib
 
-from full_text import (encode_labels, font_widths,
+from full_text import (MAGIC_WINDOW_TILES, encode_labels, font_widths,
                        install_scripts, verify_labels, verify_scripts)
 
 
@@ -121,6 +121,20 @@ org $02b962 : lda #$8b
 org $02b96c : lda #$00
 """
     source.write_text(text, encoding="ascii")
+
+
+def localize_level_tiles(stage, rom):
+    # LV and MV share tile 07. In the Russian font it is Д, while 28
+    # supplies Р independently of the HP tiles 08/09 (ОЗ).
+    font = (stage / "resources/data/font8.bmp").read_bytes()
+    original = (ROOT / "en/graphics/font8.bmp").read_bytes()
+    if all(font[i:i + 4] == original[i:i + 4]
+           for i in range(118 + 120 * 64 + 10 * 4, len(font), 64)):
+        return
+    for offset in (0x181D4, 0x18247, 0x35B34):
+        if rom[offset:offset + 6] != b"\x0a\x00\x07\x00\xfe\xff":
+            raise ValueError(f"Unexpected level label at {offset:#x}")
+        rom[offset + 2] = 0x28
 
 
 def compact_dialogue_glyph(points):
@@ -412,10 +426,15 @@ org $5e8000""")
     source.write_text(text, encoding="ascii")
 
 
-def prepare_save_windows(stage):
+def prepare_windows(stage):
     source = stage / "resources/asm/window.asm"
     text = source.read_text(encoding="ascii")
+    outer = f"{MAGIC_WINDOW_TILES:02x}"
+    inner = f"{MAGIC_WINDOW_TILES - 2:02x}"
     for address, old, new in (
+        # Magic and summon lists: backing area, frame and text width.
+        ("039259", "0d", outer), ("03926d", "0d", outer), ("0392fb", "0b", inner),
+        ("03981e", "0d", outer), ("039832", "0d", outer), ("0398c2", "0b", inner),
         ("03ba36", "0a", "0c"), ("03ba18", "0a", "0c"),
         ("03bb53", "0d", "0a"), ("03bb5b", "06", "0c"), ("03bb47", "06", "0c"),
     ):
@@ -743,7 +762,7 @@ def main():
         run(name)
     run("dcconv")
     small_widths = write_fonts(stage)
-    prepare_save_windows(stage)
+    prepare_windows(stage)
     install_scripts(stage, TRANSLATIONS, (stage / "toolchain/custom/text12i.c").read_text())
     symbols = {c: NAME_SYMBOL_SHORT + NAME_SYMBOLS.index(c) for c in ".-"}
     encode_labels(stage, TRANSLATIONS, small_widths, symbols)
@@ -756,6 +775,7 @@ def main():
         run("xkas", f"resources/asm/{name}.asm", "build/dl.sfc")
     run("text12ins", "build/dl.sfc")
     patched = bytearray(dst.read_bytes())
+    localize_level_tiles(stage, patched)
     packed_font = (generated / "font-ru.bin").read_bytes()
     if any(baseline[font_address:font_address + len(packed_font)]):
         raise ValueError("The Russian dialogue font would overwrite existing ROM data")

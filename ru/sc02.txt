@@ -76,101 +76,101 @@
 
 для самообороны.{end}
 
-AT{skip 2}+{skip 3}1{end}
+АТ{skip 2}+{skip 3}1{end}
 
 Тяжёлый молот{end}
 
 с изогнутым бойком.{end}
 
-AT{skip 2}+{skip 3}2{end}
+АТ{skip 2}+{skip 3}2{end}
 
 Длинный тяжёлый меч{end}
 
 для одной руки.{end}
 
-AT{skip 2}+{skip 3}4{end}
+АТ{skip 2}+{skip 3}4{end}
 
 Жезл усиливает магию{end}
 
 своего владельца.{end}
 
-М.Дал.{skip 3}+{skip 3}2 M.{skip 2}AT{skip 2}+{skip 3}1{end}
+М.Дал.{skip 3}+{skip 3}2 М.{skip 2}АТ{skip 2}+{skip 3}1{end}
 
 Пылающее копьё,{end}
 
 наполненное магией.{end}
 
-AT{skip 2}+{skip 3}6{end}
+АТ{skip 2}+{skip 3}6{end}
 
 Окровавленный топор{end}
 
 с древним проклятием.{end}
 
-AT{skip 2}+{skip 3}8 DF{skip 2}-{skip 3}3{end}
+АТ{skip 2}+{skip 3}8 ЗЩ{skip 2}-{skip 3}3{end}
 
 Меч, которым древний герой{end}
 
 сразил дракона.{end}
 
-AT{skip 2}+{skip 3}7{end}
+АТ{skip 2}+{skip 3}7{end}
 
 Священный клинок короля{end}
 
 Зигхарта из Эльтлида.{end}
 
-AT{skip 2}+{skip 3}3 DF{skip 2}+{skip 3}1{end}
+АТ{skip 2}+{skip 3}3 ЗЩ{skip 2}+{skip 3}1{end}
 
 Благословлён священной{end}
 
 силой Люширис.{end}
 
-AT{skip 2}+{skip 3}9 DF{skip 2}+{skip 3}2 A{skip 2}+{skip 3}3 D{skip 2}+{skip 3}1{end}
+АТ{skip 2}+{skip 3}9 ЗЩ{skip 2}+{skip 3}2 А{skip 2}+{skip 3}3 З{skip 2}+{skip 3}1{end}
 
 Гантель для силачей.{end}
 
 Может, она зачарована?{end}
 
-AT{skip 2}+{skip 3}1 MV{skip 2}+{skip 3}1 Призыв Аники{end}
+АТ{skip 2}+{skip 3}1 ОД{skip 2}+{skip 3}1 Призыв Аники{end}
 
 На рукояти пегас и звезда.{end}
 
 Удваивает получаемый опыт.{end}
 
-AT{skip 2}-{skip 3}4 DF{skip 2}-{skip 3}3 A{skip 2}-{skip 3}2 EXP{skip 2}*{skip 3}2{end}
+АТ{skip 2}-{skip 3}4 ЗЩ{skip 2}-{skip 3}3 А{skip 2}-{skip 3}2 EXP{skip 2}*{skip 3}2{end}
 
 Сияющий кристалл{end}
 
 таит магическую силу.{end}
 
-MP{skip 2}*{skip 3}2 М.Дал.{skip 3}+{skip 3}3{end}
+ОМ{skip 2}*{skip 3}2 М.Дал.{skip 3}+{skip 3}3{end}
 
 Светлый жезл пробуждает{end}
 
 силу Лангриссера.{end}
 
-М.Дал.{skip 3}+{skip 3}2 M.{skip 2}AT{skip 2}+{skip 3}1 M.{skip 2}DF{skip 3}+{skip 3}30{end}
+М.Дал.{skip 3}+{skip 3}2 М.{skip 2}АТ{skip 2}+{skip 3}1 М.{skip 2}ЗЩ{skip 3}+{skip 3}30{end}
 
 Светлый жезл пробуждает{end}
 
 силу Лангриссера.{end}
 
-М.Дал.{skip 3}+{skip 3}2 M.{skip 2}AT{skip 2}+{skip 3}1 M.{skip 2}DF{skip 3}+{skip 3}30{end}
+М.Дал.{skip 3}+{skip 3}2 М.{skip 2}АТ{skip 2}+{skip 3}1 М.{skip 2}ЗЩ{skip 3}+{skip 3}30{end}
 
 Тёмный жезл пробуждает{end}
 
 силу Альхазарда.{end}
 
-М.Дал.{skip 3}+{skip 3}2 M.{skip 2}AT{skip 2}+{skip 3}2 M.{skip 2}DF{skip 3}+{skip 3}10{end}
+М.Дал.{skip 3}+{skip 3}2 М.{skip 2}АТ{skip 2}+{skip 3}2 М.{skip 2}ЗЩ{skip 3}+{skip 3}10{end}
 
 Лук из отборного тиса.{end}
 
-AT{skip 2}-{skip 3}2 MV{skip 2}-{skip 3}2{end}
+АТ{skip 2}-{skip 3}2 ОД{skip 2}-{skip 3}2{end}
 
 Дальность 1{skip 2}-{skip 2}3{end}
 
 Мощный механический арбалет.{end}
 
-AT{skip 2}-{skip 3}4 MV{skip 2}-{skip 3}3{end}
+АТ{skip 2}-{skip 3}4 ОД{skip 2}-{skip 3}3{end}
 
 Дальность 1{skip 2}-{skip 2}6{end}
 
@@ -178,103 +178,103 @@ AT{skip 2}-{skip 3}4 MV{skip 2}-{skip 3}3{end}
 
 силой Хаоса.{end}
 
-AT{skip 2}+{skip 3}12 DF{skip 2}+{skip 3}1 A{skip 2}+{skip 3}3 D{skip 2}+{skip 3}1{end}
+АТ{skip 2}+{skip 3}12 ЗЩ{skip 2}+{skip 3}1 А{skip 2}+{skip 3}3 З{skip 2}+{skip 3}1{end}
 
 Тёмный меч, наделённый{end}
 
 силой Хаоса.{end}
 
-AT{skip 2}+{skip 3}12 DF{skip 2}+{skip 3}1 A{skip 2}+{skip 3}3 D{skip 2}+{skip 3}1{end}
+АТ{skip 2}+{skip 3}12 ЗЩ{skip 2}+{skip 3}1 А{skip 2}+{skip 3}3 З{skip 2}+{skip 3}1{end}
 
 Щит с ликами древних богов.{end}
 
 Может, он зачарован?{end}
 
-DF{skip 2}+{skip 3}3 D{skip 2}+{skip 3}1 Призыв Слейпнир{end}
+ЗЩ{skip 2}+{skip 3}3 З{skip 2}+{skip 3}1 Призыв Слейпнир{end}
 
 Деревянный щит с{end}
 
 железными накладками.{end}
 
-DF{skip 2}+{skip 3}1{end}
+ЗЩ{skip 2}+{skip 3}1{end}
 
 Тяжёлый щит с обшивкой{end}
 
 из железных пластин.{end}
 
-DF{skip 2}+{skip 3}2{end}
+ЗЩ{skip 2}+{skip 3}2{end}
 
 Доспех, сплетённый{end}
 
 из металлических колец.{end}
 
-DF{skip 2}+{skip 3}3{end}
+ЗЩ{skip 2}+{skip 3}3{end}
 
 Тяжёлые прочные пластины{end}
 
 закрывают весь торс.{end}
 
-DF{skip 2}+{skip 3}4{end}
+ЗЩ{skip 2}+{skip 3}4{end}
 
 Говорят, он упал с неба.{end}
 
 Кто же его выковал?{end}
 
-AT{skip 2}+{skip 3}10 DF{skip 2}+{skip 3}10{end}
+АТ{skip 2}+{skip 3}10 ЗЩ{skip 2}+{skip 3}10{end}
 
 Плотная ткань защищает{end}
 
 от непогоды.{end}
 
-DF{skip 2}+{skip 3}1 M.DF{skip 2}+{skip 3}10{end}
+ЗЩ{skip 2}+{skip 3}1 М.ЗЩ{skip 2}+{skip 3}10{end}
 
 Лёгкий и прочный доспех{end}
 
 из драконьей чешуи.{end}
 
-DF{skip 2}+{skip 3}4{end}
+ЗЩ{skip 2}+{skip 3}4{end}
 
 Мантия, зачарованная{end}
 
 таинственной силой.{end}
 
-DF{skip 2}+{skip 3}2 M.DF{skip 2}+{skip 3}20{end}
+ЗЩ{skip 2}+{skip 3}2 М.ЗЩ{skip 2}+{skip 3}20{end}
 
 В этом талисмане заключена{end}
 
 сила самой природы.{end}
 
-M.DF{skip 2}+{skip 3}15 и отрядам{end}
+М.ЗЩ{skip 2}+{skip 3}15 и отрядам{end}
 
 Блестящий крест, освящённый{end}
 
 молитвами святых.{end}
 
-D{skip 2}+{skip 3}2 M.DF{skip 2}+{skip 3}20{end}
+З{skip 2}+{skip 3}2 М.ЗЩ{skip 2}+{skip 3}20{end}
 
 Ожерелье из светящегося{end}
 
 магического камня.{end}
 
-Зона{skip 2}+{skip 3}2 D{skip 2}+{skip 3}3{end}
+Зона{skip 2}+{skip 3}2 З{skip 2}+{skip 3}3{end}
 
 В этих сапогах можно{end}
 
 бежать быстрее ветра.{end}
 
-MV{skip 2}+{skip 3}2 и отрядам{end}
+ОД{skip 2}+{skip 3}2 и отрядам{end}
 
 Красивая корона{end}
 
 с таинственной силой.{end}
 
-A{skip 2}+{skip 3}3 D{skip 2}+{skip 3}2 Зона{skip 2}+{skip 3}2{end}
+А{skip 2}+{skip 3}3 З{skip 2}+{skip 3}2 Зона{skip 2}+{skip 3}2{end}
 
 Эта цепь сковала Фенрира.{end}
 
 Может, она зачарована?{end}
 
-DF{skip 2}+{skip 3}1 M.DF{skip 2}+{skip 3}10 Призыв Фенрир{end}
+ЗЩ{skip 2}+{skip 3}1 М.ЗЩ{skip 2}+{skip 3}10 Призыв Фенрир{end}
 
 Древний камень с надписью:{end}
 

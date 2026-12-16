@@ -5,6 +5,10 @@ import struct
 
 
 SAVE_CAPTIONS = {1, 88}
+# Both lists reserve one tile per border, 10px for the cursor and 2px of padding.
+MAGIC_WINDOW_TILES = 18
+MAGIC_LABEL_WIDTH = (MAGIC_WINDOW_TILES - 2) * 8 - 12
+MAGIC_LABELS = set(range(16, 48)) | set(range(90, 100))
 
 TAG = re.compile(r"\{[^}]+\}")
 TOKEN = re.compile(r"\{[^}]+\}|[^\s{}]+| +")
@@ -91,7 +95,7 @@ def fit_script(text, fonts, limit, keep_rows):
 def window_rows(script, entry):
     if script == 86 and 6 <= entry < 86 and (entry - 6) % 4 != 0:
         return 1
-    if script == 0 and entry in SAVE_CAPTIONS:
+    if script == 0 and (entry in SAVE_CAPTIONS or entry in MAGIC_LABELS):
         return 1
     if script in {86, 87}:
         return 3
@@ -117,7 +121,8 @@ def install_scripts(stage, translations, c_source):
             raise ValueError(f"{source.name}: the translation has the wrong number of entries")
         shaped = []
         for index, (english, russian) in enumerate(zip(original[:-1], translated[:-1], strict=True)):
-            if english.strip() == russian.strip():
+            magic_label = n == 0 and index in MAGIC_LABELS
+            if not magic_label and english.strip() == russian.strip():
                 shaped.append(english.lstrip("\n") + "{end}")
                 continue
             if n == 3 and index == 0 and "{03}" not in russian:
@@ -138,6 +143,10 @@ def install_scripts(stage, translations, c_source):
             # Each quiz question is followed by three separate cursor rows.
             quiz_answer = n == 86 and 6 <= index < 86 and (index - 6) % 4 != 0
             limit = 152 if quiz_answer else 80 if n == 0 and index in SAVE_CAPTIONS else goal
+            if magic_label:
+                limit = MAGIC_LABEL_WIDTH
+                if len(russian.strip().splitlines()) != 1 or "{07}" in russian:
+                    raise ValueError(f"{source.name}:{index}: magic list requires a single line")
             if n in {86, 87} and not quiz_answer:
                 russian = "{06}{07}\n".join(" ".join(page.split())
                                              for page in russian.split("{06}{07}"))
