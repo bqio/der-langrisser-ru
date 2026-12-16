@@ -1,0 +1,6 @@
+/roms/
+/upstream/
+/build/
+/tools/mesen/
+/tools/mesen.zip
+__pycache__/

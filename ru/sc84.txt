@@ -1,0 +1,321 @@
+{font1}Солдат против копейщика
+{font0}Солдаты универсальны.
+Сильны против копейщиков,
+слабы против кавалерии.{end}
+
+{font1}Копейщик против кавалерии
+{font0}У копейщиков высокая защита.
+Сильны против кавалерии,
+слабы против солдат.{end}
+
+{font1}Драгун против солдата
+{font0}Драгуны быстры и сильны,
+но плохо защищены.
+Слабы против копейщиков.{end}
+
+{font1}Лучник против летуна
+{font0}Лучники бьют издалека,
+но плохо защищены.
+Сильны против летунов.{end}
+
+{font1}Летун против разбойника
+{font0}Летуны атакуют с воздуха.
+Уязвимы для лучников.{end}
+
+{font1}Моряк против копейщика
+{font0}Моряки быстры в воде.
+В воде их защита выше.
+По свойствам близки к солдатам.{end}
+
+{font1}Монах против нежити
+{font0}Монахи сильны против слизней,
+призраков и другой нежити.
+По свойствам близки к солдатам.{end}
+
+Ха-ха-ха...
+Так вот он, легендарный
+тёмный меч Альхазард.{end}
+
+По легенде, этот меч дарует
+безграничную силу...{06}{07}
+Меч, дай мне свою силу!
+Силу покорить этот континент...
+Нет, весь мир!{end}
+
+Вдали от проклятой Вельзерии,
+над землями Йелесса,
+взошла багровая звезда.
+Она предвещала приход завоевателя.{end}
+
+Он станет императором.
+Вместе со своими рыцарями
+он покорит эти земли.
+Никто не сможет его остановить.{end}
+
+С возвращением тёмного меча
+в землях востока
+пробудится древнее зло.{end}
+
+Глубоко под выжженной землёй
+на востоке дремлет
+могущественный демон.
+Дремлет... пока что.{end}
+
+Когда император поднимет
+меч демонов над короной,
+Эль-Саллия вновь погрузится
+в древнюю тьму.{end}
+
+{end}
+
+{skip 8}Армии императора пройдут{end}
+
+{skip 8}по континенту, оставляя за собой{end}
+
+{skip 8}выжженные земли и груды тел,{end}
+
+{skip 8}словно жертвы мстительному богу...{end}
+
+{end}
+
+{end}
+
+{skip 8}Император и сам не поймёт,{end}
+
+{skip 8}что разорение, посеянное войной,{end}
+
+{skip 8}даёт силу спящей древней тьме.{end}
+
+{skip 8}Она ждёт дня, когда воцарится Хаос.{end}
+
+{end}
+
+{skip 8}Альхазард, древняя гордость тьмы,{end}
+
+{skip 8}посеет ужас среди людей{end}
+
+{skip 8}и обескровит эти земли...{end}
+
+{skip 8}У этого меча лишь одна цель:{end}
+
+{skip 8}оставить после себя пустошь...{end}
+
+{end}
+
+{skip 8}Во власти зла человечество{end}
+
+{skip 8}задохнётся в древней тьме...{end}
+
+{skip 8}Спасти мир может лишь{end}
+
+{skip 8}мощь Эльтлида, меч Лангриссер.{end}
+
+{skip 8}Тот, кого благословит Свет,{end}
+
+{skip 8}понесёт надежду всех людей.{end}
+
+{end}
+
+{skip 24}{font5}O{font1}riginal {font5}J{font1}apanese {font5}C{font1}redits{end}
+
+{end}
+
+{skip 26}{font4}--{font0} {font4}E{font0}xecutive {font4}P{font0}roducer {font4}--{end}
+
+{skip 55}Mitsuo Shibutani{end}
+
+{end}
+
+{end}
+
+{skip 30}{font4}--{font0} {font4}M{font0}ain {font4}P{font0}rogrammer {font4}--{end}
+
+{skip 56}Kazuhisa Mitani{end}
+
+{end}
+
+{skip 34}{font4}--{font0} {font4}S{font0}ub {font4}P{font0}rogrammer {font4}--{end}
+
+{skip 53}Kouichi Fujiwara{end}
+
+{end}
+
+{skip 18}{font4}--{font0} {font4}P{font0}lanning and {font4}S{font0}cenario {font4}--{end}
+
+{skip 64}Fuuma Yatou{end}
+
+{end}
+
+{skip 32}{font4}--{font0} {font4}P{font0}lanning {font4}S{font0}upport {font4}--{end}
+
+{skip 56}Masayuki Suzuki{end}
+
+{skip 31}{font4}--{font0} {font4}S{font0}cenario {font4}S{font0}upport {font4}--{end}
+
+{skip 65}Hiroaki Hori{end}
+
+{skip 63}Akira Hazuki{end}
+
+{end}
+
+{skip 38}{font4}--{font0} {font4}M{font0}ain {font4}G{font0}raphics {font4}--{end}
+
+{skip 54}Masayuki Suzuki{end}
+
+{end}
+
+{skip 55}{font4}--{font0} {font4}G{font0}raphics {font4}--{end}
+
+{skip 61}Shuuichi Kono{end}
+
+{skip 54}Takeyoshi Akane{end}
+
+{skip 61}Noriko Tasaki{end}
+
+{skip 56}Takahide Saitou{end}
+
+{end}
+
+{skip 35}{font4}--{font0} {font4}S{font0}ound {font4}P{font0}roducer {font4}--{end}
+
+{skip 58}Isao Mizoguchi{end}
+
+{end}
+
+{skip 15}{font4}--{font0} {font4}C{font0}omposition and {font4}C{font0}oding {font4}--{end}
+
+{skip 52}Noriyuki Iwadare{end}
+
+{end}
+
+{skip 35}{font4}--{font0} {font4}S{font0}ound {font4}O{font0}perator {font4}--{end}
+
+{skip 55}Kouji Yoshimura{end}
+
+{skip 60}Kouen Shibuya{end}
+
+{skip 57}Sanae Kasahara{end}
+
+{end}
+
+{end}
+
+{skip 28}{font4}--{font0} {font4}S{font0}ound {font4}P{font0}rogrammer {font4}--{end}
+
+{skip 57}Dougen Shibuya{end}
+
+{end}
+
+{skip 31}{font4}--{font0} {font4}C{font0}haracter {font4}D{font0}esign {font4}--{end}
+
+{skip 49}Satoshi Urushihara{end}
+
+{skip 57}{font4}--{font0} {font4}I{font0}ndustry {font4}--{end}
+
+{skip 51}Toshiyuki Komori{end}
+
+{skip 49}Kouichirou Terada{end}
+
+{end}
+
+{skip 33}{font4}--{font0} {font4}P{font0}ublic {font4}R{font0}elations {font4}--{end}
+
+{skip 62}Hiroaki Satou{end}
+
+{end}
+
+{end}
+
+{skip 28}{font4}--{font0} {font4}T{font0}echnical {font4}A{font0}dvisers {font4}--{end}
+
+{skip 50}Toshihiko Matsuda{end}
+
+{skip 50}Nobuya Takayoshi{end}
+
+{end}
+
+{end}
+
+{skip 18}{font4}--{font0} {font4}P{font0}roducer and {font4}D{font0}irector {font4}--{end}
+
+{skip 60}Shinjiro Kouda{end}
+
+{end}
+
+{skip 29}{font4}--{font0} {font4}A{font0}ssistant {font4}D{font0}irector {font4}--{end}
+
+{skip 65}Hiroaki Hori{end}
+
+{end}
+
+{skip 37}{font4}--{font0} {font4}S{font0}pecial {font4}T{font0}hanks {font4}--{end}
+
+{skip 55}Hisaya Yabusaki{end}
+
+{skip 59}Akira Ishizuka{end}
+
+{skip 68}Kou Kubota{end}
+
+{end}
+
+{end}
+
+{skip 22}{font5}E{font1}nglish {font5}T{font1}ranslation {font5}C{font1}redits{end}
+
+{end}
+
+{skip 45}{font4}--{font0} {font4}P{font0}rogramming {font4}--{end}
+
+{skip 85}byuu{end}
+
+{end}
+
+{skip 27}{font4}--{font0} {font4}E{font0}nglish {font4}T{font0}ranslation {font4}--{end}
+
+{skip 52}Derrick Sobodash{end}
+
+{skip 51}Eddie Stemkowski{end}
+
+{skip 22}Hsing "DragonMasterX" Chen{end}
+
+{skip 51}Benjamin Whitting{end}
+
+{skip 40}ElfShadow and Haruka{end}
+
+{end}
+
+{skip 13}{font4}--{font0} {font4}E{font0}diting and {font4}L{font0}ocalization {font4}--{end}
+
+{skip 41}John "MK" Grathwohl{end}
+
+{skip 52}Derrick Sobodash{end}
+
+{skip 57}Tyson Anderson{end}
+
+{skip 57}Eric H. Krieger{end}
+
+{end}
+
+{end}
+
+{skip 12}Copyright 1995 NCS/Masaya{end}
+
+{skip 12}Copyright 2016 Langrisser Team{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 52}{font4}Der Langrisser{end}
+
+{skip 29}{font5}T{font1}he {font5}A{font1}rt of {font5}S{font1}words {font5}W{font1}ar{end}
+
+{end}
+
+{skip 15}Пройдено за {03} ходов{end}
+
+{end}
