@@ -4,51 +4,20 @@ import re
 import struct
 
 
-LOCALIZED_SCRIPTS = (0, 1, 2, 83, 84, 86, 87, 88)
 SAVE_CAPTIONS = {1, 88}
 
-# Coordinates in the English build's menu atlas. Each slot is eight pixels wide.
-MENU_LABELS = (
-    (0x5D, 4, "Бой"), (0x61, 5, "Натиск"), (0x66, 5, "Защита"), (0x6B, 5, "Вручную"),
-    (0x70, 8, "Командир"), (0x78, 4, "В бой"), (0x7C, 8, "Нанять"),
-    (0x84, 7, "Оснастить"), (0x8B, 7, "Выставить"), (0x92, 5, "Готово"),
-    (0x97, 3, "Куп."), (0x9A, 3, "Прод."), (0x9D, 4, "Экип."),
-    (0xA1, 7, "Сохранить"), (0xA8, 7, "Загрузить"), (0xAF, 7, "Цели"),
-    (0xB6, 5, "Опции"), (0xBB, 7, "Конец хода"), (0xC2, 6, "Пусто"),
-    (0xC8, 6, "Сценарий"), (0xCE, 5, "Дальше"),
-    (0xD3, 8, "Скорость"), (0xDB, 7, "Оформление"),
-    (0xE2, 8, "Режим звука"), (0xEA, 5, "Бои"), (0xEF, 3, "Быст."),
-    (0xF2, 5, "Обычно"), (0xF7, 5, "Стерео"), (0x100, 6, "Моно"),
-    (0x106, 5, "Показ"), (0x10B, 3, "Проп."),
-    (0x10E, 3, "Ход"), (0x111, 9, "Ход врага"),
-    (0x11A, 9, "Итоги боя"), (0x123, 4, "Деньги"),
-    (0x127, 16, "Введите ваше имя"), (0x137, 4, "Магия"),
-    (0x13B, 4, "Ремикс"), (0x13F, 5, "Классич."),
-)
 TAG = re.compile(r"\{[^}]+\}")
 TOKEN = re.compile(r"\{[^}]+\}|[^\s{}]+| +")
 ENGINE_TAG = re.compile(r"\{(?:02|03|06|07|end|\\x[0-9a-f]{2})\}", re.I)
 ALPHABET = "".join(map(chr, range(0x410, 0x450))) + "Ёё"
 SHORT_LABELS = {
-    "Мастер меча": "Мастер меча", "Магистр рыцарей": "Рыцарь-магистр",
-    "Королевская стража": "Корол. стража", "Верховный жрец": "Верх. жрец",
-    "Повелитель драконов": "Владыка др.", "Повелитель змеев": "Владыка зм.",
+    "Королевская стража": "Корол. стража", "Королевский улан": "Корол. улан",
+    "Повелитель драконов": "Повел. драконов", "Повелитель змеев": "Владыка змеев",
     "Серебряный рыцарь": "Серебр. рыцарь", "Рыцарь единорога": "Рыц. единорога",
-    "Адская гончая": "Адск. гончая", "Летающий отряд": "Лётный отряд",
-    "Таинственный рыцарь": "Таинств. рыц.",
+    "Таинственный рыцарь": "Таинств. рыцарь", "Тёмная принцесса": "Тёмн. принцесса",
+    "Владыка вампиров": "Лорд вампиров", "Вожак динозавров": "Вожак диноз.",
+    "Костяной динозавр": "Костяной диноз.",
 }
-TRANSLITERATION = str.maketrans(
-    "abcdefghijklmnopqrstuvwxyz", "абкдефгхийклмнопкрстуввхыз")
-
-
-def russian_label(text):
-    if re.search(r"[А-Яа-яЁё]", text):
-        return text
-    text = text.lower()
-    for source, target in (("shch", "щ"), ("ch", "ч"), ("sh", "ш"), ("zh", "ж"),
-                           ("kh", "х"), ("yu", "ю"), ("ya", "я"), ("ts", "ц")):
-        text = text.replace(source, target)
-    return text.translate(TRANSLITERATION).capitalize()
 
 
 def font_widths(build, c_source):
@@ -134,10 +103,13 @@ def install_scripts(stage, translations, c_source):
     fonts = font_widths(stage / "build", c_source)
     raw_widths = c_source.split("byte line_width[] = {")[1].split("};")[0]
     widths = [int(s) for s in re.findall(r"\d+", re.sub(r"//[^\n]*", "", raw_widths))]
-    for n in LOCALIZED_SCRIPTS:
-        source = files / f"sc{n:02}.txt"
-        localized = (translations / source.name).read_text(encoding="utf-8-sig")
+    for path in sorted(translations.glob("sc[0-9][0-9].txt")):
+        n = int(path.stem[2:])
+        source = files / path.name
+        localized = path.read_text(encoding="utf-8-sig")
         reference = source.read_text(encoding="cp1251")
+        if localized == reference:
+            continue
         goal = 176 if n in {86, 87} else 166 if n == 0 else widths[n] or 192
         original = reference.split("{end}")
         translated = localized.split("{end}")
@@ -145,12 +117,24 @@ def install_scripts(stage, translations, c_source):
             raise ValueError(f"{source.name}: the translation has the wrong number of entries")
         shaped = []
         for index, (english, russian) in enumerate(zip(original[:-1], translated[:-1], strict=True)):
+            if english.strip() == russian.strip():
+                shaped.append(english.lstrip("\n") + "{end}")
+                continue
+            if n == 3 and index == 0 and "{03}" not in russian:
+                # The map already displays the number above the prologue.
+                english = english.replace("Scenario {03}", "", 1)
             if ENGINE_TAG.findall(english) != ENGINE_TAG.findall(russian):
                 raise ValueError(f"{source.name}:{index}: game control tags changed")
             if bool(TAG.sub("", english).strip()) != bool(TAG.sub("", russian).strip()):
                 raise ValueError(f"{source.name}:{index}: missing or unexpected text")
             if len(russian) > 6500:
                 raise ValueError(f"{source.name}:{index}: longer than the assembler text buffer")
+            # Preserve manual page layout in story text, including untranslated pages.
+            if 3 <= n <= 82 or n == 85 or n >= 89:
+                if n == 3 and index == 0:
+                    fit_script(russian.strip(), fonts, 184, keep_rows=True)
+                shaped.append(russian.lstrip("\n") + "{end}")
+                continue
             # Each quiz question is followed by three separate cursor rows.
             quiz_answer = n == 86 and 6 <= index < 86 and (index - 6) % 4 != 0
             limit = 152 if quiz_answer else 80 if n == 0 and index in SAVE_CAPTIONS else goal
@@ -168,37 +152,38 @@ def install_scripts(stage, translations, c_source):
                     if len(page.strip().splitlines()) > max_rows:
                         raise ValueError(f"{source.name}:{index}: more than {max_rows} rows: {page!r}")
             shaped.append(fitted)
-        source.write_bytes(("\r\n\r\n".join(s.replace("\n", "\r\n") for s in shaped)
-                            + "\r\n\r\n").encode("cp1251"))
+        # text12i consumes one newline after each page break, even before {end}.
+        output = re.sub(r"\{07\}(?!\n)", "{07}\n", "\n\n".join(shaped))
+        source.write_bytes((output + "\n\n").replace("\n", "\r\n").encode("cp1251"))
 
 
-def encode_labels(stage, translations, glyph_widths, hyphen_code):
+def encode_labels(stage, translations, glyph_widths, symbols):
     build = stage / "build"
     scripts = stage / "resources/scripts"
     widths = glyph_widths | {" ": 4}
     codes = {char: 0x50 + index for index, char in enumerate(ALPHABET)}
-    codes.update({" ": 0xAF, "-": hyphen_code})
+    codes.update({" ": 0xAF, **symbols})
     for filename, base, count in (("text8ce", 0x8200, 255), ("text8ne", 0xC200, 167)):
         source = (scripts / (filename + ".txt")).read_text().splitlines()
-        localized = (translations / (filename + ".txt")).read_text(encoding="utf-8").splitlines()
+        path = translations / (filename + ".txt")
+        if not path.exists():
+            continue
+        localized = path.read_text(encoding="utf-8-sig").splitlines()
+        english = (build / (filename + ".bin")).read_bytes().split(b"\xff")[:-1]
         if len(source) != len(localized):
             raise ValueError(f"{filename}: different number of translated entries")
         pointers = bytearray()
         content = bytearray()
-        for raw in localized + [""] * (count - len(localized)):
-            label = russian_label(SHORT_LABELS.get(raw, raw))
-            label = re.sub(r"[^А-Яа-яЁё -]", "", label)
-            label = label.strip()
-            # The battle menu copies at most 15 characters followed by the terminator.
-            while sum(widths[char] for char in label) > 80 or len(label) > 15:
-                words = label.split()
-                if len(words) > 1 and len(words[0]) > 4:
-                    label = words[0][:3] + " " + " ".join(words[1:])
-                else:
-                    label = label[:-1].rstrip()
-            if raw.strip() and not label:
-                raise ValueError(f"{filename}: unsupported label {raw!r}")
+        for original, raw, legacy in zip(source, localized, english, strict=True):
             pointers.extend(struct.pack("<H", base + len(content)))
+            if raw == original:
+                content.extend(legacy + b"\xff")
+                continue
+            label = SHORT_LABELS.get(raw, raw).strip()
+            if not label or any(c not in codes for c in label):
+                raise ValueError(f"{filename}: unsupported label {raw!r}")
+            if len(label) > 15 or sum(widths[c] for c in label) > 80:
+                raise ValueError(f"{filename}: add a shorter label for {raw!r} in SHORT_LABELS")
             content.extend(codes[char] for char in label)
             content.append(0xFF)
         if len(pointers) != count * 2 or len(content) > 0x3E00:

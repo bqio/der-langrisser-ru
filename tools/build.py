@@ -14,7 +14,7 @@ from urllib.request import urlopen
 from zipfile import ZipFile
 import zlib
 
-from full_text import (MENU_LABELS, encode_labels, fit_script, font_widths,
+from full_text import (encode_labels, font_widths,
                        install_scripts, verify_labels, verify_scripts)
 
 
@@ -25,14 +25,6 @@ SOURCE_URL = f"https://codeload.github.com/cualquiercosa327/derlangrisser/zip/{S
 REV1_MD5 = "91d62c4cb790fc2fb38b10b68616e228"
 BASELINE_MD5 = "7d696baa7535458b74e385a668785630"
 ALPHABET = "".join(map(chr, range(0x410, 0x450))) + "Ёё"
-COMMANDS = (
-    (0x40, 4, "Ход"),
-    (0x44, 5, "Атака"),
-    (0x49, 4, "Магия"),
-    (0x4D, 6, "Призыв"),
-    (0x53, 5, "Лечить"),
-    (0x58, 5, "Приказ"),
-)
 FONT_ADDRESS = 0x2E0000  # LoROM $5C:8000
 DIALOGUE_TOP_PADDING = 1
 DEFAULT_NAME = "Элвин"
@@ -83,50 +75,41 @@ def tiles(points, width, height, ink=1, outline_enabled=True):
     return result
 
 
-def write_shared_font_labels(stage):
-    path = stage / "build/m000.bin"
-    font = bytearray(path.read_bytes())
-    if font[:3] != b"\x00\x10\x08" or len(font) != 3 + 4 * 0x400:
-        raise ValueError("Unexpected layout of the shared 8x8 font")
-    labels = (
-        (range(0x30, 0x34), "Радиус", 1, None),
-        (range(0x34, 0x38), "Бонус", 1, None),
-        ((0x8A, 0x8B), "ХОД", 2, None),
-        ((0x9A, 0x9B, 0x9C, 0x8D, 0x9D, 0x8C, 0x9E, 0x9F), "СЦЕНАРИЙ", 2, 6),
-    )
-    glyphs = fixed_glyphs(ROOT / "assets/fixed-5x7.bdf", 7,
-                          "".join(label for _, label, _, _ in labels))
-    # The source Й blends the breve into the letter at this size.
-    short_i = (".#.#.", "..#..", "#...#", "#..##", "#.#.#", "##..#", "#...#")
-    glyphs["Й"] = {(x, y) for y, row in enumerate(short_i)
-                   for x, pixel in enumerate(row) if pixel == "#"}
-    for slots, label, ink, pitch in labels:
-        width = len(slots) * 8
-        points = set()
-        column = 1
-        for index, char in enumerate(label):
-            left = min(x for x, _ in glyphs[char])
-            right = max(x for x, _ in glyphs[char])
-            glyph_width = right - left + 1
-            top = 0
-            if pitch is not None:
-                column = (width - len(label) * pitch) // 2 + index * pitch
-                column += (pitch - glyph_width) // 2
-                # Leave room above the aligned capitals for the breve.
-                top = int(char != "Й")
-            points.update((column + x - left, top + y) for x, y in glyphs[char])
-            column += glyph_width + 1
-        if any(x >= width or y >= 8 for x, y in points):
-            raise ValueError(f"Shared font label exceeds its tiles: {label}")
-        bitmap = tiles(points, width, 8, ink=ink, outline_enabled=(ink == 1))
-        for index, tile in enumerate(slots):
-            # bdconv groups even and odd tiles and stores their two planes separately.
-            offset = 3 + (tile % 2) * 0x800 + (tile // 2) * 8
-            rows = bitmap[index * 16:(index + 1) * 16]
-            font[offset:offset + 8] = rows[::2]
-            font[offset + 0x400:offset + 0x408] = rows[1::2]
-    path.write_bytes(font)
+def install_graphics(stage, english, translations):
+    """Mirror the original indexed BMPs, then stage matching Russian replacements."""
+    data = stage / "resources/data"
+    english.mkdir(parents=True, exist_ok=True)
+    originals = {p.name: p for p in data.glob("*.bmp")}
+    replacements = {p.name: p for p in translations.glob("*.bmp")}
+    if unknown := replacements.keys() - originals.keys():
+        raise ValueError(f"No English graphics for: {sorted(unknown)}")
+    for name, target in originals.items():
+        source = target.read_bytes()
+        mirror = english / name
+        if not mirror.exists():
+            mirror.write_bytes(source)
+        elif mirror.read_bytes() != source:
+            raise ValueError(f"{mirror} differs from upstream. Keep edits in ru/graphics/{name}.")
+        if name not in replacements:
+            continue
+        path = replacements[name]
+        bitmap = path.read_bytes()
+        # The native converters use fixed offsets and fixed-size pixel buffers.
+        # Compare pixel offset, DIB size, dimensions, planes, depth and compression.
+        if (len(bitmap) != len(source) or bitmap[:2] != b"BM"
+                or bitmap[10:34] != source[10:34]):
+            raise ValueError(f"{path}: expected the same uncompressed indexed BMP layout as {mirror}")
+        target.write_bytes(bitmap)
+        if name == "font8.bmp":
+            # The four TURN tiles share a row with numbers. Only the Russian
+            # two-tile label needs different tile references in the game.
+            start = 118 + (128 - 9 * 8) * 64 + 10 * 4
+            if any(bitmap[i:i + 16] != source[i:i + 16]
+                   for i in range(start, start + 8 * 64, 64)):
+                center_turn_label(stage)
 
+
+def center_turn_label(stage):
     source = stage / "resources/asm/text_a.asm"
     text = source.read_text(encoding="ascii")
     text += """
@@ -169,48 +152,7 @@ def replace_once(text, old, new):
     return text.replace(old, new, 1)
 
 
-def replace_script_prefix(script, localized, *, complete=False):
-    original = script.read_bytes()
-    entries = list(re.finditer(rb"\{end\}[ \t\r\n]*", original))
-    replacement = localized.strip().split("{end}")
-    if replacement.pop().strip() or not 0 < len(replacement) <= len(entries):
-        raise ValueError(f"{script.name}: invalid translated message count")
-    if complete and len(replacement) != len(entries):
-        raise ValueError(f"{script.name}: expected {len(entries)} messages, got {len(replacement)}")
-
-    start = 0
-    for index, text in enumerate(replacement, start=1):
-        end = entries[index - 1].end()
-        original_tags = re.findall(rb"\{[^}]+\}", original[start:entries[index - 1].start()])
-        new_tags = re.findall(rb"\{[^}]+\}", text.encode("cp1251"))
-        if original_tags != new_tags:
-            raise ValueError(f"{script.name}:{index}: control tags differ: {original_tags} vs {new_tags}")
-        start = end
-    encoded = (localized.strip() + "\n\n").replace("\n", "\r\n").encode("cp1251")
-    script.write_bytes(encoded + original[start:])
-
-
 def prepare_dialogue(stage):
-    scripts = stage / "resources/scripts/en"
-    opening = (TRANSLATIONS / "sc08-opening.txt").read_text(encoding="utf-8").strip()
-    rest = (TRANSLATIONS / "sc08-rest.tsv").read_text(encoding="utf-8")
-    messages = [opening]
-    for number, row in enumerate(rest.splitlines(), start=opening.count("{end}") + 1):
-        identifier, message = row.split("\t", 1)
-        if identifier != str(number) or not message.strip():
-            raise ValueError(f"sc08-rest.tsv: expected message {number}")
-        messages.append(message.replace("{07} ", "{07}\n") + "{end}")
-    replace_script_prefix(scripts / "sc08.txt", "\n\n".join(messages), complete=True)
-    prologue = (TRANSLATIONS / "sc03-prologue.txt").read_text(encoding="utf-8")
-    prologue_script = scripts / "sc03.txt"
-    # The map card already prints the scenario number before this heading.
-    prologue_script.write_bytes(replace_once(
-        prologue_script.read_bytes(),
-        b"{skip 65}{font4}Scenario {03}\r\n{font4}{skip 71}P{font0}rologue{06}{07}",
-        b"{font4}\r\n{font4}{skip 75}P{font0}rologue{06}{07}",
-    ))
-    replace_script_prefix(prologue_script, prologue)
-
     source = stage / "toolchain/custom/text12i.c"
     text = source.read_text(encoding="ascii")
     glyph_count = len(ALPHABET) + len(NAME_SYMBOLS)
@@ -374,18 +316,6 @@ def write_fonts(stage):
         path = output / f"fontv{bank}.bin"
         path.write_bytes(pad_dialogue_font(path.read_bytes()))
 
-    menu_path = output / "font16.bin"
-    menu = bytearray(menu_path.read_bytes())
-    forms = large | {" ": set(), ".": {(0, 10)}}
-    for first, count, label in COMMANDS + MENU_LABELS:
-        pitch = 6 if len(label) * 6 <= count * 8 else 5
-        points = {(i * pitch + x + 1, y) for i, char in enumerate(label)
-                  for x, y in forms[char]}
-        if any(x >= count * 8 for x, _ in points):
-            raise ValueError(f"Menu label exceeds its tiles: {label}")
-        menu[first * 32:(first + count) * 32] = tiles(points, count * 8, 16)
-    menu_path.write_bytes(menu)
-
     small_path = output / "font8vwf.bin"
     atlas = bytearray(small_path.read_bytes())
     small_widths = {}
@@ -421,27 +351,52 @@ def write_fonts(stage):
     return small_widths
 
 
+CARD_CLASS_SHORT = {
+    "Серебряный рыцарь": "Серебр. рыцарь",
+    "Рыцарь единорога": "Рыц. единорога",
+    "Ожившие доспехи": "Живые доспехи",
+    "Магистр рыцарей": "Рыцарь-магистр",
+    "Вожак динозавров": "Вожак диноз.",
+    "Владыка вампиров": "Лорд вампиров",
+    "Королевская стража": "Корол. стража",
+    "Повелитель змеев": "Владыка змеев",
+    "Повелитель драконов": "Повел. драконов",
+    "Королевский улан": "Корол. улан",
+    "Костяной динозавр": "Костяной диноз.",
+    "Владыка демонов": "Лорд демонов",
+    "Тёмная принцесса": "Тёмн. принцесса",
+}
+
+
 def prepare_fixed_class_labels(stage):
-    """Keep the legacy class table and mark the translated Pirate entries."""
+    """Build every status card class from the Russian class list."""
     build = stage / "build"
-    labels = (build / "text8ce.bin").read_bytes()
     pointers = (build / "text8ce.ptr").read_bytes()
     originals = (stage / "resources/scripts/text8ce.txt").read_text().splitlines()
-    translations = (TRANSLATIONS / "text8ce.txt").read_text(encoding="utf-8").splitlines()
-    entries = labels.split(b"\xff")[:-1]
-    for index, (original, translated) in enumerate(zip(originals, translations, strict=True)):
-        if original == "Pirate":
-            entries[index] = bytes((FIXED_CLASS_CYRILLIC,)) + bytes(
-                0x20 if char == " " else 0x50 + ALPHABET.index(char) for char in translated
-            )
-    if not any(entry.startswith(bytes((FIXED_CLASS_CYRILLIC,))) for entry in entries):
-        raise ValueError("Missing translated Pirate class entries")
-
+    localized = TRANSLATIONS / "text8ce.txt"
+    translations = localized.read_text(encoding="utf-8-sig").splitlines() if localized.exists() else originals
+    english = (build / "text8ce.bin").read_bytes().split(b"\xff")[:-1]
+    codes = {char: 0x50 + i for i, char in enumerate(ALPHABET)}
+    codes.update({char: NAME_SYMBOL_SHORT + NAME_SYMBOLS.index(char) for char in ".-"})
+    codes[" "] = 0x20
+    widths = dict(zip(ALPHABET + NAME_SYMBOLS, (build / "font-ru.bin").read_bytes()))
+    widths[" "] = max(font[" "] for font in font_widths(
+        build, (stage / "toolchain/custom/text12i.c").read_text()))
     content = bytearray()
     fixed_pointers = bytearray()
-    for entry in entries:
+    for original, translated, legacy in zip(originals, translations, english, strict=True):
         fixed_pointers.extend(struct.pack("<H", 0x8200 + len(content)))
-        content.extend(entry + b"\xff")
+        if translated == original:
+            content.extend(legacy + b"\xff")
+            continue
+        label = CARD_CLASS_SHORT.get(translated, translated).strip()
+        if bool(original.strip()) != bool(label) or any(c not in codes for c in label):
+            raise ValueError(f"Invalid status card translation: {original!r} -> {label!r}")
+        if sum(widths[c] for c in label) > 100:
+            raise ValueError(f"Status card class too wide: {label!r}")
+        content.append(FIXED_CLASS_CYRILLIC)
+        content.extend(codes[c] for c in label)
+        content.append(0xFF)
     if len(fixed_pointers) != len(pointers) or len(content) > 0x7E00:
         raise ValueError("The status card class table does not fit in its ROM bank")
     (build / "text8ce-fixed.bin").write_bytes(fixed_pointers.ljust(0x200, b"\0") + content)
@@ -467,19 +422,6 @@ def prepare_save_windows(stage):
         text = replace_once(text, f"org ${address} : lda #${old}",
                             f"org ${address} : lda #${new}")
     source.write_text(text, encoding="ascii")
-
-
-def inset_prologue(stage):
-    path = stage / "resources/scripts/en/sc03.txt"
-    intro, ending = path.read_bytes().split(b"{end}", 1)
-    heading, body = intro.decode("cp1251").split("{06}{07}\r\n", 1)
-    compiler = (stage / "toolchain/custom/text12i.c").read_text(encoding="ascii")
-    fonts = font_widths(stage / "build", compiler)
-    inset = "\n".join("{skip 8}" + line for line in body.splitlines() if line)
-    # The window is 192 pixels wide. Each row starts and ends at least 8px in.
-    fit_script(inset, fonts, 184, keep_rows=True)
-    formatted = heading + "{06}{07}\r\n" + inset.replace("\n", "\r\n") + "\r\n{end}"
-    path.write_bytes(formatted.encode("cp1251") + ending)
 
 
 def prepare_name_keyboard(stage, glyphs):
@@ -694,6 +636,20 @@ def prepare_sources(output, stage):
     source = output / "sources" / f"derlangrisser-{SOURCE_REVISION}"
     for name in ("resources", "toolchain"):
         shutil.copytree(source / name, stage / name, dirs_exist_ok=True)
+    # Expose the pinned English originals for editing by copy. Never overwrite edits.
+    english = ROOT / "en"
+    english.mkdir(exist_ok=True)
+    scripts = stage / "resources/scripts"
+    originals = [*scripts.glob("text8*.txt"), *(scripts / "en").glob("sc*.txt")]
+    for script in originals:
+        mirror = english / script.name
+        if not mirror.exists():
+            shutil.copyfile(script, mirror)
+        elif mirror.read_text(encoding="utf-8-sig") != script.read_text(encoding="ascii"):
+            raise ValueError(f"{mirror} differs from upstream. Keep edits in ru/{script.name}.")
+    unknown = {p.name for p in TRANSLATIONS.glob("*.txt")} - {p.name for p in originals}
+    if unknown:
+        raise ValueError(f"Missing English originals for: {sorted(unknown)}")
     # The original text compilers parse CRLF, while GitHub archives can use LF.
     for script in (stage / "resources/scripts").rglob("*.txt"):
         content = script.read_bytes()
@@ -773,6 +729,7 @@ def main():
     generated = stage / "build"
     generated.mkdir(parents=True, exist_ok=True)
     baseline = reference_rom(original, prepare_sources(output, stage))
+    install_graphics(stage, ROOT / "en/graphics", TRANSLATIONS / "graphics")
     prepare_dialogue(stage)
     build_toolchain(stage, compiler, env)
 
@@ -784,14 +741,12 @@ def main():
     dst.write_bytes(original)
     for name in ("makevwf8", "makevwf12", "text8i", "bmptoimg", "bdconv"):
         run(name)
-    write_shared_font_labels(stage)
     run("dcconv")
     small_widths = write_fonts(stage)
-    inset_prologue(stage)
     prepare_save_windows(stage)
     install_scripts(stage, TRANSLATIONS, (stage / "toolchain/custom/text12i.c").read_text())
-    hyphen_code = NAME_SYMBOL_SHORT + NAME_SYMBOLS.index("-")
-    encode_labels(stage, TRANSLATIONS, small_widths, hyphen_code)
+    symbols = {c: NAME_SYMBOL_SHORT + NAME_SYMBOLS.index(c) for c in ".-"}
+    encode_labels(stage, TRANSLATIONS, small_widths, symbols)
     run("text12i")
     script_end = 0x220000 + sum((generated / f"sc{i:02}.bin").stat().st_size for i in range(94))
     if script_end > font_address:
@@ -819,9 +774,18 @@ def main():
             or patched[0xFB70] != 0x5D
             or patched[0xFB85] != 0x22 or patched[0xFB88] != 0x40):
         raise ValueError("The legacy status card class table was not installed safely")
-    menu_atlas = (generated / "font16.bin").read_bytes()
-    if patched[0x208000:0x208000 + len(menu_atlas)] != menu_atlas:
-        raise ValueError("The menu graphics in the ROM differ from the generated atlas")
+    for address, name in ((0x128000, "intro1"), (0x138000, "intro2"), (0x208000, "font16")):
+        image = (generated / f"{name}.bin").read_bytes()
+        if not image or patched[address:address + len(image)] != image:
+            raise ValueError(f"{name}: graphics in the ROM differ from the build")
+    address = 0x210000
+    for slot in (0, 2, 4, 244, 245, 464):
+        image = (generated / f"c{slot:03}.bin").read_bytes()
+        pointer = 0x40000 + slot * 3
+        if (not image or int.from_bytes(patched[pointer:pointer + 3], "little") + 0x40000 != address
+                or patched[address:address + len(image)] != image):
+            raise ValueError(f"Graphics block {slot}: invalid ROM pointer or content")
+        address += len(image)
     print(f"Verified {verify_scripts(stage, patched)} script entries and 94 ROM pointers")
     destination = output / "Der-Langrisser-RU"
     destination.with_suffix(".sfc").write_bytes(patched)

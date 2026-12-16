@@ -1,0 +1,1712 @@
+{font4}
+{font4}{skip 75}П{font0}ролог{06}{07}
+{skip 8}Война стихала в одном краю,
+{skip 8}чтобы вспыхнуть в другом.
+{skip 8}На Эль-Саллии не было мира.{06}{07}
+{skip 8}Юный мечник {02}
+{skip 8}странствовал с Хэйном,
+{skip 8}учеником мага, которого
+{skip 8}встретил в дороге.{06}{07}
+{skip 8}В Салрате путники подошли
+{skip 8}к маленькой деревне. Хэйн
+{skip 8}предложил передохнуть
+{skip 8}в трактире.{06}{07}
+{skip 8}В этой деревне Хэйн вырос.
+{skip 8}Здесь жили добрые люди.
+{skip 8}В тишине и покое легко
+{skip 8}было забыть о войне.{06}{07}
+{skip 8}Дни летели незаметно.
+{skip 8}{02} полюбил тихую
+{skip 8}деревенскую жизнь.{06}{07}
+{skip 8}Однажды в трактир
+{skip 8}вбежал бледный Хэйн.{06}{07}
+{skip 8}На окраину напали рыцари
+{skip 8}империи Рейгард. Им, похоже,
+{skip 8}нужна была Лиана, девушка
+{skip 8}из этой деревни.{06}{07}
+{skip 8}Зачем им нападать на такую
+{skip 8}тихую деревню?{06}{07}
+{skip 8}{02} и Хэйн поспешили
+{skip 8}из трактира к Лиане.{06}{07}
+{skip 8}* Условие победы
+{skip 8}{skip 3}-{skip 2}Победить Бальдо{06}{07}
+{skip 8}* Условия поражения
+{skip 8}{skip 3}-{skip 2}{02} погибает
+{skip 8}{skip 3}-{skip 2}Бальдо уходит через
+{skip 8}{skip 10}нижний край карты{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 76}В{font0} путь{06}{07}
+By a stroke of good fortune,
+{02} rescued Liana from
+her would-be kidnappers,
+the Imperial Knights.{06}{07}
+However, with Rayguard forces still
+in pursuit, Loren, Lord of Salrath,
+concluded it impossible to
+defend her in his remote lands.{06}{07}
+After a night of consideration,
+they chose Estool, a shrine where
+Liana once served as a novice,
+as the safest hiding place.{06}{07}
+When dawn broke, {02} and
+Loren set out to escort Liana
+along the road to Estool.{06}{07}
+However, unwilling to relent in
+their pursuit, an imperial
+detachment led by Leon and Laird
+awaited them at the crossroads ...{06}{07}
+* Победа
+{skip 3}-{skip 2}Вывести Лиану к верхнему
+{skip 10}краю карты
+{skip 3}-{skip 2}Разбить всех врагов{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}Лиана погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 62}Х{font0}рам Света{06}{07}
+Having bested the Imperial Knights
+in combat yet again, the
+companions pressed on in their
+journey to the shrine of Estool.{06}{07}
+The shrine was renowned
+across the land as a sanctuary
+for passing pilgrims, guarded by
+its force of warrior-priests.{06}{07}
+After a night of bed rest,
+dawn broke, and with it came
+the head priest's acceptance
+of Liana's custody.{06}{07}
+With their journey drawing to
+a close, the companions
+pondered where to
+continue their travels.{06}{07}
+Meanwhile, Deputy Commander
+of the Blazing Dragon Army Zorum
+and Morgan of the Dark Dragon
+Sorcerers prepared an ambush ...{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}Настоятель погибает
+{skip 3}-{skip 2}Лиана погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 27}Б{font0}итва за замок Калзас{06}{07}
+Having sustained considerable
+damage in the attack, Estool's
+Shrine of Light could adequately
+defend Liana no longer.{06}{07}
+Cherie, a young lady from Kalxath,
+extended to the companions the
+protection of her country--one of
+the few countries still resisting.{06}{07}
+Accepting Cherie's invitation,
+{02} and his companions
+began their march to Kalxath.{06}{07}
+They arrived in the
+nick of time, for Castle Kalxath
+had come under assault by
+the Blazing Dragon Army.{06}{07}
+Even with Kalxath's great strength,
+the walls surely will not hold
+long against the onslaught of
+General Vargas and his forces.{06}{07}
+Only from the bloody wake
+of battle will a victor emerge.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}Все союзники под
+{skip 10}управлением игры погибают{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 76}В{font0} огне{06}{07}
+The companions left Castle Kalxath
+to seek the powerful sorceress,
+Jessica, rumoured to know
+the resting place of the Dark Rod.{06}{07}
+According to legend, for several
+hundred years she has lived in
+seclusion, deep within the forests
+beyond the flow of the Rall River.{06}{07}
+As the companions
+drew near the riverbank, they
+were confronted by a roving
+band of pirates.{06}{07}
+Elsewhere, court magician and
+head of the Dark Dragon Sorcerers,
+Egbert, was laying a trap to
+recover the Dark Rod first.{06}{07}
+* Победа
+{skip 3}-{skip 2}Победить Камиллу{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}Джессика погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 38}С{font0}вятилище Рейтель{06}{07}
+Jessica revealed the Dark Rod was
+enshrined in Reitel, a sanctuary of
+light atop the highest mountain--
+far beyond the view of mortals.{06}{07}
+However, as the companions drew
+near the shrine, Egbert was
+mysteriously absent ...
+The shrine sat silent as the grave.{06}{07}
+Deep within waited ancient
+guardians. Powerful beings sworn
+to protect the Dark Rod from those
+invaders desiring its powers.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов
+{skip 3}-{skip 2}Дойти до алтаря Тёмного
+{skip 10}жезла{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 9}Д{font0}евушка из племени демонов{06}{07}
+Only moments before it was within
+{02}'s grasp, Egbert had
+snatched away the Dark Rod.{06}{07}
+With the companions' failure,
+Jessica left the entourage to seek
+potential allies for Kalxath in the
+coming war against Rayguard.{06}{07}
+With the Dark Rod in hand, the
+Empire was positioned to mount an
+invasion force and conquer the
+remaining El Sallian countryside.{06}{07}
+Light's last hope is the power of a
+legendary holy sword, able to
+crush the powers of darkness, and
+with them the Kaiser's ambitions.{06}{07}
+Questing for the sword's barrow,
+the companions came upon
+a hamlet under raid by a
+band of marauding monsters.{06}{07}
+Unwilling to leave the villagers to
+their fate, {02} and his
+companions dashed into the fray.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}Все селяне погибают{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 52}Н{font0}ебесный мост{06}{07}
+After a short-lived alliance with
+General Leon of the Blue Dragon
+Knights, {02} resolved
+to battle the Empire to the end.{06}{07}
+Locked in a scramble against
+time and foe to recover Langrisser,
+{02} and his companions
+fell prey to an imperial ambush.{06}{07}
+An imperial regiment lay
+across the suspension bridge--
+the only path between the
+cliffs of a deep chasm.{06}{07}
+Kr{38}mer, under orders from Imelda,
+the woman general of the Water
+Dragon Navy, planned to sever the
+ropes and collapse the bridge.{06}{07}
+If the bridge collapses before
+the companions can pass, it will
+deal them an unrecoverable blow
+in the race for Langrisser.{06}{07}
+With no other option, the
+companions moved onto the bridge
+to battle time and foe to force
+their way through enemy lines ...{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить войска Кремера за
+{skip 10}18 ходов{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}За 18 ходов победа не
+{skip 10}одержана{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 15}К{font0}репость старого мечника{06}{07}
+Having bested Kr{38}mer's regiment,
+{02} and his companions
+raced onward across bridge.{06}{07}
+However, in their delay, the
+fort down the road had come
+under attack by General Imelda
+of the Water Dragon Navy.{06}{07}
+With danger looming over the men
+and women of the fort, an old
+swordsman, Aaron, took up arms to
+stand against the imperials.{06}{07}
+Unsure how long Aaron could
+keep the enemy at bay, the
+companions engaged
+General Imelda and her division.{06}{07}
+* Победа
+{skip 3}-{skip 2}Победить Имельду{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}Все селяне погибают{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 18}О{font0}тважный генерал Варгас{06}{07}
+After a long and winding journey,
+the companions drew near
+the ruins of Castle Baldea--now
+the barrow of Langrisser.{06}{07}
+Their skirmish with Imelda
+bought time for General Vargas to
+erect a small fortress and further
+impede their advance.{06}{07}
+The time has come for the decisive
+battle between {02} and
+the brave Vargas, general of the
+Blazing Dragon Army.{06}{07}
+* Победа
+{skip 3}-{skip 2}Убить генерала Варгаса
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 15}С{font0}вященный меч Лангриссер{06}{07}
+Hundreds of years ago, the
+Descendants of Light reigned over
+Baldea, the kingdom of light,
+blessed by Lushiris' holy power.{06}{07}
+The legendary blade wielded by
+Sieghart in the days when Baldea
+was known as Elthlead slumbers
+within the castle's heart.{06}{07}
+Having breached the outer
+walls and entered the ruins,
+the companions sought the
+legendary blade within.{06}{07}
+But on the opposite
+moat, Leon and the
+Blue Dragon Knights had already
+arrived with the same intent.{06}{07}
+Once again, the volatile continent,
+El Sallia, has given rise to
+a struggle for the holy sword.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов
+{skip 3}-{skip 2}Завладеть Лангриссером{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}Леон забирает Лангриссер{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 25}Ж{font0}елезные врата казарм{06}{07}
+At long last, Langrisser
+was again in the hands of a
+descendant of light.{06}{07}
+Sword-in-hand, the
+companions drew near
+the Rayguard capital.{06}{07}
+The alliance of kingdoms
+arranged by Jessica had already
+arrived to engage enemy forces.{06}{07}
+With no way to backtrack,
+the companions pressed on to
+pierce the front gate and engage
+Bernhardt in his throne room.{06}{07}
+However, blocking entrance
+to the castle interior was
+General Leon and his entire
+division of the Imperial Army ...{06}{07}
+* Победа
+{skip 3}-{skip 2}Победить Леона
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 31}И{font0}мператор Бернхардт{06}{07}
+Having defeated
+General Leon once more, the
+companions began their invasion
+of the palace interior.{06}{07}
+But even their success played
+into the plans of the Kaiser.
+The companions were headed
+straight into an ambush.{06}{07}
+With the fate of the world at stake,
+the companions hoped the divine
+power of Langrisser could crush
+Kaiser Bernhardt and his followers.{06}{07}
+{02} knew nought whether
+the companions' combined
+strength could win this fight.{06}{07}
+As they rushed into the
+Rayguard Palace, the companions
+found themselves surrounded ...{06}{07}
+The battle between the
+Descendants of Light and the
+Army of Darkness has begun.{06}{07}
+* Победа
+{skip 3}-{skip 2}Победить Бернхардта
+{skip 3}-{skip 2}Победить Бозела{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 53}Б{font0}итва в порту{06}{07}
+Having defeated B{3a}ser, the
+companions pursued Bernhardt
+who had fled the castle
+during the ensuing chaos.{06}{07}
+Hot on his trail, the companions
+planned their journey into
+the evil land of Velzeria.{06}{07}
+With water being the fastest
+route from the mainland to the
+Velzerian peninsula, the party
+made haste to a harbour.{06}{07}
+In yet another unfortunate
+twist of fate, General Imelda is
+departing from the same port--also
+likely headed for Velzeria ...{06}{07}
+Pressed for time, {02}
+and his companions decide to
+attack and attempt to steal one of
+Imelda's ships in the confusion.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить войска Имельды за
+{skip 10}23 хода{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}За 23 хода не удалось
+{skip 10}захватить корабль{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 61}М{font0}арионетка{06}{07}
+Hundreds of years ago, the
+Descendants of Light stormed
+B{3a}ser's lair in the forbidden
+lands of Velzeria ...{06}{07}
+With B{3a}ser's death, his attempt to
+summon an ancient evil came
+screeching to a halt--his dark god
+fading away into the horizon.{06}{07}
+As the companions landed in
+the forbidden lands, they were
+met at the shore by a swarm of
+monsters led by a young girl.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов за 18
+{skip 10}ходов{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}Прошло более 18 ходов{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 15}В{font0}озрождение Тёмного меча{06}{07}
+Within the heart of the evil
+Castle Velzeria, a dark and unholy
+ritual was already underway.{06}{07}
+Magic energy reverberated
+throughout the castle walls--
+gathered by the booming
+chants of a dark mage.{06}{07}
+As the chanting grew louder,
+the Glory of Darkness glowed
+brightly and the reverberations
+grew to a thundering roar.{06}{07}
+Once again, the companions
+were a step too late
+as the seal of darkness
+began to unravel once more ...{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 53}К{font0}люч к печати{06}{07}
+After Egbert dispelled the seal on
+the sword, a well of darkness
+erupted into the lands once again.{06}{07}
+With Alhazard fully-powered and
+in the hands of Kaiser Bernhardt,
+it seemed as though there were
+none left to oppose the empire.{06}{07}
+After Liana dispelled B{3a}ser's
+enchantment from L{37}na, the
+Maiden of Darkness revealed
+Langrisser's power was incomplete.{06}{07}
+The Might of Elthlead, still dormant
+of its true powers, lacked the
+strength to challenge Alhazard.{06}{07}
+The companions hurried to Elrad,
+the resting place of the Holy Rod--
+the instrument of light needed to
+unseal Langrisser once more.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}Враги уносят Светлый жезл
+{skip 10}за нижний край карты{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 78}М{font0}есть{06}{07}
+With the key to Langrisser's
+awakening in hand, the companions
+made haste in their preparations
+for the unsealing ceremony.{06}{07}
+As Langrisser radiated
+its pure light, the companions
+found strength to challenge
+the Dark Blade.{06}{07}
+But on the road to Castle Velzeria,
+a lone girl lay in wait.{06}{07}
+Sonya met them--blazing with rage
+over her master B{3a}ser's death,
+the Kaiser's theft of the Dark Blade
+and the loss of her brother.{06}{07}
+With a horde of monsters waiting
+to ambush on her command, she
+decided it was time to strike with
+the red-hot iron of revenge.{06}{07}
+* Победа
+{skip 3}-{skip 2}Победить Соню
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 11}Л{font0}учшие рыцари королевства{06}{07}
+Having spirited away the Dark Blade
+from the cursed land, Velzeria,
+Kaiser Bernhardt walled himself and
+his elite forces within the castle.{06}{07}
+But standing betwixt the companions
+and the Kaiser were the brave
+knight, Leon, and the dark magician,
+Egbert, who guard the castle gates.{06}{07}
+With neither side willing to back
+down and teacher pitted against
+student, a fierce battle was about to
+blaze forth on the battlefield.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 62}К{font0}линок зла{06}{07}
+Having dealt Leon a mortal blow,
+the companions were positioned to
+breach the castle's outer defences.{06}{07}
+As they crossed through the
+gates, a chill air enveloped them
+as they strode down the corridor
+to the Kaiser's throne.{06}{07}
+With the prince of darkness having
+left this world, the monsters found
+a new master in Kaiser Bernhardt,
+wielder of the Demons' Might.{06}{07}
+For generations, Chaos' Glory
+and the Dispeller of Darkness have
+clashed in epic struggle.{06}{07}
+Having found their wielders in a
+new generation, the conflicting
+swords again bear witness to a new
+age of cataclysmic struggle.{06}{07}
+* Победа
+{skip 3}-{skip 2}Убить Бернхардта
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 45}Л{font0}егенда оживает{06}{07}
+Kaiser Bernhardt's terrible age of
+war came suddenly to a violent end.{06}{07}
+As the companions breathed a sigh
+of relief, a surging air of evil ripped
+through the castle walls.{06}{07}
+Deep within the basement
+of Castle Velzeria, a mortal
+recited a prayer to call forth
+a terrible, powerful god.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 71}Б{font0}езумие{06}{07}
+Sonya, a demi-human tainted
+with boundless hate, decided to
+call forth Chaos on her own.{06}{07}
+With Chaos entering this plane
+and all existence in jeopardy,
+the companions set aside the
+Kaiser and his ambitions.{06}{07}
+To stop Sonya, the companions
+descended into the lowest levels of
+the forbidden Castle Velzeria ...{06}{07}
+* Победа
+{skip 3}-{skip 2}Победить Соню
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 11}Л{font0}учшие рыцари королевства{06}{07}
+Having spirited away the Dark Blade
+from the cursed land, Velzeria,
+Kaiser Bernhardt walled himself and
+his elite forces within the castle.{06}{07}
+But standing betwixt the companions
+and the Kaiser were the brave
+knight, Leon, and the dark magician,
+Egbert, who guard the castle gates.{06}{07}
+With neither side willing to back
+down and teacher pitted against
+student, a fierce battle was about to
+blaze forth on the battlefield.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 52}К{font0}онец легенды{06}{07}
+Having dealt Leon a mortal blow,
+the companions were positioned to
+breach the castle's outer defences.{06}{07}
+As they crossed through the
+gates, a chill air enveloped them
+as they strode down the corridor
+to the Kaiser's throne.{06}{07}
+With the prince of darkness having
+left this world, the monsters found
+a new master in Kaiser Bernhardt,
+wielder of the Demons' Might.{06}{07}
+For generations, Chaos' Glory
+and the Dispeller of Darkness
+have clashed in epic struggle.{06}{07}
+Having found their wielders in
+a new generation, the conflicting
+swords again bear witness to a new
+age of cataclysmic struggle.{06}{07}
+* Победа
+{skip 3}-{skip 2}Убить Бернхардта
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 53}Б{font0}итва в порту{06}{07}
+With the fall of Kaiser Bernhardt,
+B{3a}ser, Prince of Darkness
+and puppet master of the
+Kaiser fled into the shadows.{06}{07}
+After several hundred years, B{3a}ser,
+was positioned to call forth the
+demons' dark god, Chaos, once more.{06}{07}
+In pursuit of the Prince of Darkness,
+the companions made haste to a
+nearby harbour--only to discover
+it besieged by monsters.{06}{07}
+* Победа
+{skip 3}-{skip 2}Победить владыку вампиров,
+{skip 10}Эст и Оста{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 48}З{font0}асада Имельды{06}{07}
+With the wind to their
+backs, the companions sailed
+onward to Velzeria.{06}{07}
+Though the wind moved their
+vessel swiftly across the seas, it
+was not long before another ship
+closed in on their flank.{06}{07}
+To delay the companions' arrival
+in Velzeria, General Imelda and
+her Water Dragon Navy attempted
+to board {02}'s ship.{06}{07}
+* Победа
+{skip 3}-{skip 2}Победить Имельду
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 61}М{font0}арионетка{06}{07}
+Hundreds of years ago, the
+Descendants of Light stormed
+B{3a}ser's lair in the forbidden
+lands of Velzeria ...{06}{07}
+With B{3a}ser's death, his attempt
+to summon an ancient evil came
+screeching to a halt--his dark god
+fading away into the horizon.{06}{07}
+As the companions landed in
+the forbidden lands, they were
+met at the shore by a swarm of
+monsters led by a young girl.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов за 16
+{skip 10}ходов{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}Прошло более 16 ходов{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 45}З{font0}астывшее пламя{06}{07}
+After failing to steal a ship,
+the companions decided to
+follow the path along the
+riverbank to reach Velzeria.{06}{07}
+They hoped perhaps along the
+way, they could find another ship
+to capture and set out in.{06}{07}
+But as the reality of a future of
+shadows hung low over their heads,
+the need to hurry to Velzeria
+became all the more real.{06}{07}
+As despair settled onto the
+companions' hearts, a small
+village in the distance suddenly
+burst into red flames.{06}{07}
+* Победа
+{skip 3}-{skip 2}Победить Имельду{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}Все селяне погибают{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 78}Т{font0}упик{06}{07}
+While the companions managed to
+secure a ship and take to the sea,
+it was not long before they came
+under attack by sea monsters.{06}{07}
+For such monsters to have appeared
+in this world, the seal on Chaos'
+Glory must have been dissolving.{06}{07}
+Unsure how much time was remained
+before the seal vanished completely,
+{02} and his companions
+attempted to waylay the monsters.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 15}В{font0}озрождение Тёмного меча{06}{07}
+The companions continued on to the
+Temple of Darkness to attempt to
+prevent the Dark Blade's revival.{06}{07}
+As {02} drew near the altar
+of evil, he could make out the forms
+of Liana and L{37}na standing above.{06}{07}
+Before them, B{3a}ser, the
+black-cloaked Prince of Darkness
+was muttering an incantation.{06}{07}
+Everything appeared as
+had been foretold in legend.
+{02} knew--the seal of
+darkness would soon be broken.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}Джессика погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 53}К{font0}люч к печати{06}{07}
+The companions had failed ...
+The seal on Alhazard was broken.{06}{07}
+However, to the surprise of
+all, Bernhardt, once thought
+dead, returned to snatch
+Alhazard away from B{3a}ser.{06}{07}
+With a fully-powered
+Alhazard in hand, the Empire
+set out at once to conquer the
+remainder of the continent.{06}{07}
+With Langrisser still not
+having achieved its full power
+dark forces ravaged the land--
+completely unchecked.{06}{07}
+As the sorcery of B{3a}ser wore off
+L{37}na and Liana, the Descendants of
+Light discovered a new hope.{06}{07}
+The maidens knew of a method
+to unleash the full potential of
+the Dispeller of Darkness.{06}{07}
+The key to releasing Langrisser's
+full power was the Holy Rod,
+an instrument of Lushiris located
+in the distant ruins of Elrad.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}Враги уносят Светлый жезл
+{skip 10}за нижний край карты{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 78}М{font0}есть{06}{07}
+With the key to Langrisser's
+awakening in hand, the companions
+made haste in their preparations for
+the unsealing ceremony.{06}{07}
+As Langrisser radiated its pure
+light, the companions found strength
+to challenge the Dark Blade.{06}{07}
+But on the road to
+Castle Velzeria, a
+lone girl lay in wait.{06}{07}
+Sonya met them--blazing with rage
+over the death of her master, B{3a}ser,
+the Kaiser's theft of the Dark Blade
+and the loss of her brother.{06}{07}
+With a horde of monsters waiting
+to ambush on her command, she
+decided it was time to strike with
+the red-hot iron of revenge.{06}{07}
+* Победа
+{skip 3}-{skip 2}Убить Соню
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 73}В{font0}перёд!{06}{07}
+Invited by General Leon of the
+Blue Dragon Knights, {02},
+Hein and Rohga resolved
+to join the Empire.{06}{07}
+The three believed El Sallia
+would only emerge from
+its age of war once united
+under strong Imperial rule.{06}{07}
+But {02}'s decision found
+new enemies in old friends,
+who now oppose him
+as the Descendants of Light..{06}{07}
+While searching for the ruins of
+Baldea, the barrow of Light's Blade,
+former friend Lester awaited them
+on the opposite side of a ravine.{06}{07}
+* Победа
+{skip 3}-{skip 2}Победить Лестера за 19
+{skip 10}ходов{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}За 19 ходов победа не
+{skip 10}одержана{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 49}Р{font0}азыскивается!{06}{07}
+Throughout history, Langrisser
+has lent its wielder infinite power.
+But having been lost for hundreds
+of years, its has faded to legend.{06}{07}
+The company knew if it could
+claim the Might of Elthlead for
+the Empire, their dreams of peace
+could finally be realised.{06}{07}
+However, the Descendants of Light
+were already plotting to mobilise
+and thwart the Empire's plans.{06}{07}
+As the company marched to a nearby
+village, the princess of Kalxath,
+Cherie, waited with a detachment of
+the Army of Light to stop them.{06}{07}
+* Победа
+{skip 3}-{skip 2}Победить Шери
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 25}П{font0}оследний бой мечника{06}{07}
+Thanks to Laird's diligent
+scouting, the location of the
+Baldean ruins was uncovered.{06}{07}
+However, a great river still
+separates the company from
+reaching the ruins and
+Langrisser's barrow within.{06}{07}
+Along the opposite shore, an old
+swordsman stood with his troops,
+ready to lay down his life to
+prevent the company's advance.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 25}Т{font0}айна Священного меча{06}{07}
+Hundreds of years ago, the
+Descendants of Light reigned over
+Baldea, the kingdom of light, blessed
+by Lushiris' holy power.{06}{07}
+The legendary blade wielded by
+Sieghart in the days when Baldea
+was known as Elthlead slumbers
+within the castle's heart.{06}{07}
+However, to oppose the Empire
+once again, the Descendants of Light
+have arrived to capture Langrisser
+for their own ends ...{06}{07}
+Once again, the volatile continent
+El Sallia shall bear witness
+to a struggle for the holy sword.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов
+{skip 3}-{skip 2}Завладеть Лангриссером{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}Потомки Света забирают
+{skip 10}Лангриссер{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 48}Г{font0}орькая погоня{06}{07}
+With the self-proclaimed
+protectors of the Holy Blade in
+full retreat, the Empire was able
+to claim victory.{06}{07}
+With Langrisser in hand,
+the company has begun its march
+back to Castle Rayguard to turn
+over the sword to Kaiser Bernhardt.{06}{07}
+But believing the opposing
+swords can never serve one master,
+Jessica began plotting a new
+attack against the Empire.{06}{07}
+The Descendants of Light,
+declaring total war on the Empire,
+are about to clash with
+{02} and his company again.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 57}И{font0}стребление{06}{07}
+After the company's triumphant
+return to the imperial capital,
+they received new orders to
+capture Salrath territory.{06}{07}
+Loren, Lord of Salrath, was
+known to be a supporter of Kalxath,
+the anti-imperial alliance,
+and the Descendants of Light.{06}{07}
+As the company arrived in
+Salrath, Kalxath's allied forces were
+already waiting to fight back.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}Враги уходят за верхний
+{skip 10}край карты{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 25}Ж{font0}елезная стена лагеря{06}{07}
+Despite their best efforts, the
+Salrath forces were nothing to
+{02} and his company.{06}{07}
+However, even with Salrath under
+the Empire's control, the company
+could not ignore those who
+would stand against Rayguard.{06}{07}
+{02} and his company
+travelled to a nearby village in
+search of would-be rebels.{06}{07}
+As the company drew near the
+village walls, an old swordsman,
+Aaron, positioned himself in a
+nearby fort to fend them off.{06}{07}
+* Победа
+{skip 3}-{skip 2}Победить Аарона
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 45}П{font0}адение Калзаса{06}{07}
+Having arrived at Castle Kalxath,
+{02} and the Four Heavenly
+Dragons began a full-scale assault
+on the last anti-imperial stronghold.{06}{07}
+With the Descendants of Light hidden
+inside, {02} was on the
+verge of delivering a fatal blow to
+the Empire's greatest enemy.{06}{07}
+If victorious in battle, the Empire
+would possess the final key to
+unleashing Alhazard's might.{06}{07}
+However, the true objectives
+behind Alhazard's revival
+remain shrouded in mystery ...{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех, кроме Лианы
+{skip 3}-{skip 2}Эгберт берёт Лиану в плен{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}Лиана погибает или бежит{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 57}Т{font0}реугольник{06}{07}
+Velzeria, the forbidden land, was
+said to seal the true powers of the
+Demon Tribe, a race of monsters who
+tried to cover the world in darkness.{06}{07}
+Deep in the bowels of Velzeria,
+a dimly lit stone slate was once
+again glowing at the eerie altar
+in the Temple of Darkness.{06}{07}
+As the company drew near, they
+spotted a great sword atop the altar
+with two young maidens on each
+side--both resembling Liana.{06}{07}
+At the foot of the altar,
+a man clad in black mumbled
+an incantation of evil.{06}{07}
+The revival of Alhazard
+was at hand.{06}{07}
+* Победа
+{skip 3}-{skip 2}Победить Бозела
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 59}Л{font0}юбовь Сони{06}{07}
+From the battle between B{3a}ser,
+the Empire and the Army of Light,
+the Empire emerged victorious.{06}{07}
+However, Egbert uncovered B{3a}ser's
+true intent in releasing Alhazard--
+the reawakening of Chaos'
+children, the Demon tribe.{06}{07}
+To stand against B{3a}ser and against
+Chaos' Might, the Empire unsealed
+Langrisser and rushed to Velzeria
+to confront the Prince of Darkness.{06}{07}
+As the company drew near
+Castle Velzeria, they discovered
+Rohga's younger sister, Sonya,
+guarding the gates.{06}{07}
+* Победа
+{skip 3}-{skip 2}Победить Соню или убедить
+{skip 10}её покинуть Бозела{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 41}С{font0}окрушитель Тьмы{06}{07}
+After all their confrontations,
+Sonya's deep love for her
+brother melted her icy heart.{06}{07}
+{02} thought perhaps
+Sonya's change of heart could
+become a new bridge in human
+and Devil Tribe relations.{06}{07}
+However, for there to be any peace
+in El Sallia's future, it was decided
+B{3a}ser and his chaotic ambitions
+must be smashed once and for all.{06}{07}
+As the gates of Castle Velzeria
+opened, the party followed Sonya on
+foot to find the Prince of Darkness
+in the castle interior.{06}{07}
+* Победа
+{skip 3}-{skip 2}Убить Бозела
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 34}Р{font0}ассыпанные звёзды{06}{07}
+With the Prince of Darkness
+fallen in the last battle,
+the dawn of darkness faded
+once again into the sunset.{06}{07}
+However, even with the threat
+of evil in the land no more, the
+Descendants of Light continued to
+violently resist unification.{06}{07}
+The imperial forces left Velzeria
+to regroup in the Rayguard capital
+for a final showdown with the
+meddlesome Army of Light.{06}{07}
+However, when the company
+arrived back at the harbour,
+they were ambushed once again
+by Lester and his men.{06}{07}
+* Победа
+{skip 3}-{skip 2}Убить Лестера
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 55}С{font0}тарый замок{06}{07}
+The army of Light marched south
+and claimed the ancient Twin Castle
+as their new stronghold.{06}{07}
+Despite its ancient construction,
+the dual-tower design remains
+nigh-impenetrable to attack.{06}{07}
+In ancient times, the castle
+belonged to an emperor who claimed
+Langrisser for a short time.{06}{07}
+Their minds fixed on combat, the
+Descendants of Light renamed
+the stronghold "Clashing Castle."{06}{07}
+Within the castle walls, Cherie
+sombrely took up arms to stand
+against {02} once again.{06}{07}
+* Победа
+{skip 3}-{skip 2}Убить Шери
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 48}Р{font0}ешающая битва{06}{07}
+Having scattered Cherie's
+troops, the company moved on
+to the Twin Castle's interior.{06}{07}
+Before them loomed two
+great entrances, only one of
+which would lead to Jessica.{06}{07}
+With no other options, {02}
+carefully divided the troops so
+one group would be guaranteed
+to confront the sorceress.{06}{07}
+However, being forced to divide
+one's forces was only the first
+of the castle's traps designed
+to weaken all attackers.{06}{07}
+The same technique now used by the
+Descendants of Light almost meant
+their doom when used against them
+during the ancient Holy Sword War.{06}{07}
+Within the castle walls,
+the strength of both sides'
+missions, emotions and
+ideals will be tested.{06}{07}
+After this final battle, the
+fate of El Sallia will lie in
+the hands of the victor.{06}{07}
+* Победа
+{skip 3}-{skip 2}Убить Джессику
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 48}Р{font0}ека сожалений{06}{07}
+B{3a}ser's plot to use Rayguard
+as a pawn to release the full
+power of Chaos' Glory was
+foreseen by the sorcerer, Egbert.{06}{07}
+A severely wounded B{3a}ser
+and the Army of Light--now on the
+brink of annihilation--are all that
+remains in the Empire's way.{06}{07}
+Massing its forces for a final
+march to crush the remaining
+Descendants of Light, the company
+set off to realise Rayguard's future.{06}{07}
+The remnants of the Army of Light
+were encamped near the
+riverbank, guarded by Lester
+and a naval detachment.{06}{07}
+* Победа
+{skip 3}-{skip 2}Убить Лестера
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 51}С{font0}вет угасает...{06}{07}
+The imperial troops, having finally
+cornered the Army of Light, were
+shocked to discover the light forces
+had erected a stronghold so quickly.{06}{07}
+The Army of Light constructed
+a small fortress on the sea
+that the company knew would
+be no easy task to breach.{06}{07}
+As friend and foe gathered along
+the shoreline, both sides knew
+this would be the final battle--
+regardless of who emerged victor.{06}{07}
+* Победа
+{skip 3}-{skip 2}Убить Джессику
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 66}С{font0}ила Тьмы{06}{07}
+Having dealt the Army of Light
+an unrecoverable blow, the
+only remaining enemies were
+B{3a}ser and his Army of Darkness.{06}{07}
+During their battle with the
+Army of Light, Sonya staged an
+attack on the Four Heavenly Dragons
+with a detachment of monsters.{06}{07}
+Though Bernhardt survived and
+their defences held firm, the Empire
+could no longer deny the danger
+the monsters' onslaught posed.{06}{07}
+Wasting no time, they attempted to
+return to the Rayguard capital ...{06}{07}
+* Победа
+{skip 3}-{skip 2}Победить Соню или убедить
+{skip 10}её покинуть Бозела{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}Бернхардт погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 18}Г{font0}розный замок Вельзерия{06}{07}
+The Blazing Dragon Army and
+Water Dragon Navy worked
+together to cut a path into the
+Velzerian peninsula's interior.{06}{07}
+Little stood between the company
+and the towering castle--its looming
+shadow cast over the land and tall
+spires poking the grey, angry skies.{06}{07}
+At the castle gates awaited Sonya,
+the demi-human girl whose hatred
+for humanity blazed ever hotter.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 52}Г{font0}орький штурм{06}{07}
+Though the child of the love between
+a demon and human, Sonya's heart
+remained closed, even as she fell to
+her brother on the battlefield.{06}{07}
+As the company stood
+before the looming doors of
+Castle Velzeria, its gates slowly
+swung open--as if inviting death.{06}{07}
+{02} swore to himself that
+today, B{3a}ser would meet his end.
+But Rohga's heart overflows with
+sadness from the loss of his sister.{06}{07}
+* Победа
+{skip 3}-{skip 2}Убить Бозела
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 38}В{font0}оенное положение{06}{07}
+Langrisser, the legendary
+blade capable of granting its
+wielder infinite power, has
+come into {02}'s hands.{06}{07}
+Rather than supporting the
+Empire's plan for unification,
+{02} decided peace could be
+better achieved at his own hand.{06}{07}
+Turning his enemies against each
+other, {02} plotted to attack
+the Rayguard capital while the Army
+of Light occupied imperial forces.{06}{07}
+But as the companions drew near
+Rayguard's walls, they were met by
+the Four Heavenly Dragons who had
+prepared an impenetrable defence.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 31}И{font0}мператор Бернхардт{06}{07}
+Having crushed the generals
+at the gate, the companions
+pressed into the Rayguard interior
+aiming for the Kaiser's head.{06}{07}
+As they reached the throne room,
+they met head-on Bernhardt, a man
+with the piercing eyes of a fighter
+and the dignity of a nobleman.{06}{07}
+The charisma of the menacing Kaiser
+had attracted many of El Sallia's
+bravest warriors to his side.{06}{07}
+After more than a generation of war,
+{02} attempts to close the
+curtains on the Kaiser's ambitions.{06}{07}
+* Победа
+{skip 3}-{skip 2}Победить Эгберта и
+{skip 10}Бернхардта{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 57}И{font0}стребление{06}{07}
+Having crushed the Kaiser and
+claimed Alhazard, the companions
+found a new ally in B{3a}ser.{06}{07}
+The dark mage revealed Liana
+was the key to breaking the seal
+on Alhazard, and that was why the
+Empire had been seeking her.{06}{07}
+Liana is currently hidden deep
+within the interior of Castle Kalxath.{06}{07}
+Since the companions still lack the
+power for a full attack on
+Castle Kalxath, they decided to try
+a surprise attack through Salrath.{06}{07}
+If word reaches Kalxath of
+the companions' march, the element
+of surprise will be lost.{06}{07}
+Unable to risk any messenger
+leaving Salrath territory alive, the
+companions had no choice but to
+conduct total war on the territory.{06}{07}
+* Победа
+{skip 3}-{skip 2}Убить Скотта и Лорена{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}Скотт или Лорен уходит за
+{skip 10}верхний край карты{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 42}К{font0}алзас, сдавайся!{06}{07}
+Having left Salrath territory a
+smouldering mess, the companions
+closed in on Castle Kalxath--the
+element of surprise theirs.{06}{07}
+Liana, the only girl able to
+break Alhazard's seal, is guarded
+by the Descendants of Light deep
+within the castle walls.{06}{07}
+The companions decided to
+capture Liana and deal a decisive
+blow to the Army of Light.{06}{07}
+With Alhazard's power, they
+would be free to exercise their
+strategy for peace in El Sallia.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех, кроме Лианы
+{skip 3}-{skip 2}Соня берёт Лиану в плен{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}Лиана погибает или бежит{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 15}И{font0}стинная сила Альхазарда{06}{07}
+The two catalysts for unsealing
+Alhazard--the Maiden of Light,
+Liana, and the Dark Rod--were
+collected by the companions.{06}{07}
+Having travelled to the
+secret, underground temple of
+Castle Velzeria, the time for the
+Dark Blade's revival was at hand.{06}{07}
+However, mid-way through
+the ceremony, some unwanted
+guests rudely invited themselves
+into the castle ...{06}{07}
+* Победа
+{skip 3}-{skip 2}Победить Бернхардта
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 48}П{font0}осланник Тьмы{06}{07}
+With the seal on Chaos' Glory
+broken, the sword once again
+had the power to summon and
+control hordes of monsters.{06}{07}
+Though imperial forces managed
+to breach the castle during the
+unsealing ceremony, they could not
+wrest Langrisser from {02}.{06}{07}
+Deciding the Empire had interfered
+for the last time, the companions
+moved to crush it bit-by-bit as the
+imperials fled from Castle Velzeria.{06}{07}
+* Победа
+{skip 3}-{skip 2}Убить Варгаса за 20 ходов{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}За 20 ходов победа не
+{skip 10}одержана{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 48}Р{font0}азбитые волны{06}{07}
+By {02}'s blade, the brave
+General Vargas met his end.
+He secured his Kaiser's
+retreat with his last breath.{06}{07}
+The chase continued, and the
+companions took to sea to pursue
+the fleeing imperial forces.{06}{07}
+Having encountered imperial ships,
+the companions moved to board
+their enemies in a naval battle.{06}{07}
+* Победа
+{skip 3}-{skip 2}Убить Имельду за 25 ходов{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}За 25 ходов победа не
+{skip 10}одержана{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 47}З{font0}амки-близнецы{06}{07}
+General of the Blazing Dragon Army,
+Vargas, and general of the
+Water Dragon Navy, Imelda, both
+fell in the line of duty.{06}{07}
+It was only by Egbert's magic
+that the Kaiser escaped once
+again to hide within the walls
+of the ancient Twin Castle.{06}{07}
+In ancient times, the castle
+belonged to another emperor who
+claimed Langrisser for a short time.{06}{07}
+As they drew near the castle,
+the companions were met by
+General Leon, who formed a wall
+with the Blue Dragon Knights.{06}{07}
+* Победа
+{skip 3}-{skip 2}Убить всех врагов
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 22}П{font0}оследний день Империи{06}{07}
+At the top of Twin Castle, a
+thin bridge connects the two spires.
+The bridge is difficult to attack
+on but easy to defend.{06}{07}
+It was this strategic point the
+Kaiser selected to hole up in and
+meet the companions head-on.{06}{07}
+The elite forces of Rayguard
+have formed a defensive
+wall along with Egbert and
+his Dark Dragon Sorcerers.{06}{07}
+With the sun setting on the
+Kaiser's ambitions, {02}
+and his friends have come
+for Bernhardt's head.{06}{07}
+* Победа
+{skip 3}-{skip 2}Убить Бернхардта
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 36}К{font0} легендарной Тьме{06}{07}
+All alone, the Descendants of Light
+cowered as though children
+hiding from a storm in their
+fort on the deserted isle.{06}{07}
+Knowing their end was near,
+they prepared to make one last
+stand against {02} and the
+coming forces of evil.{06}{07}
+However, they were
+surprised by {02}, who had
+come for their lives.{06}{07}
+The climax in the battle between
+light and dark is at hand.{06}{07}
+* Победа
+{skip 3}-{skip 2}Убить всех врагов
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 45}П{font0}уть властелина{06}{07}
+Casting off the way of the light, the
+darkness, and imperial unification,
+{02} decided to follow his
+own road and become king.{06}{07}
+Using all their resources, the
+companions began to chase down
+fleeing imperials to pick apart their
+enemies one man at a time.{06}{07}
+Attempting to protect their Kaiser
+who had sustained serious injuries,
+the imperials were taken by surprise
+when {02} appeared.{06}{07}
+The road to becoming ruler
+of El Sallia begins here.{06}{07}
+* Победа
+{skip 3}-{skip 2}Победить Варгаса и
+{skip 10}Имельду за 20 ходов{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}За 20 ходов победа не
+{skip 10}одержана{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 29}П{font0}ламя Синего дракона{06}{07}
+Having been driven back by the
+attack, the imperial forces took
+refuge in Castle Velzeria--home
+of the Prince of Darkness, B{3a}ser.{06}{07}
+The companions arrived at Velzeria
+after scattering the troops of both
+General Vargas and General Imelda.{06}{07}
+But blocking the castle gates ahead
+were General Leon and the entire
+force of the Blue Dragon Knights.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 31}И{font0}мператор Бернхардт{06}{07}
+Having smashed Leon's resistance
+at the castle gate, the companions
+entered the castle to root out the
+Kaiser from his hiding place.{06}{07}
+Sitting on a throne not his own,
+Bernhardt's thoughts grew weary
+as he pondered what the future
+held for his great empire.{06}{07}
+The Kaiser wondered how history
+would regard him. A visionary, a
+mercenary, a failure or a butcher.{06}{07}
+Reflecting on the effects his
+quest had on the lives of everyday
+people in El Sallia, he began to
+regret the wars he had started.{06}{07}
+* Победа
+{skip 3}-{skip 2}Убить Бернхардта
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 62}Р{font0}уины Гайи{06}{07}
+Once the mightiest man in El Sallia,
+Kaiser Bernhardt breathed his
+last as a cave-in buried he and
+his empire in the pages of history{06}{07}
+Rid of his immediate rival,
+{02} turned his sights to
+the Army of Light.{06}{07}
+The companions tracked down
+the Army of Light to a ravine
+called "The Ruins of Gaia,"
+a site of immense power.{06}{07}
+The goddess of light, Lushiris,
+had ordered Jessica to defend
+the area at all costs.{06}{07}
+Cherie and her forces were left
+to close off the power of the
+ruins and prevent {02}
+from claiming it for himself.{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов
+{skip 3}-{skip 2}Пробудить силу руин{06}{07}
+* Поражение
+{skip 3}-{skip 2}{02} погибает
+{skip 3}-{skip 2}За 20 ходов победа не
+{skip 10}одержана{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 59}Н{font0}овая слава{06}{07}
+Even the heavens above where
+Lushiris, the goddess of light, dwells
+have become a battlefield.{06}{07}
+Jessica broke the seal
+on Langrisser herself to take
+the forces of light up to the
+goddess' sublime realm.{06}{07}
+Before the sword's power can
+be stripped, {02} must
+defeat the goddess herself.{06}{07}
+The battle over Langrisser and
+the fate of El Sallia has finally
+spilt over into the realm of the
+gods from whence it all began.{06}{07}
+* Победа
+{skip 3}-{skip 2}Убить Люширис
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий ?1
+{font4}{skip 52}Х{font0}рам мускулов{06}{07}
+Through careful inspection,
+{02} found a hidden
+passageway within the holy
+sanctuary, Reitel.{06}{07}
+Curious where the path could lead,
+the companions decided to explore.{06}{07}
+As they emerged from the end of
+the passage, the companions
+were greeted by mysterious,
+male statues, shiny with Vaseline.{06}{07}
+The statues, flexing as though their
+muscles would crack the granite
+from which they were carved, drew
+looks of awe from the ladies ...{06}{07}
+Suddenly, a mysterious voice
+boomed from the distance ...
+"You boys need to pump up
+if you hope to win!"{06}{07}
+* Победа
+{skip 3}-{skip 2}Разбить всех врагов
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий ?2
+{font4}{skip 43}В{font0}ремя викторины!{06}{07}
+Having crossed the bridge,
+the Descendants of Light
+discovered a mysterious cave
+at the foot of the bridge.{06}{07}
+Curious what the cave may contain,
+the companions cautiously entered
+the mouldering interior.{06}{07}
+It was but a few steps before they
+came upon the programming staff,
+armed to the teeth and ready to grill
+them on their Masayan knowledge.{06}{07}
+Kanio, the master of ceremonies,
+offered the companions a special
+prize if they could answer all
+his questions correctly ...{06}{07}
+* Победа
+{skip 3}-{skip 2}Победить Уки
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{font4}{skip 54}Сценарий ?3
+{font4}{skip 34}Г{font0}де-то я тебя видел{06}{07}
+Having crossed the bridge,
+the imperial forces discovered
+a mysterious cave at the
+foot of the bridge.{06}{07}
+Curious what the cave may
+contain, the company cautiously
+entered the mouldering interior.{06}{07}
+Within stood a lone witch protected
+by her fiery companions.{06}{07}
+But little did the companions
+know, the simple-looking witch
+possessed a secret power they
+could never have imagined ...{06}{07}
+* Победа
+{skip 3}-{skip 2}Победить ведьму
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{font4}{skip 54}Сценарий {03}
+{font4}{skip 17}В{font0}даль, навстречу легенде{06}{07}
+The visage of the Castle Velzeria
+sent icy waves into the hearts
+of the company as they
+gazed on its gnarled form.{06}{07}
+Its walls were home to the
+blackest night--a darkness that
+would devour any passing light as
+thought it were a black hole.{06}{07}
+Deep within, B{3a}ser, the
+Prince of Darkness, tried to
+gather what little strength he had
+left for a battle to the end.{06}{07}
+The time for the last battle
+between humanity and the
+Demon Tribe is finally at hand ...{06}{07}
+* Победа
+{skip 3}-{skip 2}Убить Бозела
+* Поражение
+{skip 3}-{skip 2}{02} погибает{06}{07}
+{end}
