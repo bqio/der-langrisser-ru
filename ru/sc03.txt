@@ -38,25 +38,24 @@
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 76}В{font0} путь{06}{07}
-By a stroke of good fortune,
-{02} rescued Liana from
-her would-be kidnappers,
-the Imperial Knights.{06}{07}
-However, with Rayguard forces still
-in pursuit, Loren, Lord of Salrath,
-concluded it impossible to
-defend her in his remote lands.{06}{07}
-After a night of consideration,
-they chose Estool, a shrine where
-Liana once served as a novice,
-as the safest hiding place.{06}{07}
-When dawn broke, {02} and
-Loren set out to escort Liana
-along the road to Estool.{06}{07}
-However, unwilling to relent in
-their pursuit, an imperial
-detachment led by Leon and Laird
-awaited them at the crossroads ...{06}{07}
+{skip 8}На этот раз {02}
+{skip 8}чудом спас Лиану
+{skip 8}от имперских рыцарей.{06}{07}
+{skip 8}Рейгард продолжал погоню.
+{skip 8}Лорен, лорд Салрата, понял,
+{skip 8}что в своём далёком краю
+{skip 8}ему Лиану не защитить.{06}{07}
+{skip 8}Всю ночь решали, где укрыть
+{skip 8}Лиану. Выбрали храм Света
+{skip 8}в Эстуле, где она когда-то
+{skip 8}была послушницей.{06}{07}
+{skip 8}На рассвете {02}
+{skip 8}и Лорен отправились
+{skip 8}провожать Лиану в Эстул.{06}{07}
+{skip 8}Но имперцы не отступились.
+{skip 8}На развилке путников уже
+{skip 8}поджидал отряд во главе
+{skip 8}с Леоном и Лэрдом...{06}{07}
 * Победа
 {skip 3}-{skip 2}Вывести Лиану к верхнему
 {skip 10}краю карты
