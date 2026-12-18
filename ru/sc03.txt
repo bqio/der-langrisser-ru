@@ -67,26 +67,24 @@
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 62}Х{font0}рам Света{06}{07}
-Having bested the Imperial Knights
-in combat yet again, the
-companions pressed on in their
-journey to the shrine of Estool.{06}{07}
-The shrine was renowned
-across the land as a sanctuary
-for passing pilgrims, guarded by
-its force of warrior-priests.{06}{07}
-After a night of bed rest,
-dawn broke, and with it came
-the head priest's acceptance
-of Liana's custody.{06}{07}
-With their journey drawing to
-a close, the companions
-pondered where to
-continue their travels.{06}{07}
-Meanwhile, Deputy Commander
-of the Blazing Dragon Army Zorum
-and Morgan of the Dark Dragon
-Sorcerers prepared an ambush ...{06}{07}
+{skip 8}Вновь одолев имперских
+{skip 8}рыцарей, друзья двинулись
+{skip 8}дальше, к храму в Эстуле.{06}{07}
+{skip 8}Весь край знал этот храм.
+{skip 8}Здесь паломники находили
+{skip 8}приют под защитой
+{skip 8}жрецов-воинов.{06}{07}
+{skip 8}Друзья отдохнули за ночь.
+{skip 8}На рассвете настоятель
+{skip 8}согласился взять Лиану
+{skip 8}под свою защиту.{06}{07}
+{skip 8}Путь подходил к концу.
+{skip 8}Друзья задумались, куда
+{skip 8}отправиться дальше.{06}{07}
+{skip 8}А Зольм, правая рука
+{skip 8}генерала Варгаса, и Морган,
+{skip 8}маг Чёрного дракона,
+{skip 8}уже готовили засаду...{06}{07}
 * Победа
 {skip 3}-{skip 2}Разбить всех врагов{06}{07}
 * Поражение
@@ -97,27 +95,26 @@ Sorcerers prepared an ambush ...{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 27}Б{font0}итва за замок Калзас{06}{07}
-Having sustained considerable
-damage in the attack, Estool's
-Shrine of Light could adequately
-defend Liana no longer.{06}{07}
-Cherie, a young lady from Kalxath,
-extended to the companions the
-protection of her country--one of
-the few countries still resisting.{06}{07}
-Accepting Cherie's invitation,
-{02} and his companions
-began their march to Kalxath.{06}{07}
-They arrived in the
-nick of time, for Castle Kalxath
-had come under assault by
-the Blazing Dragon Army.{06}{07}
-Even with Kalxath's great strength,
-the walls surely will not hold
-long against the onslaught of
-General Vargas and his forces.{06}{07}
-Only from the bloody wake
-of battle will a victor emerge.{06}{07}
+{skip 8}Храм Света в Эстуле сильно
+{skip 8}пострадал при нападении.
+{skip 8}Защитить здесь Лиану
+{skip 8}уже не могли.{06}{07}
+{skip 8}Шери предложила друзьям
+{skip 8}защиту родного Калзаса.
+{skip 8}Он одним из немногих ещё
+{skip 8}давал отпор Империи.{06}{07}
+{skip 8}Приняв приглашение Шери,
+{skip 8}{02} и его друзья
+{skip 8}двинулись в Калзас.{06}{07}
+{skip 8}Они подоспели вовремя.
+{skip 8}Корпус Огненного дракона
+{skip 8}уже штурмовал замок Калзас.{06}{07}
+{skip 8}Как ни силён был Калзас,
+{skip 8}его стены не могли долго
+{skip 8}сдерживать натиск войск
+{skip 8}генерала Варгаса.{06}{07}
+{skip 8}Лишь кровавая битва могла
+{skip 8}решить, кто победит.{06}{07}
 * Победа
 {skip 3}-{skip 2}Разбить всех врагов{06}{07}
 * Поражение
