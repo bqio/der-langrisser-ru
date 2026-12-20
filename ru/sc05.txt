@@ -1,0 +1,806 @@
+* Условия победы{end}
+
+* Условия поражения{end}
+
+{skip 3}-{skip 2}{02} погибает{end}
+
+{skip 3}-{skip 2}Победить Бальдо{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Бальдо уходит через{end}
+
+{skip 10}нижний край карты{end}
+
+{skip 3}-{skip 2}Лиана уходит через{end}
+
+{skip 10}верхний край карты{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{skip 3}-{skip 2}Лиана погибает{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Настоятель погибает{end}
+
+{skip 3}-{skip 2}Лиана погибает{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Все союзники-НПС погибли{end}
+
+{end}
+
+{skip 3}-{skip 2}Победить Камиллу{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Джессика погибает{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{skip 3}-{skip 2}Достичь алтаря Тёмного
+{skip 10}жезла{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Все жители погибают{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить войско Кремера{end}
+
+{skip 10}за 18 ходов{end}
+
+{end}
+
+{skip 3}-{skip 2}За 18 ходов победы нет{end}
+
+{end}
+
+{skip 3}-{skip 2}Победить Имельду{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Все жители погибают{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить генерала Варгаса{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{skip 3}-{skip 2}Завладеть Лангриссером{end}
+
+{end}
+
+{skip 3}-{skip 2}Леон забирает Лангриссер{end}
+
+{end}
+
+{skip 3}-{skip 2}Победить Леона{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Победить Бернхардта{end}
+
+{skip 3}-{skip 2}Победить Бозела{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить войско Имельды{end}
+
+{skip 10}за 23 хода{end}
+
+{end}
+
+{skip 3}-{skip 2}Не удалось добыть корабль{end}
+
+{skip 10}за 23 хода{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{skip 10}за 18 ходов{end}
+
+{end}
+
+{skip 3}-{skip 2}Прошло более 18 ходов{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Враги уносят Светлый жезл{end}
+
+{skip 10}за край карты{end}
+
+{skip 3}-{skip 2}Победить Соню{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить Бернхардта{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Победить Соню{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить Бернхардта{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Победить Владыку вампиров,{end}
+
+{skip 10}Эст и Оста{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Победить Имельду{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{skip 10}за 16 ходов{end}
+
+{end}
+
+{skip 3}-{skip 2}Прошло более 16 ходов{end}
+
+{end}
+
+{skip 3}-{skip 2}Победить Имельду{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Все жители погибают{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Джессика погибает{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Враги уносят Светлый жезл{end}
+
+{skip 10}за край карты{end}
+
+{skip 3}-{skip 2}Убить Соню{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Взять Светлый жезл{end}
+
+{skip 10}и дойти до края карты{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{skip 3}-{skip 2}Враги уносят Светлый жезл{end}
+
+{skip 10}за край карты{end}
+
+{skip 3}-{skip 2}Убить Соню{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить Бернхардта{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Победить Лестера{end}
+
+{skip 10}за 19 ходов{end}
+
+{end}
+
+{skip 3}-{skip 2}За 19 ходов победы нет{end}
+
+{end}
+
+{skip 3}-{skip 2}Победить Шери{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Завладеть Лангриссером{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{end}
+
+{skip 3}-{skip 2}Потомки Света{end}
+
+{skip 10}забирают Лангриссер{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Враги уходят через{end}
+
+{skip 10}верхний край карты{end}
+
+{skip 3}-{skip 2}Победить Аарона{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Победить всех, кроме Лианы{end}
+
+{skip 3}-{skip 2}Эгберт берёт Лиану в плен{end}
+
+{end}
+
+{skip 3}-{skip 2}Лиана гибнет или сбегает{end}
+
+{end}
+
+{skip 3}-{skip 2}Победить Бозела{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Победить Соню или убедить{end}
+
+{skip 10}её покинуть Бозела{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить Бозела{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить Лестера{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить Шери{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить Джессику{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить Лестера{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить Джессику{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Победить Соню или убедить{end}
+
+{skip 10}её покинуть Бозела{end}
+
+{end}
+
+{skip 3}-{skip 2}Бернхардт погибает{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить Бозела{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Победить Эгберта{end}
+
+{skip 10}и Бернхардта{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить Скотта и Лорена{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Скотт и Лорен уходят через{end}
+
+{skip 10}верхний край карты{end}
+
+{skip 3}-{skip 2}Победить всех, кроме Лианы{end}
+
+{skip 3}-{skip 2}Соня берёт Лиану в плен{end}
+
+{end}
+
+{skip 3}-{skip 2}Лиана гибнет или сбегает{end}
+
+{end}
+
+{skip 3}-{skip 2}Победить Бернхардта{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить Варгаса{end}
+
+{skip 10}за 20 ходов{end}
+
+{end}
+
+{skip 3}-{skip 2}За 20 ходов победы нет{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить Имельду{end}
+
+{skip 10}за 25 ходов{end}
+
+{end}
+
+{skip 3}-{skip 2}За 25 ходов победы нет{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить всех врагов{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить Бернхардта{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить всех врагов{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Победить Варгаса и Имельду{end}
+
+{skip 10}за 20 ходов{end}
+
+{end}
+
+{skip 3}-{skip 2}За 20 ходов победы нет{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить Бернхардта{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{skip 3}-{skip 2}Вновь пробудить руины{end}
+
+{end}
+
+{skip 3}-{skip 2}За 20 ходов победы нет{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить Люширис{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Разбить всех врагов{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Победить Уки{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Победить ведьму{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить Бозела{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить Лестера{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить Шери{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить Джессику{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить Бозела{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Победить Хаоса{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}
+
+{skip 3}-{skip 2}Убить Бернхардта и Бозела{end}
+
+{end}
+
+{end}
+
+{end}
+
+{end}

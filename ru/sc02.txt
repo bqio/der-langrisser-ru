@@ -136,7 +136,7 @@
 
 Удваивает получаемый опыт.{end}
 
-АТ{skip 2}-{skip 3}4 ЗЩ{skip 2}-{skip 3}3 А{skip 2}-{skip 3}2 EXP{skip 2}*{skip 3}2{end}
+АТ{skip 2}-{skip 3}4 ЗЩ{skip 2}-{skip 3}3 А{skip 2}-{skip 3}2 Опыт{skip 2}*{skip 3}2{end}
 
 Сияющий кристалл{end}
 
