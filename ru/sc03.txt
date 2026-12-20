@@ -1604,24 +1604,24 @@ gods from whence it all began.{06}{07}
 
 {font4}{skip 54}Сценарий ?1
 {font4}{skip 52}Х{font0}рам мускулов{06}{07}
-Through careful inspection,
-{02} found a hidden
-passageway within the holy
-sanctuary, Reitel.{06}{07}
-Curious where the path could lead,
-the companions decided to explore.{06}{07}
-As they emerged from the end of
-the passage, the companions
-were greeted by mysterious,
-male statues, shiny with Vaseline.{06}{07}
-The statues, flexing as though their
-muscles would crack the granite
-from which they were carved, drew
-looks of awe from the ladies ...{06}{07}
-Suddenly, a mysterious voice
-boomed from the distance ...
-"You boys need to pump up
-if you hope to win!"{06}{07}
+{skip 8}Тщательно осмотрев
+{skip 8}святилище Рейтель,
+{skip 8}{02} нашёл
+{skip 8}потайной ход.{06}{07}
+{skip 8}Куда он ведёт? Друзья
+{skip 8}решили это выяснить.{06}{07}
+{skip 8}В конце хода их встретили
+{skip 8}загадочные статуи мужчин,
+{skip 8}так и лоснившиеся
+{skip 8}от вазелина.{06}{07}
+{skip 8}Казалось, мускулы вот-вот
+{skip 8}разорвут гранит,
+{skip 8}из которого их высекли.
+{skip 8}Дамы не сводили глаз...{06}{07}
+{skip 8}Вдруг вдалеке прогремел
+{skip 8}таинственный голос...
+{skip 8}"Хотите победить,
+{skip 8}мальчики? Качайтесь!"{06}{07}
 * Победа
 {skip 3}-{skip 2}Разбить всех врагов
 * Поражение
@@ -1630,21 +1630,20 @@ if you hope to win!"{06}{07}
 
 {font4}{skip 54}Сценарий ?2
 {font4}{skip 43}В{font0}ремя викторины!{06}{07}
-Having crossed the bridge,
-the Descendants of Light
-discovered a mysterious cave
-at the foot of the bridge.{06}{07}
-Curious what the cave may contain,
-the companions cautiously entered
-the mouldering interior.{06}{07}
-It was but a few steps before they
-came upon the programming staff,
-armed to the teeth and ready to grill
-them on their Masayan knowledge.{06}{07}
-Kanio, the master of ceremonies,
-offered the companions a special
-prize if they could answer all
-his questions correctly ...{06}{07}
+{skip 8}Перейдя мост, Потомки Света
+{skip 8}заметили у его подножия
+{skip 8}таинственную пещеру.{06}{07}
+{skip 8}Любопытство взяло верх.
+{skip 8}Друзья осторожно шагнули
+{skip 8}в затхлую темноту.{06}{07}
+{skip 8}Программисты, вооружённые
+{skip 8}до зубов, тут же устроили
+{skip 8}им экзамен на знание
+{skip 8}игр "Масая".{06}{07}
+{skip 8}Ведущий Канио пообещал
+{skip 8}друзьям особый приз, если
+{skip 8}они верно ответят на все
+{skip 8}его вопросы...{06}{07}
 * Победа
 {skip 3}-{skip 2}Победить Уки
 * Поражение
@@ -1653,19 +1652,19 @@ his questions correctly ...{06}{07}
 
 {font4}{skip 54}Сценарий ?3
 {font4}{skip 34}Г{font0}де-то я тебя видел{06}{07}
-Having crossed the bridge,
-the imperial forces discovered
-a mysterious cave at the
-foot of the bridge.{06}{07}
-Curious what the cave may
-contain, the company cautiously
-entered the mouldering interior.{06}{07}
-Within stood a lone witch protected
-by her fiery companions.{06}{07}
-But little did the companions
-know, the simple-looking witch
-possessed a secret power they
-could never have imagined ...{06}{07}
+{skip 8}Перейдя мост, имперские
+{skip 8}войска заметили
+{skip 8}у его подножия
+{skip 8}таинственную пещеру.{06}{07}
+{skip 8}Любопытство взяло верх.
+{skip 8}Спутники осторожно шагнули
+{skip 8}в затхлую темноту.{06}{07}
+{skip 8}Внутри стояла одинокая
+{skip 8}ведьма. Её охраняли
+{skip 8}огненные спутники.{06}{07}
+{skip 8}Никто и вообразить не мог,
+{skip 8}какая сила таилась в этой
+{skip 8}неприметной с виду ведьме...{06}{07}
 * Победа
 {skip 3}-{skip 2}Победить ведьму
 * Поражение
