@@ -1,0 +1,1285 @@
+
+{skip 74}{font4}Х{font0}эйн
+{skip 38}{font4}М{font0}аг {font4}п{font0}ротив {font4}в{font0}оли{06}{07}
+Юный маг Хэйн и {02}
+отправились в путь, чтобы
+избавить Эль-Саллию от
+войн.{06}{07}
+Мастерство Хэйна помогло
+одолеть империю Рейгард
+и силы Тьмы во главе
+с Бозелом.{end}
+
+
+{skip 74}{font4}H{font0}ein
+{skip 28}{font4}W{font0}arlock of {font4}R{font0}ayguard{06}{07}
+Hein followed {02}
+and sided with the Empire.{06}{07}
+Destroying Kalxath's
+Army of Light was
+tough on his emotions.{06}{07}
+However, Hein firmly
+believed in the Kaiser's vision
+of an ideal world.{06}{07}
+Without a doubt, the support
+Hein brought to the field of war
+wrought terror on his enemies.{end}
+
+
+{skip 74}{font4}H{font0}ein
+{skip 34}{font4}H{font0}erald of {font4}D{font0}arkness{06}{07}
+Hein reluctantly followed
+the decision of
+{02} to join B{3a}ser.{06}{07}
+Hein helped demolish
+the Empire and slay the
+Descendants of Light.{end}
+
+
+{skip 74}{font4}H{font0}ein
+{skip 13}{font4}G{font0}rand {font4}W{font0}izard of {font4}E{font0}l {font4}S{font0}allia{06}{07}
+The young sorcerer
+Hein stayed with {02}
+until the very end.{06}{07}
+His choice was self-gratifying,
+having learnt many
+new things along the way.{06}{07}
+With his help, {02}
+crushed the Empire, killed
+B{3a}ser, and put an end to the
+Descendants of Light.{end}
+
+В бою Хэйн ничем не
+выделялся, но его магия
+очень пригодилась на войне.{end}
+
+Знакомство со Скоттом
+вдохновило Хэйна на
+замечательные труды по
+стратегии.{06}{07}
+Хэйн так искусно владел
+всеми видами магии, что
+даже тяжёлые бои удавалось
+выиграть почти без потерь.{end}
+
+Юный маг поневоле стал
+храбрецом и не дрогнул
+даже в самые трудные
+минуты.{06}{07}
+После войны Хэйн решил
+объехать континент
+и отточить своё мастерство.{06}{07}
+В пути он узнал так много
+нового, что трудно даже
+представить, как он теперь
+силён.{end}
+
+Спустя несколько лет Хэйн
+вернулся к людям и открыл
+свою лабораторию.{06}{07}
+Изучая древнюю магию, он
+восстановил немало могучих
+забытых заклинаний.{06}{07}
+Произнести их могли лишь
+немногие из величайших
+магов Эль-Саллии.{06}{07}
+Благодаря упорному труду
+Хэйн стал самым
+могущественным из
+известных магов страны.{06}{07}
+Вскоре совет магов возвёл
+в его честь башню. Там Хэйн
+и поныне живёт припеваючи.{06}{07}
+Ещё многие поколения
+учеников будут знать Хэйна
+как величайшего мага
+Эль-Саллии.{end}
+
+Через несколько лет Хэйн
+оставил странствия и завёл
+лабораторию.{06}{07}
+Там он изучал простые
+и безопасные для новичков
+заклинания и написал о них
+книгу.{06}{07}
+Книга сразу завоевала
+успех. Доход от неё
+обеспечил Хэйну безбедную
+жизнь.{06}{07}
+Нехитрые чары из его книги
+"Магия для всех" облегчили
+людям повседневные заботы.{06}{07}
+Простые люди полюбили
+Хэйна. Благодаря ему многие
+мальчишки и девчонки
+взялись изучать магию.{end}
+
+Хэйн часто получал раны
+в бою. Быть может, он
+переоценивал свои силы.{06}{07}
+Несколько раз побывав на
+краю гибели, он решил
+держаться подальше от битв
+и осел на одном месте.{end}
+
+Спустя несколько лет Хэйн
+устроил лабораторию
+в глухой деревушке.{06}{07}
+Там он постиг тайну чар
+возрождения, благодаря
+которым Джессика пережила
+столько поколений.{06}{07}
+Никто не знает, решился ли
+Хэйн применить их. Вот уже
+какое-то время от него нет
+вестей.{end}
+
+Через несколько лет Хэйн
+построил лабораторию по
+собственному замыслу.{06}{07}
+В ней он изучал запретную
+магию призыва существ из
+потустороннего мира.{06}{07}
+Видно, Хэйн переоценил свои
+силы. Мелкий демон вышел из
+повиновения и увлёк его
+в воронку.{06}{07}
+С тех пор о Хэйне ни слуху
+ни духу.{06}{07}
+В круге призыва осталась
+лишь железная гантель,
+густо смазанная вазелином.{end}
+
+
+{skip 70}{font4}R{font0}ohga
+{skip 15}{font4}W{font0}orld {font4}F{font0}amous {font4}M{font0}ercenary{06}{07}
+The roaming mercenary, Rohga,
+with {02} and the
+Empire, united El Sallia at last.{end}
+
+
+{skip 70}{font4}R{font0}ohga
+{skip 39}{font4}T{font4}he B{font0}lood {font4}H{font0}ound{06}{07}
+The roaming mercenary,
+Rohga, followed {02} to
+attempt to govern the
+land single-handedly.{06}{07}
+But because of unique events,
+he ended up helping B{3a}ser
+and {02} conquer all
+mankind and crush all opposition.{end}
+
+
+{skip 70}{font4}R{font0}ohga
+{skip 8}{font4}W{font0}ealthiest {font4}M{font0}ercenary {font4}A{font0}live{06}{07}
+The roaming mercenary,
+Rohga, followed {02} to
+attempt to govern the
+land single-handedly.{06}{07}
+Not only did it succeed, it
+paid off big. Rohga could test his
+might against B{3a}ser, the Empire
+and the Descendants of Light.{end}
+
+Although Rohga's skills were
+not top-notch, his mere
+presence was quite daunting.{end}
+
+Rohga's almost savage
+battle skills were unmatched
+on the battlefield.{06}{07}
+Cutting a bloody swath through
+enemies, Rohga was one of the
+most feared opponents during
+this most excruciating war.{end}
+
+And he who ravaged his
+enemies bore not a single
+wound from this conflict.{06}{07}
+Rohga truly is, undeniably,
+El Sallia's ultimate swordsman.{end}
+
+However, still working on
+his swordsmanship, Rohga was
+wounded from time to time.{end}
+
+After the war, Rohga examined
+his overall objectives for
+fighting with {02} ...{06}{07}
+It all boiled down to trying to
+convince his kid sister, Sonya,
+to give up her hate for humans
+fuelled by B{3a}ser's manipulation.{06}{07}
+However, Sonya is no longer
+in this world ... She died in front
+of his very eyes, and Rohga
+could not live with himself.{06}{07}
+Grief-stricken, Rohga parted
+with {02} and allies for
+his own reasons and left on
+a journey to the world's edge.{06}{07}
+No one has
+seen him since ...{end}
+
+Though discomforted by her
+coldness, Rohga was content
+to be with his little sister.{06}{07}
+Now under command of B{3a}ser,
+Rohga fights an endless war
+on humanity, but at least he
+can be next to his sister, Sonya.{end}
+
+Breaking through all odds,
+Rohga never lost hope
+for Sonya, rushing to her side.{06}{07}
+Rohga successfully warmed her
+heart, and together they lent
+{02} power to build
+peace for demons and humans.{end}
+
+{skip 70}{font4}Л{font0}иана
+{skip 51}{font4}Ж{font0}рица {font4}С{font0}вета{06}{07}
+Лиане, жрице Света,
+с рождения была уготована
+жизнь, полная борьбы.{06}{07}
+В тяжелейшие минуты её
+поддерживал {02},
+и Лиана ни разу не
+дрогнула.{06}{07}
+Вместе с ней {02}
+одолел силы зла
+и расстроил планы Империи.{end}
+
+Даже в самых жестоких боях
+она ни разу не отступила
+и сражалась до конца.{end}
+
+Но тяжёлые бои были ей не
+по силам. Её часто ранили.{06}{07}
+Порой вместо помощи от неё
+были одни хлопоты,
+и {02} с друзьями
+заботились о ней.{end}
+
+Её молитвы исцеляли раны.
+Сколько раз её чары
+выручали отряд, который вёл
+{02}!{end}
+
+В бою она не отличилась
+ничем особенным.{06}{07}
+Зато благодаря её
+целительной магии друзья
+уверенно шли в бой, не
+боясь гибели.{end}
+
+Вернулся мир, но война
+оставила множество детей
+сиротами.{06}{07}
+Добрая Лиана, хоть и сама
+была бедна, с большим
+трудом открыла приют.{06}{07}
+Она заботилась о детях,
+стараясь дать им шанс на
+лучшую жизнь.{end}
+
+Нужда отступила, когда
+несколько лет спустя
+к Лиане заглянул {02}
+.{06}{07}
+В странствиях {02}
+в одиночку уладил спор
+трёх держав.{06}{07}
+Всю полученную награду
+{02} пожертвовал
+приюту.{06}{07}
+Теперь за приют можно было
+не тревожиться. Когда
+{02} позвал Лиану
+в дорогу, она согласилась.{06}{07}
+Вместе они гасят распри по
+всему континенту, чтобы
+дети выросли в новую,
+светлую эпоху мира.{end}
+
+Один богач проникся к ней
+сочувствием и предложил ей
+руку и сердце.{06}{07}
+Даже выйдя за него замуж,
+Лиана не оставила приют. Со
+временем её стали почитать
+как святую.{end}
+
+
+{skip 72}{font4}L{font0}iana
+{skip 42}{font4}P{font0}uppet {font4}P{font0}riestess{06}{07}
+Before B{3a}ser's dark magic,
+Liana was the Maiden of Light
+and so full of life.{06}{07}
+But she began anew as a
+Dark Priestess. All who looked
+at her could scarce imagine the
+emptiness within her soul.{end}
+
+Along with {02}, she
+laid waste to the Imperial Army
+and her former companions.{06}{07}
+Liana gave everything
+she had to lead the
+Forces of Darkness to victory.{end}
+
+However, being unskilled
+in battle, she could not
+contribute anything major.{end}
+
+After the battle, the continental
+cleansing began under
+B{3a}ser's Army of Darkness.{06}{07}
+Her name became
+synonymous with fear. The
+people looked upon Liana as if
+she was the Angel of Death.{end}
+
+Later on, from some accidental
+coincidence, B{3a}ser's
+spell on Liana had broken.{06}{07}
+Realising what she had done,
+Liana threw herself into
+Lake Baldea, never to return ...{end}
+
+{skip 74}{font4}Ш{font0}ери
+{skip 28}{font4}П{font0}ринцесса {font4}в{font0} {font4}к{font0}летке{06}{07}
+Шери, принцесса Калзаса из
+рода Потомков Света,
+сокрушила имперскую армию
+и силы Тьмы.{06}{07}
+Так она помогла вернуть
+мир на родную землю.{06}{07}
+Шери исполнила своё
+предназначение, защитив
+Лангриссер, Меч Света.{end}
+
+Шери росла сорванцом.
+Упрямства и таланта
+к фехтованию ей было не
+занимать.{06}{07}
+На войне она не совершила
+великих подвигов, но на неё
+можно было положиться.{end}
+
+Когда Шери неслась в атаку,
+люди восхищённо называли
+её ангелом.{06}{07}
+Её отвага придавала сил
+друзьям и заставляла
+врагов дрожать от страха.{end}
+
+Шери слыла лучшей ученицей
+старого мечника Аарона.{06}{07}
+За долгие годы тяжёлых
+боёв она ни разу не
+получила серьёзной раны.{06}{07}
+После войны потянулись
+мирные, скучные дни.
+Однажды Шери это надоело,
+и она сбежала из замка.{end}
+
+Недавно пошли слухи о юной
+могучей воительнице, борце
+за справедливость.{06}{07}
+Впрочем, все знали, что это
+Шери вновь взялась за
+старое под именем
+Таинственного рыцаря.{06}{07}
+Зная её характер, люди не
+сомневались, что рано или
+поздно ей наскучат
+странствия и она вернётся.{end}
+
+Вскоре заговорили
+о воительнице, назвавшейся
+Таинственным рыцарем.{06}{07}
+Она одна одолела свирепого
+дракона. Кит отправил отряд
+на поиски девушки, но её
+и след простыл.{06}{07}
+Кит знал её нрав и был
+уверен, что рано или поздно
+ей наскучат странствия
+и она вернётся в замок.{end}
+
+Даже получая тяжёлые раны,
+Шери отважно продолжала
+бой.{06}{07}
+Именно такой её запомнили
+жители Калзаса.{06}{07}
+После войны потянулись
+мирные, скучные дни.
+Однажды Шери это надоело,
+и она сбежала из замка.{end}
+
+Позже Шери одна сразила
+лютого дракона, но сама
+получила тяжёлую рану.{06}{07}
+Её привезли в замок, где
+Шери чудом избежала смерти.{06}{07}
+И всё же она втайне ждёт
+случая снова сбежать из
+замка.{end}
+
+Позже прошёл слух, что
+некая воительница погибла
+в бою с драконом.{06}{07}
+Так и не удалось узнать
+наверняка, была ли это Шери.{end}
+
+{skip 70}{font4}С{font0}котт
+{skip 33}{font4}О{font0}дарённый {font4}р{font0}ыцарь{06}{07}
+Рыцарь Салрата Скотт
+вернулся домой со
+множеством наград за
+отличную службу.{end}
+
+{skip 70}{font4}С{font0}котт
+{skip 33}{font4}О{font0}дарённый {font4}р{font0}ыцарь{06}{07}
+Поход, который возглавил
+{02}, мало что дал
+Скотту. Он вернулся
+в Салрат.{06}{07}
+Его отец Лорен едва
+скрывал радость при виде
+любимого сына.{end}
+
+Три года спустя на город
+напала уцелевшая стая
+чудовищ.{06}{07}
+Скотт быстро построил
+отряды и без труда
+уничтожил чудовищ.{end}
+
+Три года спустя на город
+напала уцелевшая стая
+чудовищ.{06}{07}
+Скотт бился отчаянно, но
+сумел спасти лишь себя.{06}{07}
+Видя разорение города
+и сознавая своё бессилие,
+он молча ушёл в неведомые
+края.{end}
+
+{skip 77}{font4}К{font0}ит
+{skip 40}{font4}В{font0}ассал {font4}К{font0}алзаса{06}{07}
+Многочисленные награды
+прославили Кита по всей
+стране.{06}{07}
+Он вернулся служить
+в замок, надеясь на скорое
+возвращение королевы Шери.{06}{07}
+Престол Калзаса
+принадлежал ей по праву
+рождения.{06}{07}
+День и ночь Кит вместе
+с солдатами трудился над
+восстановлением Калзаса.{end}
+
+{skip 77}{font4}К{font0}ит
+{skip 40}{font4}В{font0}ассал {font4}К{font0}алзаса{06}{07}
+Кит с честью командовал
+небесными рыцарями,
+гордостью Калзаса.{06}{07}
+Но теперь он ушёл на покой,
+оставив сражения молодым
+воинам королевства.{06}{07}
+Кит многое сделал для
+восстановления Калзаса.{end}
+
+Для защиты окрестных
+деревень Кит создал отряд
+охотников на чудовищ.{06}{07}
+Юные бойцы охраняли
+дальние селения от набегов
+разъярённых чудовищ.{end}
+
+Спасая красавицу из лап
+чудовища, Кит влюбился
+в неё. Вскоре они
+поженились.{06}{07}
+Прошло всего пару лет,
+и благодаря усердию Кита
+чудовищ в Калзасе почти не
+осталось.{end}
+
+Увы, все затеи Кита
+оборачивались против него.{06}{07}
+Однажды он бросился
+спасать девушку из лап
+мерзкого чудовища и погиб...{end}
+
+{skip 67}{font4}Л{font0}естер
+{skip 47}{font4}М{font0}орской {font4}в{font0}олк{06}{07}
+Вернув долг Джессике,
+Лестер отправился
+устраивать собственную
+жизнь.{06}{07}
+Довольный своей службой на
+войне, он отложил мечи,
+решив жить мирно и честно.{06}{07}
+И вот, когда воспоминания
+о войне начали тускнеть...{end}
+
+{skip 67}{font4}Л{font0}естер
+{skip 47}{font4}М{font0}орской {font4}в{font0}олк{06}{07}
+Может, на войне ему не
+хватило умения, но Лестер
+вернулся на службу
+к Джессике.{06}{07}
+Когда после возрождения
+к Джессике вернулись все
+её силы, в охране она
+больше не нуждалась.{06}{07}
+Лестер поселился
+в соседней деревне и топил
+горе в пряном роме, пытаясь
+забыть ужасы войны.{end}
+
+Лестер услышал, что
+огромная тварь держит
+в страхе всю местную бухту.{06}{07}
+Кровь закипела в его жилах.
+Лестер бросился в бой
+и после героической
+схватки одолел чудовище.{06}{07}
+Обрадованные жители порта
+щедро его наградили.{06}{07}
+Он купил корабль, нанял
+команду и пустился
+в неизведанные воды за
+приключениями.{end}
+
+Прослышав о бесчинствах
+пиратов в местных
+трактирах, Лестер ринулся
+в бой.{06}{07}
+В одном из трактиров
+буянил пиратский главарь.
+Лестер с боем прорвался
+сквозь толпу внутрь...{06}{07}
+Больше его не видели. Никто
+не знает, забили его там до
+смерти или случилось
+что-то другое.{06}{07}
+Поговаривают, будто видели
+пирата, похожего на
+Лестера, но поручиться за
+это никто не берётся...{end}
+
+{skip 70}{font4}А{font0}арон
+{skip 28}{font4}С{font0}тарый {font4}м{font0}астер {font4}м{font0}еча{06}{07}
+Аарон очень любил детей
+и вновь открыл школу, где
+учил ребят владеть мечом.{end}
+
+Видимо, благодаря славе
+Шери многие вельможи
+просили его учить своих
+детей.{06}{07}
+Школу Аарона считали
+лучшей на континенте.{end}
+
+Дети любили слушать, как он
+уцелел в самых опасных
+сражениях.{06}{07}
+Вскоре вся городская
+детвора знала дедушку
+Аарона, непревзойдённого
+рассказчика.{end}
+
+Может, потому многие
+и вызывали его на поединок,
+желая завладеть школой.{06}{07}
+Но никто не превзошёл его
+во владении мечом.{06}{07}
+Среди детей он мирно
+и счастливо прожил остаток
+своих дней...{end}
+
+Однако старые боевые раны
+дали о себе знать.{06}{07}
+В окружении учеников он
+тихо скончался с лёгкой
+улыбкой на губах.{06}{07}
+Говорят, он был счастлив
+встретить смерть среди
+учеников, вдали от залитого
+кровью поля боя.{end}
+
+{skip 74}{font4}Л{font0}ана
+{skip 54}{font4}Ж{font0}рица {font4}Т{font0}ьмы{06}{07}
+Лана справилась с горем от
+злодеяний, совершённых ею
+под властью Бозела.{06}{07}
+Она отправилась в Эстул
+и поступила на службу
+к верховным жрецам
+великого храма Люширис.{end}
+
+За глубокую веру, доброту
+и сострадание Лану возвели
+в сан архиепископа Эстула.{06}{07}
+С тех пор Лана посвятила
+себя созданию мира без
+войн.{06}{07}
+Она прожила долгую жизнь,
+и много лет спустя её чтили
+как легендарную святую.{end}
+
+Долгие годы Лана была
+счастлива искупать вину, но
+здоровье её стало слабеть.{06}{07}
+Перед смертью Лана успела
+создать чудесное лекарство
+от свирепствовавшей чумы.{06}{07}
+Увидев, что лекарство
+действует, она тихо
+угасла... Говорят, на лице её
+сияла добрая улыбка.{end}
+
+С тех пор Лана посвятила
+жизнь избавлению мира от
+боли и страданий.{06}{07}
+Она отправилась в путь
+одна. Её доброта тронула
+сердца многих людей.{end}
+
+Лане так и не удалось
+закончить работу над
+лекарством от чумы.{06}{07}
+Она ушла из жизни
+с выражением глубокой
+скорби на лице...{end}
+
+После долгих трудов Лана
+нашла лекарство от быстро
+распространявшейся чумы.{end}
+
+После войны всему
+континенту грозила
+смертельная чума.{06}{07}
+Лана отчаянно искала
+лекарство и при этом
+случайно заразилась сама.{end}
+
+
+{skip 73}{font4}L{font0}{37}na
+{skip 48}{font4}D{font0}ark {font4}P{font0}rincess{06}{07}
+Kidnapped by B{3a}ser as an
+infant, L{37}na, the elder twin
+of Liana, had been raised as
+the evil Dark Princess.{end}
+
+She had near limitless ability to
+channel dark energy to
+enhance her magical abilities.{06}{07}
+This aided the men of B{3a}ser
+and {02} to easily lay
+waste to any opposition on
+their path to complete victory.{end}
+
+Although her magic affinity was
+outstanding, she was not
+meant to endure the long battles.{06}{07}
+In the end, she
+was simply a tool used
+to unseal Alhazard.{end}
+
+L{37}na married B{3a}ser in an
+unholy ceremony shortly after
+continental cleansing began.{06}{07}
+Ruling from her dark throne
+of human bones, L{37}na lived
+on as the Queen of Darkness.{end}
+
+Perhaps due to the shock of
+her wounds during the battles,
+B{3a}ser's spell had broken.{06}{07}
+After realising the atrocities
+she committed during
+the war, L{37}na snapped and
+ran off screaming in horror.{06}{07}
+She has never been seen since.{end}
+
+
+{skip 70}{font4}E{font0}gbert
+{skip 19}{font4}M{font0}an {font4}F{font0}ighting the {font4}D{font0}ivine{06}{07}
+Grand Sorcerer Egbert, head
+of the Dark Dragon Sorcerers,
+was aide to the Kaiser himself.{06}{07}
+He has been praised as one of
+El Sallia's most intelligent men.
+His magic and sharp insight
+influenced even politicians.{end}
+
+It was his abundant knowledge
+and wit that allowed him
+to achieve great success.{06}{07}
+Leaving his position in the
+Dark Dragon Sorcerers open to
+young Hein, Egbert began a new
+agenda to advise Bernhardt.{06}{07}
+He aided the capitulations
+and peace negotiations amongst
+many nations of El Sallia.{end}
+
+Though he had great potential
+as the Kaiser's adviser, he
+depended on others in battle.{end}
+
+Egbert finally succeeded and
+fulfilled his dream of wiping
+darkness from the world ...{06}{07}
+However, due to the forbidden
+magic Egbert wielded in order
+to fight off the darkness, his
+soul deteriorated over time.{end}
+
+Egbert was able to live longer
+by abstaining from using magic
+after El Sallia's unification.{06}{07}
+He used his wisdom for peace,
+and, due to his commitment and
+ability, he was praised as the
+greatest sage of the continent.{end}
+
+The wounds he received
+in war had further shortened
+his already waning life.{06}{07}
+Shortly before the
+continent unified, he was
+found cold in his chair.{06}{07}
+A draft of what would become
+the Peace Treaty of Rayguard
+lay nestled in his arms ...{end}
+
+
+{skip 74}{font4}L{font0}eon
+{skip 21}{font4}L{font0}egendary {font4}B{font0}lue {font4}D{font0}ragon{06}{07}
+Leon's dream of a united land
+was inspired by the Rayguard
+Kaiser. The knight offered
+everything to the young Empire.{end}
+
+Though young, due to his great
+tactical abilities, he secured
+victories, but nothing amazing.{end}
+
+Due to his youth, Leon lacked
+the experience needed to
+command his troops in battle.{06}{07}
+Unfortunately, this also applied
+to himself, and he sustained
+many near fatal wounds in war.{end}
+
+Recognised for distinguished
+service, Bernhardt gave him
+Kalxath as his own territory.{06}{07}
+Kalxath's citizens had mixed
+feelings, but Leon won
+the hearts of his people
+with his superb governance.{06}{07}
+And so, Kalxath then
+became a prominent city on the
+continent and knew prosperity
+as it never had before.{end}
+
+His loyalty was recognised by
+Bernhardt, and he received
+Kalxath as his own territory.{06}{07}
+He governed Kalxath as justly
+as he could. However, he was
+assassinated by a loyalist who
+stole into his bed chamber.{end}
+
+With his exceptional tactics
+and chivalry he commanded
+the Imperial Blue Dragon Knights.{06}{07}
+Leon is now regarded as a
+legendary hero amongst
+the people of the Empire.{end}
+
+
+{skip 68}{font4}V{font0}argas
+{skip 34}{font4}T{font0}he {font4}B{font0}rave {font4}G{font0}eneral{06}{07}
+Though Vargas experienced
+many battles during
+the war, he could not live
+up to his own expectations.{end}
+
+
+{skip 68}{font4}V{font0}argas
+{skip 34}{font4}T{font0}he {font4}B{font0}rave {font4}G{font0}eneral{06}{07}
+The tactics of the
+Blazing Dragon Army under
+Vargas were recognised.{06}{07}
+The corps' outstanding bravery
+and loyalty had been praised, and
+the General could hardly hold
+back his pride for his men.{end}
+
+He wanted his daughter, Emilia,
+born in the midst of war, and
+wife, Eliza, to live safe lives.{06}{07}
+Vargas bravely battled on,
+and now, with his dream
+granted, there is none to fight.{06}{07}
+He smiles wryly, feeling as if
+something is missing in his life.{end}
+
+One day, Vargas was caught
+in a trap when heading to
+suppress a border skirmish.{06}{07}
+Numerous boulders dropped
+from ledges onto his troops.{06}{07}
+Vargas heroically used his
+own body as a shield to protect
+his comrades, saving everyone's
+lives ... except his own ...{end}
+
+
+{skip 69}{font4}I{font0}melda
+{skip 40}{font4}Q{font0}ueen of {font4}C{font0}ruelty{06}{07}
+Though she was rumoured to
+be a cold and merciless general,
+Imelda ended up being a mere
+woman with a foul mouth.{end}
+
+
+{skip 69}{font4}I{font0}melda
+{skip 41}{font4}Q{font0}ueen of {font4}V{font0}anity{06}{07}
+Her beautiful, showy appearance
+and her cold, merciless nature
+helped Imelda maintain
+strict control over her division.{end}
+
+After the Empire unified the
+continent, she gained a coastal
+territory from Bernhardt.{06}{07}
+She named the land to
+"The Kingdom of Imelda."
+Reigning as the first Queen, she
+spent her days acting selfishly.{end}
+
+She began to search for
+a husband who would meet
+her high demands.{06}{07}
+However, that rumour began
+to circulate, and fewer ships
+stopped at her port,causing the
+kingdom to wither away.{end}
+
+Using her knowledge
+from the war, she began
+trading overseas.{06}{07}
+Gaining massive wealth
+in the blink of an eye, this
+allowed her to pursue her
+luxurious way of life ...{end}
+
+Although skilled at military
+tactics, she could not govern
+as well as she wanted to.{06}{07}
+Due to this, her people
+lived in poverty, but rumour
+has it the people said nothing
+out of fear of retribution.{end}
+
+Imelda's selfish, extravagant
+behaviour created resentment
+in the hearts of the populous.{06}{07}
+One day, after gulping
+down a bottle of wine she had
+received, she suddenly fell
+to the floor and died.{end}
+
+
+{skip 70}{font4}S{font0}onya
+{skip 21}{font4}G{font0}irl of the {font4}D{font0}emon {font4}T{font0}ribe{06}{07}
+Her big brother Rohga finally
+reached her heart, and Sonya
+gladly joined the fight
+for continental unification.{end}
+
+
+{skip 70}{font4}S{font0}onya
+{skip 17}{font4}F{font0}aithful {font4}S{font0}ervant of {font4}B{font0}{3a}ser{06}{07}
+Saved by the Dark One, B{3a}ser,
+from the persecution of humans,
+Sonya chose the path of killing
+for him and the Demon Tribe.{end}
+
+
+{skip 70}{font4}S{font0}onya
+{skip 21}{font4}A{font0}mbassador of {font4}E{font0}l {font4}S{font0}allia{06}{07}
+Persuaded by Rohga and
+{02} to fight along with
+them, Sonya strove to achieve
+peace for humans and demons.{06}{07}
+{02} granted her the
+rank of Ambassador
+of El Sallia while she
+travelled to and from Velzeria.{06}{07}
+She worked hard for a world
+where both races could
+live peacefully without
+any enmity for one another.{end}
+
+Many had great expectations
+for the new member,
+though sadly, she let them down.{end}
+
+She returned {02} and
+the others' expectations as an
+ally and continued to do so.{end}
+
+It was then that
+the Forces of Darkness
+reigned in El Sallia.{06}{07}
+The humans who persecuted her
+now fawned on her for mercy.
+Looking at the pitiful sight, she
+saw her revenge was complete.{end}
+
+Sonya learnt how to trust
+from Rohga and {02}
+and threw away her hatred.{06}{07}
+The people of her home town
+welcomed her after hearing of
+B{3a}ser's scheme, and Sonya lived
+happily along with her brother.{end}
+
+Through her painful memories
+and injuries, Sonya grew to fear
+blood and slowly quit fighting.{06}{07}
+What awaited her were the cold
+reactions of humans. For she
+who carries the blood of
+demons, peace is still far away.{end}
+
+
+{skip 74}{font3}Esto
+{font3}{skip 27}{font3}Sliver of Darkness{06}{07}
+{font3}{font0}Being of a different nature,
+even among the demons, Esto
+used her skills as a parasite
+to their full potential.{06}{07}
+Esto fought for the Demon Tribe
+along with Sonya to the end.{end}
+
+
+{skip 74}{font3}Esto
+{font3}{skip 35}{font3}Parasitic Justice{06}{07}
+{font3}{font0}After regaining self-control
+after B{3a}ser's death, Esto
+fought for a world where
+humans and demons could coexist.{end}
+
+Skilful in unique combat styles,
+Esto's ability brought
+victory through many battles.{06}{07}
+Later, Esto's abilities had been
+recognised, and she was chosen
+lead the demons that were
+in {02}'s Navy.{end}
+
+Esto's unique abilities that
+came with her creation
+are diminishing over time.{06}{07}
+When B{3a}ser's spell
+has fully worn off, Esto will
+most likely lose her life.{end}
+
+
+{skip 72}{font3}Osto
+{font3}{skip 34}{font3}Nightmare Diver{06}{07}
+{font3}{font0}Being parasitic made Osto
+unique, even among demons,
+but he fought against many foes
+for the Demon Tribe's glory.{end}
+
+
+{skip 72}{font3}Osto
+{font3}{skip 51}{font3}Virus Eater{06}{07}
+{font3}{font0}When the spell cast upon Osto
+was broken, he, with Sonya,
+fought for a world where
+demons and humans can coexist.{end}
+
+Osto's parasitic abilities aided
+in organising troops and
+lead his companions to victory.{06}{07}
+Later on, Osto's power was
+rewarded as he was appointed
+commander of the Demon Tribe
+units in {02}'s Army.{end}
+
+However, one of Osto's wounds
+had damaged his nucleus and
+he lost his parasitic abilities.{06}{07}
+When his current host dies,
+that will probably be
+when his life will end as well ...{end}
+
+{skip 7}{font4}Г{font0}лавный {font4}г{font0}ерой {02}
+{skip 47}{font4}В{font0}естник {font4}м{font0}ира{06}{07}
+{02}, наследник
+престола Балдии, принял
+свою судьбу и бился за мир
+своей мечты.{06}{07}
+{02} положил конец
+войнам, терзавшим
+Эль-Саллию с древних
+времён.{06}{07}
+В боях {02} обрёл
+самое дорогое - друзей,
+которым мог доверить жизнь.{end}
+
+После войны {02}
+понял, что ему недостаёт
+сил.{06}{07}
+В бою его часто выручали
+друзья, и {02} решил,
+что должен стать сильнее.{06}{07}
+Однажды на рассвете его
+постель нашли пустой. Да,
+{02} снова ушёл куда
+глаза глядят.{06}{07}
+О подвигах, совершённых им
+в том странствии, теперь
+слагают легенды...{end}
+
+Но жажда странствий взяла
+своё, и однажды ночью
+{02} исчез.{06}{07}
+Может, он вновь отправился
+искать приключений. Никто
+не знает наверняка.{06}{07}
+Три года спустя новая
+война грозила снова
+расколоть Эль-Саллию
+надвое.{06}{07}
+Тогда появился юный
+странник. Говорят, он сумел
+уладить распрю за считаные
+дни.{06}{07}
+Юноша не назвал своего
+имени, но, по рассказам,
+носил серебряный обруч
+в виде крыла.{06}{07}
+Остальное стало легендой.{end}
+
+Впрочем, победы давались
+ему нелегко, и не раз
+друзья спасали его в бою.{06}{07}
+Чувствуя свою слабость,
+{02} незаметно ушёл
+в странствие, словно бежал
+от друзей.{06}{07}
+С тех пор о нём ничего не
+известно...{end}
+
+
+{skip 8}{font4}M{font0}ain {font4}C{font0}haracter: {02}
+{skip 47}{font4}C{font0}haos {font4}B{font0}ringer{06}{07}
+The ancient struggle between
+Light and Dark had finally
+concluded with B{3a}ser
+and {02} as the victors.{06}{07}
+Langrisser's holy power that
+{02} wielded in his
+murderous onslaught vanished.{06}{07}
+The reign of Chaos had begun.{06}{07}
+When the cleansing of El Sallia
+was complete, wars ceased as
+no one was left alive to fight.
+All were obedient to B{3a}ser.{06}{07}
+{02} lived through the
+will of B{3a}ser and ruled the
+human realm from the
+throne of Castle Rayguard.{06}{07}
+The rule of a common enemy
+finally gathered enough rebel
+factions to form a raid
+against Castle Rayguard.{06}{07}
+The leader and his massive
+force invaded Castle Rayguard
+to stop {02}'s reign.{end}
+
+Though no longer commanding
+Langrisser, {02} was
+powerful and managed to win.{06}{07}
+However, due to the injuries
+he sustained from the battle,
+he died a lonely death a
+couple of years afterwards.{06}{07}
+{02}'s demise did
+not create a ripple in the death
+grip B{3a}ser held on the world.
+The age of Chaos continues.{end}
+
+Though no longer commanding
+Langrisser, {02}'s
+strength was enormous.{06}{07}
+The blood of the invaders
+covered Castle Rayguard's
+walls as {02} ended all
+opposition to his rule.{end}
+
+However, without Langrisser,
+{02} was weak.{06}{07}
+Captured by the rebels,
+{02} was executed for
+crimes against humanity before
+many cheering spectators.{06}{07}
+The day when humans
+may again find freedom
+is getting closer ...{end}
+
+
+{skip 8}{font4}M{font0}ain {font4}C{font0}haracter: {02}
+{skip 45}{font4}I{font0}mperial {font4}R{font0}eign{06}{07}
+With {02}'s team and
+Alhazard, the Empire
+successfully achieved its
+goal of unifying the continent.{06}{07}
+With both the great Langrisser
+and the dreaded Alhazard,
+the Empire was invincible.{06}{07}
+{02}'s contributions
+were recognised and he
+became General of the Empire's
+Radiant Dragon Knights.{end}
+
+Since many nations are
+still plotting against the Empire,
+{02} cannot relax.{06}{07}
+However, {02} still fights
+to this day, wishing for
+the time in which there are
+no more wars on the continent.{06}{07}
+Signs of a peaceful era to
+come will arrive soon, without
+a doubt thanks to {02}'s
+determined efforts.{end}
+
+There were no countries brave
+enough to defy the Empire, so
+there was no reason to fight.{06}{07}
+But that was the world which
+{02} and Leon wished
+for, a world without warfare.{06}{07}
+As long as the Empire remains
+strong, no wars will break out.
+And so, the curtains
+have opened on a new era ...{end}
+
+Battles continue daily due to
+the existence of many countries
+plotting against the Empire.{06}{07}
+{02}'s lack of power
+left him with little to do but sit
+idly by and hope for the best.{06}{07}
+Being rumoured as the Empire's
+waste, he goes through his
+days standing by in his room.{06}{07}
+However, a sign of the
+peaceful era to come should
+be seen some day soon ...{end}
+
+
+{skip 8}{font4}M{font0}ain {font4}C{font0}haracter: {02}
+{skip 39}{font4}K{font0}ing of {font4}E{font0}l {font4}S{font0}allia{06}{07}
+With Langrisser in his hand,
+{02} seemed invincible
+as he tore through opposition.{06}{07}
+{02} fought the Empire,
+the Army of Darkness, and the
+Descendants of Light and took
+leadership of the continent.{06}{07}
+He entrusted the Army to
+Rohga, the magic guilds to
+Hein, and the peace talks with
+the Demon Tribe to Sonya.{06}{07}
+{02} works tirelessly,
+striving to keep the peace in
+El Sallia. Soon, people would
+appreciate a world with no war.{end}
+
+The peace negotiations
+with the separatist states
+are still proceeding ...{06}{07}
+The time when peace
+will be reality is
+still some time away.{end}
+
+His burden was lightened when
+negotiations with the separatist
+states ended in his favour.{06}{07}
+The day had finally come when
+war ended across the continent
+in a shining new era of peace,
+thanks to {02}'s effort.{end}
+
+{02}, who is now a
+monarch, always thinks of one
+person when he's alone ...{end}
+
+He thinks of Liana, who died
+in battle. {02} swore
+the world's peace to her.{06}{07}
+{02} burdened himself
+with the task of striving for the
+happiness of the people.{end}
+
+He thinks of the young girl,
+Liana, whom he has never met
+since that fateful day.{06}{07}
+As soon as he heard that she
+built an orphanage, he sent aid
+to similar facilities and helped
+rebuild in the aftermath of war.{end}
+
+The seal of Chaos' Glory,
+Alhazard, is still broken, and
+countless men lust for power.{06}{07}
+Was the unification by force
+only peaceful in appearance?
+{02} still fights to
+keep Alhazard from evil hands.{end}
+
+Years later, the Red Star
+once again rose over
+Yeless' sky in the west ...{06}{07}
+The legends say that when this
+occurs, a man of ambition is
+set to make his mark on history.{06}{07}
+A few months after the sighting
+of the Red Star of Legend,
+Castle Rayguard's gates were
+shockingly blown wide open.{06}{07}
+A cloaked figure surging
+with power took Alhazard despite
+{02}'s best efforts.{06}{07}
+Now, El Sallia's ancient curse
+rages on without the legendary
+Descendants of Light to band
+together and fight against it.{06}{07}
+Many wondered if the
+world would once again plunge
+into an age of darkness.{06}{07}
+{02} and Leon
+allied once more on a quest
+to exterminate the evil forever.
+And the rest is all legend ...{end}
+
+Legends of the King of Peace,
+{02}, will be passed on
+as the "Art of Swords War."{end}
