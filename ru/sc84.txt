@@ -116,191 +116,191 @@
 
 {end}
 
-{skip 24}{font5}O{font1}riginal {font5}J{font1}apanese {font5}C{font1}redits{end}
+{skip 22}{font5}А{font1}вторы японской версии{end}
 
 {end}
 
-{skip 26}{font4}--{font0} {font4}E{font0}xecutive {font4}P{font0}roducer {font4}--{end}
+{skip 1}{font4}--{font0} {font4}И{font0}сполнительный продюсер {font4}--{end}
 
-{skip 55}Mitsuo Shibutani{end}
-
-{end}
-
-{end}
-
-{skip 30}{font4}--{font0} {font4}M{font0}ain {font4}P{font0}rogrammer {font4}--{end}
-
-{skip 56}Kazuhisa Mitani{end}
-
-{end}
-
-{skip 34}{font4}--{font0} {font4}S{font0}ub {font4}P{font0}rogrammer {font4}--{end}
-
-{skip 53}Kouichi Fujiwara{end}
-
-{end}
-
-{skip 18}{font4}--{font0} {font4}P{font0}lanning and {font4}S{font0}cenario {font4}--{end}
-
-{skip 64}Fuuma Yatou{end}
-
-{end}
-
-{skip 32}{font4}--{font0} {font4}P{font0}lanning {font4}S{font0}upport {font4}--{end}
-
-{skip 56}Masayuki Suzuki{end}
-
-{skip 31}{font4}--{font0} {font4}S{font0}cenario {font4}S{font0}upport {font4}--{end}
-
-{skip 65}Hiroaki Hori{end}
-
-{skip 63}Akira Hazuki{end}
-
-{end}
-
-{skip 38}{font4}--{font0} {font4}M{font0}ain {font4}G{font0}raphics {font4}--{end}
-
-{skip 54}Masayuki Suzuki{end}
-
-{end}
-
-{skip 55}{font4}--{font0} {font4}G{font0}raphics {font4}--{end}
-
-{skip 61}Shuuichi Kono{end}
-
-{skip 54}Takeyoshi Akane{end}
-
-{skip 61}Noriko Tasaki{end}
-
-{skip 56}Takahide Saitou{end}
-
-{end}
-
-{skip 35}{font4}--{font0} {font4}S{font0}ound {font4}P{font0}roducer {font4}--{end}
-
-{skip 58}Isao Mizoguchi{end}
-
-{end}
-
-{skip 15}{font4}--{font0} {font4}C{font0}omposition and {font4}C{font0}oding {font4}--{end}
-
-{skip 52}Noriyuki Iwadare{end}
-
-{end}
-
-{skip 35}{font4}--{font0} {font4}S{font0}ound {font4}O{font0}perator {font4}--{end}
-
-{skip 55}Kouji Yoshimura{end}
-
-{skip 60}Kouen Shibuya{end}
-
-{skip 57}Sanae Kasahara{end}
+{skip 49}Мицуо Сибутани{end}
 
 {end}
 
 {end}
 
-{skip 28}{font4}--{font0} {font4}S{font0}ound {font4}P{font0}rogrammer {font4}--{end}
+{skip 15}{font4}--{font0} {font4}В{font0}едущий программист {font4}--{end}
 
-{skip 57}Dougen Shibuya{end}
-
-{end}
-
-{skip 31}{font4}--{font0} {font4}C{font0}haracter {font4}D{font0}esign {font4}--{end}
-
-{skip 49}Satoshi Urushihara{end}
-
-{skip 57}{font4}--{font0} {font4}I{font0}ndustry {font4}--{end}
-
-{skip 51}Toshiyuki Komori{end}
-
-{skip 49}Kouichirou Terada{end}
+{skip 42}Кадзухиса Митани{end}
 
 {end}
 
-{skip 33}{font4}--{font0} {font4}P{font0}ublic {font4}R{font0}elations {font4}--{end}
+{skip 19}{font4}--{font0} {font4}В{font0}торой программист {font4}--{end}
 
-{skip 62}Hiroaki Satou{end}
+{skip 45}Коити Фудзивара{end}
+
+{end}
+
+{skip 20}{font4}--{font0} {font4}З{font0}амысел и сценарий {font4}--{end}
+
+{skip 70}Фума Ято{end}
+
+{end}
+
+{skip 17}{font4}--{font0} {font4}П{font0}омощь в разработке {font4}--{end}
+
+{skip 45}Масаюки Судзуки{end}
+
+{skip 17}{font4}--{font0} {font4}П{font0}омощь со сценарием {font4}--{end}
+
+{skip 56}Хироаки Хори{end}
+
+{skip 52}Акира Хадзуки{end}
+
+{end}
+
+{skip 26}{font4}--{font0} {font4}В{font0}едущий художник {font4}--{end}
+
+{skip 45}Масаюки Судзуки{end}
+
+{end}
+
+{skip 56}{font4}--{font0} {font4}Г{font0}рафика {font4}--{end}
+
+{skip 63}Сюити Коно{end}
+
+{skip 52}Такэёси Аканэ{end}
+
+{skip 52}Норико Тасаки{end}
+
+{skip 49}Такахидэ Сайто{end}
+
+{end}
+
+{skip 33}{font4}--{font0} {font4}П{font0}родюсер звука {font4}--{end}
+
+{skip 49}Исао Мидзогути{end}
+
+{end}
+
+{skip 20}{font4}--{font0} {font4}М{font0}узыка и программы {font4}--{end}
+
+{skip 45}Нориюки Ивадарэ{end}
+
+{end}
+
+{skip 31}{font4}--{font0} {font4}З{font0}вукооператоры {font4}--{end}
+
+{skip 52}Кодзи Ёсимура{end}
+
+{skip 63}Коэн Сибуя{end}
+
+{skip 49}Санаэ Касахара{end}
 
 {end}
 
 {end}
 
-{skip 28}{font4}--{font0} {font4}T{font0}echnical {font4}A{font0}dvisers {font4}--{end}
+{skip 22}{font4}--{font0} {font4}П{font0}рограммист звука {font4}--{end}
 
-{skip 50}Toshihiko Matsuda{end}
+{skip 59}Догэн Сибуя{end}
 
-{skip 50}Nobuya Takayoshi{end}
+{end}
+
+{skip 22}{font4}--{font0} {font4}Д{font0}изайн персонажей {font4}--{end}
+
+{skip 42}Сатоси Урусихара{end}
+
+{skip 38}{font4}--{font0} {font4}П{font0}роизводство {font4}--{end}
+
+{skip 49}Тосиюки Комори{end}
+
+{skip 49}Коитиро Тэрада{end}
+
+{end}
+
+{skip 3}{font4}--{font0} {font4}С{font0}вязи с общественностью {font4}--{end}
+
+{skip 56}Хироаки Сато{end}
 
 {end}
 
 {end}
 
-{skip 18}{font4}--{font0} {font4}P{font0}roducer and {font4}D{font0}irector {font4}--{end}
+{skip 3}{font4}--{font0} {font4}К{font0}онсультанты по технике {font4}--{end}
 
-{skip 60}Shinjiro Kouda{end}
+{skip 45}Тосихико Мацуда{end}
 
-{end}
-
-{skip 29}{font4}--{font0} {font4}A{font0}ssistant {font4}D{font0}irector {font4}--{end}
-
-{skip 65}Hiroaki Hori{end}
-
-{end}
-
-{skip 37}{font4}--{font0} {font4}S{font0}pecial {font4}T{font0}hanks {font4}--{end}
-
-{skip 55}Hisaya Yabusaki{end}
-
-{skip 59}Akira Ishizuka{end}
-
-{skip 68}Kou Kubota{end}
+{skip 52}Нобуя Такаёси{end}
 
 {end}
 
 {end}
 
-{skip 22}{font5}E{font1}nglish {font5}T{font1}ranslation {font5}C{font1}redits{end}
+{skip 17}{font4}--{font0} {font4}П{font0}родюсер и режиссёр {font4}--{end}
+
+{skip 52}Синдзиро Кода{end}
 
 {end}
 
-{skip 45}{font4}--{font0} {font4}P{font0}rogramming {font4}--{end}
+{skip 19}{font4}--{font0} {font4}П{font0}омощник режиссёра {font4}--{end}
+
+{skip 56}Хироаки Хори{end}
+
+{end}
+
+{skip 12}{font4}--{font0} {font4}О{font0}собая благодарность {font4}--{end}
+
+{skip 52}Хисая Ябусаки{end}
+
+{skip 49}Акира Исидзука{end}
+
+{skip 66}Ко Кубота{end}
+
+{end}
+
+{end}
+
+{skip 15}{font5}А{font1}вторы английской версии{end}
+
+{end}
+
+{skip 24}{font4}--{font0} {font4}П{font0}рограммирование {font4}--{end}
 
 {skip 85}byuu{end}
 
 {end}
 
-{skip 27}{font4}--{font0} {font4}E{font0}nglish {font4}T{font0}ranslation {font4}--{end}
+{skip 10}{font4}--{font0} {font4}П{font0}еревод на английский {font4}--{end}
 
-{skip 52}Derrick Sobodash{end}
+{skip 49}Деррик Сободаш{end}
 
-{skip 51}Eddie Stemkowski{end}
+{skip 45}Эдди Стемковски{end}
 
-{skip 22}Hsing "DragonMasterX" Chen{end}
+{skip 24}Син "DragonMasterX" Чэнь{end}
 
-{skip 51}Benjamin Whitting{end}
+{skip 38}Бенджамин Уиттинг{end}
 
-{skip 40}ElfShadow and Haruka{end}
-
-{end}
-
-{skip 13}{font4}--{font0} {font4}E{font0}diting and {font4}L{font0}ocalization {font4}--{end}
-
-{skip 41}John "MK" Grathwohl{end}
-
-{skip 52}Derrick Sobodash{end}
-
-{skip 57}Tyson Anderson{end}
-
-{skip 57}Eric H. Krieger{end}
+{skip 45}ElfShadow и Haruka{end}
 
 {end}
 
+{skip 3}{font4}--{font0} {font4}Р{font0}едактура и локализация {font4}--{end}
+
+{skip 37}Джон "MK" Гратволь{end}
+
+{skip 49}Деррик Сободаш{end}
+
+{skip 45}Тайсон Андерсон{end}
+
+{skip 52}Эрик Х. Кригер{end}
+
 {end}
 
-{skip 12}Copyright 1995 NCS/Masaya{end}
+{end}
 
-{skip 12}Copyright 2016 Langrisser Team{end}
+{skip 33}Права 1995 NCS/Masaya{end}
+
+{skip 21}Права 2016 Langrisser Team{end}
 
 {end}
 
@@ -312,7 +312,7 @@
 
 {skip 52}{font4}Der Langrisser{end}
 
-{skip 29}{font5}T{font1}he {font5}A{font1}rt of {font5}S{font1}words {font5}W{font1}ar{end}
+{skip 17}{font5}И{font1}скусство войны на мечах{end}
 
 {end}
 
