@@ -10,7 +10,7 @@ Keep this file in English and player-facing text in Russian.
 1. Check `git status --short --branch`. Preserve existing edits, including
    untracked translation files. On this Windows machine, use
    `& 'C:/Program Files/Git/cmd/git.exe'` if the MSYS2 Git on PATH fails.
-2. Read the progress and script mapping in `README.md`, then consult
+2. Read `PROGRESS.md` and the script mapping in `FILES.md`, then consult
    `GLOSSARY.md` and the actual files in `ru/`. Use the current checkout to
    determine progress. If the user says "next scenario", check both the
    introduction and the dialogue for unfinished work.
@@ -20,7 +20,7 @@ Keep this file in English and player-facing text in Russian.
 
 ## Translating a scenario
 
-- Find the bank in the README table. Scenario numbers and file numbers differ.
+- Find the bank in `FILES.md`. Scenario numbers and file numbers differ.
   Some branches share a bank. For example, scenario 3 uses `sc10.txt`.
   Check every affected route before changing shared lines.
 - A request to translate a whole scenario includes the introduction in
@@ -94,7 +94,7 @@ without weakening checks. Report any blocked verification accurately.
 - Compare edited entries with their English counterparts. Check for missed
   branches, untranslated fragments, broken tags and accidental changes to
   neighboring scenarios. Review the diff, new files and `git diff --check`.
-- Update the README progress table when a section is completed. Keep it
+- Update the table in `PROGRESS.md` when a section is completed. Keep it
   accurate for future sessions. Documentation-only edits need no ROM rebuild.
 - Summarize changes and build results in Russian. Give the user the bank and
   one-based entry numbers for any lines that deserve visual review. Count
