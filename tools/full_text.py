@@ -93,11 +93,14 @@ def fit_script(text, fonts, limit, keep_rows):
 
 
 def window_rows(script, entry):
+    if script == 84:
+        # Demo dialogue and starfield pages, then one line per scroll entry.
+        return 4 if entry < 14 else 1
     if script == 86 and 6 <= entry < 86 and (entry - 6) % 4 != 0:
         return 1
     if script == 0 and (entry in SAVE_CAPTIONS or entry in MAGIC_LABELS):
         return 1
-    if script in {86, 87}:
+    if script in {86, 87, 88}:
         return 3
     return None
 
@@ -143,6 +146,9 @@ def install_scripts(stage, translations, c_source):
             # Each quiz question is followed by three separate cursor rows.
             quiz_answer = n == 86 and 6 <= index < 86 and (index - 6) % 4 != 0
             limit = 152 if quiz_answer else 80 if n == 0 and index in SAVE_CAPTIONS else goal
+            if n == 88 or (n == 84 and index in (7, 8)):
+                # Portrait windows in the opening scenes are narrower than the starfield.
+                limit = 160
             if magic_label:
                 limit = MAGIC_LABEL_WIDTH
                 if len(russian.strip().splitlines()) != 1 or "{07}" in russian:
@@ -152,7 +158,7 @@ def install_scripts(stage, translations, c_source):
                                              for page in russian.split("{06}{07}"))
             try:
                 fitted = fit_script(russian.strip() + "{end}", fonts, limit,
-                                    keep_rows=quiz_answer or n in {0, 1, 2, 83}).strip()
+                                    keep_rows=quiz_answer or n in {0, 1, 2, 83, 84, 88}).strip()
             except ValueError as error:
                 raise ValueError(f"{source.name}:{index}: {error}") from error
             max_rows = window_rows(n, index)

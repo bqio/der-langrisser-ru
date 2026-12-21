@@ -171,6 +171,7 @@ def prepare_dialogue(stage):
     text = source.read_text(encoding="ascii")
     glyph_count = len(ALPHABET) + len(NAME_SYMBOLS)
     font_bank_size = 128 + 64 * glyph_count
+    accent_size = 64 * len(ALPHABET)
     text = replace_once(text, "byte  write_buffer[4096];",
                         f"byte russian_widths[{glyph_count}];\nbyte  write_buffer[4096];")
     text = replace_once(text, "write_buffer[4096]", "write_buffer[16384]")
@@ -272,13 +273,24 @@ read_font33() {
     tya : sta !chr_len
     lda !font_ptr
     cmp.w #fontvwf1+$0080 : beq .green
-    cmp.w #fontvwf5+$0080 : beq .green
     cmp.w #fontvwf2+$0080 : beq .plain
+    cpx #${len(ALPHABET):04x} : bcs .symbol
+    cmp.w #fontvwf3+$0080 : beq .bold
+    cmp.w #fontvwf4+$0080 : beq .gothic
+    cmp.w #fontvwf5+$0080 : beq .green_gothic
+  .symbol
+    cmp.w #fontvwf5+$0080 : beq .green
     lda #$0080 : bra .russian_font
   .green
     lda #${0x80 + font_bank_size:04x} : bra .russian_font
   .plain
-    lda #${0x80 + 2 * font_bank_size:04x}
+    lda #${0x80 + 2 * font_bank_size:04x} : bra .russian_font
+  .gothic
+    lda #${3 * font_bank_size:04x} : bra .russian_font
+  .green_gothic
+    lda #${3 * font_bank_size + accent_size:04x} : bra .russian_font
+  .bold
+    lda #${3 * font_bank_size + 2 * accent_size:04x}
   .russian_font
     sta !glyph_ptr
     txa : bra .draw_glyph
@@ -299,6 +311,20 @@ read_font33() {
     source.write_text(text, encoding="ascii")
 
 
+def accent_glyphs(style):
+    # Six columns, twelve rows. Leave room for the outline and top padding.
+    letters = {}
+    for line in (ROOT / f"assets/{style}-ru.txt").read_text(encoding="utf-8").splitlines():
+        char, *rows = line.split()
+        if char in letters or len(rows) != 12 or not all(re.fullmatch(r"[.#]{6}", row) for row in rows):
+            raise ValueError(f"Malformed or duplicate {style} glyph: {char}")
+        letters[char] = {(x, y) for y, row in enumerate(rows, 1)
+                         for x, pixel in enumerate(row, 1) if pixel == "#"}
+    if set(letters) != set(ALPHABET) or not all(letters.values()):
+        raise ValueError(f"Expected all 66 Cyrillic letters in {style}")
+    return letters
+
+
 def write_fonts(stage):
     output = stage / "build"
     characters = ALPHABET + NAME_SYMBOLS
@@ -317,6 +343,7 @@ def write_fonts(stage):
         glyphs[char] = aligned
         widths.append(min(7, max(4, max(x for x, _ in aligned) + 2)))
     banks = []
+    # Keep identical advances in every bank for the script compiler and name renderer.
     for ink, outline_enabled in ((1, True), (2, True), (1, False)):
         packed = bytearray(widths).ljust(128, b"\0")
         for char in characters:
@@ -325,6 +352,13 @@ def write_fonts(stage):
         if len(padded) != 128 + 64 * len(characters):
             raise ValueError("Unexpected Russian font bank size")
         banks.append(padded)
+    # Accent faces reuse the normal widths and name symbols to fit in bank $5C.
+    gothic = accent_glyphs("gothic")
+    for face, ink in ((gothic, 1), (gothic, 2), (accent_glyphs("bold"), 1)):
+        data = b"".join(tiles(face[c], 16, 16, ink) for c in ALPHABET)
+        banks.append(pad_dialogue_font(bytes(128) + data)[128:])
+    if sum(map(len, banks)) > 0x8000:
+        raise ValueError("Cyrillic fonts exceed LoROM bank $5C")
     (output / "font-ru.bin").write_bytes(b"".join(banks))
     for bank in range(6):
         path = output / f"fontv{bank}.bin"
