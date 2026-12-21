@@ -678,7 +678,7 @@
 
 {skip 1}1{skip 1}89 - Элементаль{end}
 
-{skip 1}1{skip 1}90 - Мирный житель{end}
+{skip 1}1{skip 1}90 - Крестьянка{end}
 
 {skip 1}1{skip 1}9{skip 1}1{skip 1} - Валькирия{end}
 

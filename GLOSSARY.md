@@ -139,7 +139,7 @@
 | Cavalry / Dragoon / Trooper / Flier | Кавалерия / Драгун / Всадник / Летающий отряд |
 | Bowman / Ballista / Grenadier | Лучник / Баллиста / Гренадер |
 | Bandit / Barbarian / Sailor / Pirate | Разбойник / Варвар / Моряк / Пират |
-| Civilian / Villager / Vigilante | Мирный житель / Сельчанин / Ополченец |
+| Civilian / Villager / Vigilante | Крестьянка / Крестьянка / Ополченец | Все крестьянки в игре — женщины. В репликах использовать женский род. |
 | Merman / Lizard Man / Nixie | Водяной / Ящеролюд / Ундина |
 | Elf / High Elf / Dark Elf / Fairy / Angel | Эльф / Высший эльф / Тёмный эльф / Фея / Ангел |
 | Werewolf / Wolfman / Hell Hound / Kerberos | Оборотень / Волколюд / Адская гончая / Цербер |
