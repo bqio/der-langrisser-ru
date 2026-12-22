@@ -812,22 +812,22 @@
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 73}В{font0}перёд!{06}{07}
-Invited by General Leon of the
-Blue Dragon Knights, {02},
-Hein and Rohga resolved
-to join the Empire.{06}{07}
-The three believed El Sallia
-would only emerge from
-its age of war once united
-under strong Imperial rule.{06}{07}
-But {02}'s decision found
-new enemies in old friends,
-who now oppose him
-as the Descendants of Light..{06}{07}
-While searching for the ruins of
-Baldea, the barrow of Light's Blade,
-former friend Lester awaited them
-on the opposite side of a ravine.{06}{07}
+{skip 8}По зову генерала Леона
+{skip 8}из рыцарей Синего дракона
+{skip 8}{02}, Хэйн и Рохга
+{skip 8}примкнули к Империи.{06}{07}
+{skip 8}Все трое верили, что лишь
+{skip 8}сильная Империя сумеет
+{skip 8}объединить Эль-Саллию
+{skip 8}и положить конец войнам.{06}{07}
+{skip 8}Так {02} сделал
+{skip 8}свой выбор. Теперь ему
+{skip 8}противостояли старые
+{skip 8}друзья - Потомки Света.{06}{07}
+{skip 8}По пути к руинам Балдии,
+{skip 8}где спал меч Света, отряд
+{skip 8}вышел к ущелью. На том краю
+{skip 8}ждал их друг Лестер.{06}{07}
 * Победа
 {skip 3}-{skip 2}Победить Лестера за 19
 {skip 10}ходов{06}{07}
@@ -839,21 +839,21 @@ on the opposite side of a ravine.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 49}Р{font0}азыскивается!{06}{07}
-Throughout history, Langrisser
-has lent its wielder infinite power.
-But having been lost for hundreds
-of years, its has faded to legend.{06}{07}
-The company knew if it could
-claim the Might of Elthlead for
-the Empire, their dreams of peace
-could finally be realised.{06}{07}
-However, the Descendants of Light
-were already plotting to mobilise
-and thwart the Empire's plans.{06}{07}
-As the company marched to a nearby
-village, the princess of Kalxath,
-Cherie, waited with a detachment of
-the Army of Light to stop them.{06}{07}
+{skip 8}Лангриссер давал владельцу
+{skip 8}безграничную силу. Но меч
+{skip 8}исчез много веков назад
+{skip 8}и стал легендой.{06}{07}
+{skip 8}Друзья верили, что,
+{skip 8}заполучив для Империи
+{skip 8}мощь Эльтлида, они наконец
+{skip 8}исполнят свою мечту о мире.{06}{07}
+{skip 8}Но Потомки Света уже
+{skip 8}собирали войска, чтобы
+{skip 8}сорвать замыслы Империи.{06}{07}
+{skip 8}Отряд шёл к соседней
+{skip 8}деревне. Там ему преградила
+{skip 8}путь принцесса Калзаса
+{skip 8}Шери с отрядом армии Света.{06}{07}
 * Победа
 {skip 3}-{skip 2}Победить Шери
 * Поражение
@@ -862,17 +862,16 @@ the Army of Light to stop them.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 25}П{font0}оследний бой мечника{06}{07}
-Thanks to Laird's diligent
-scouting, the location of the
-Baldean ruins was uncovered.{06}{07}
-However, a great river still
-separates the company from
-reaching the ruins and
-Langrisser's barrow within.{06}{07}
-Along the opposite shore, an old
-swordsman stood with his troops,
-ready to lay down his life to
-prevent the company's advance.{06}{07}
+{skip 8}Разведка Лэрда принесла
+{skip 8}плоды. Ему удалось отыскать
+{skip 8}руины Балдии.{06}{07}
+{skip 8}Но путь к развалинам,
+{skip 8}где покоился Лангриссер,
+{skip 8}преграждала широкая река.{06}{07}
+{skip 8}На том берегу стоял со
+{skip 8}своим войском старый
+{skip 8}мечник. Он был готов ценой
+{skip 8}жизни остановить отряд.{06}{07}
 * Победа
 {skip 3}-{skip 2}Разбить всех врагов
 * Поражение
@@ -881,21 +880,21 @@ prevent the company's advance.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 25}Т{font0}айна Священного меча{06}{07}
-Hundreds of years ago, the
-Descendants of Light reigned over
-Baldea, the kingdom of light, blessed
-by Lushiris' holy power.{06}{07}
-The legendary blade wielded by
-Sieghart in the days when Baldea
-was known as Elthlead slumbers
-within the castle's heart.{06}{07}
-However, to oppose the Empire
-once again, the Descendants of Light
-have arrived to capture Langrisser
-for their own ends ...{06}{07}
-Once again, the volatile continent
-El Sallia shall bear witness
-to a struggle for the holy sword.{06}{07}
+{skip 8}Много веков назад Потомки
+{skip 8}Света правили Балдией,
+{skip 8}царством Света, осенённым
+{skip 8}благодатью Люширис.{06}{07}
+{skip 8}В сердце замка спит меч,
+{skip 8}которым владел Зигхарт,
+{skip 8}когда Балдия ещё носила
+{skip 8}имя Эльтлид.{06}{07}
+{skip 8}Но и Потомки Света
+{skip 8}пришли за Лангриссером,
+{skip 8}чтобы вновь выступить
+{skip 8}против Империи...{06}{07}
+{skip 8}Вновь на беспокойной земле
+{skip 8}Эль-Саллии разгорелась
+{skip 8}борьба за Священный меч.{06}{07}
 * Победа
 {skip 3}-{skip 2}Разбить всех врагов
 {skip 3}-{skip 2}Завладеть Лангриссером{06}{07}
@@ -907,22 +906,22 @@ to a struggle for the holy sword.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 48}Г{font0}орькая погоня{06}{07}
-With the self-proclaimed
-protectors of the Holy Blade in
-full retreat, the Empire was able
-to claim victory.{06}{07}
-With Langrisser in hand,
-the company has begun its march
-back to Castle Rayguard to turn
-over the sword to Kaiser Bernhardt.{06}{07}
-But believing the opposing
-swords can never serve one master,
-Jessica began plotting a new
-attack against the Empire.{06}{07}
-The Descendants of Light,
-declaring total war on the Empire,
-are about to clash with
-{02} and his company again.{06}{07}
+{skip 8}Самозваные хранители
+{skip 8}Священного меча обратились
+{skip 8}в бегство. Империя
+{skip 8}одержала победу.{06}{07}
+{skip 8}Завладев Лангриссером,
+{skip 8}отряд двинулся в замок
+{skip 8}Рейгард, чтобы вручить меч
+{skip 8}императору Бернхардту.{06}{07}
+{skip 8}Джессика верила, что два
+{skip 8}враждующих меча не станут
+{skip 8}служить одному хозяину.
+{skip 8}Она готовила новый удар.{06}{07}
+{skip 8}Потомки Света объявили
+{skip 8}Империи войну. Вновь
+{skip 8}{02} и его друзья
+{skip 8}шли на бой с ними.{06}{07}
 * Победа
 {skip 3}-{skip 2}Разбить всех врагов
 * Поражение
@@ -931,17 +930,18 @@ are about to clash with
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 57}И{font0}стребление{06}{07}
-After the company's triumphant
-return to the imperial capital,
-they received new orders to
-capture Salrath territory.{06}{07}
-Loren, Lord of Salrath, was
-known to be a supporter of Kalxath,
-the anti-imperial alliance,
-and the Descendants of Light.{06}{07}
-As the company arrived in
-Salrath, Kalxath's allied forces were
-already waiting to fight back.{06}{07}
+{skip 8}С триумфом вернувшись
+{skip 8}в столицу Империи, отряд
+{skip 8}получил новый приказ -
+{skip 8}занять земли Салрата.{06}{07}
+{skip 8}Лорд Салрата Лорен открыто
+{skip 8}поддерживал Калзас, союз
+{skip 8}противников Империи
+{skip 8}и Потомков Света.{06}{07}
+{skip 8}Когда отряд вступил
+{skip 8}в земли Салрата, союзники
+{skip 8}Калзаса уже ждали его
+{skip 8}во всеоружии.{06}{07}
 * Победа
 {skip 3}-{skip 2}Разбить всех врагов{06}{07}
 * Поражение
@@ -952,20 +952,22 @@ already waiting to fight back.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 25}Ж{font0}елезная стена лагеря{06}{07}
-Despite their best efforts, the
-Salrath forces were nothing to
-{02} and his company.{06}{07}
-However, even with Salrath under
-the Empire's control, the company
-could not ignore those who
-would stand against Rayguard.{06}{07}
-{02} and his company
-travelled to a nearby village in
-search of would-be rebels.{06}{07}
-As the company drew near the
-village walls, an old swordsman,
-Aaron, positioned himself in a
-nearby fort to fend them off.{06}{07}
+{skip 8}Как ни бились воины
+{skip 8}Салрата, {02}
+{skip 8}и его товарищи без труда
+{skip 8}одолели их.{06}{07}
+{skip 8}Салрат покорился Империи,
+{skip 8}но и здесь ещё могли
+{skip 8}поднять мятеж против
+{skip 8}Рейгарда.{06}{07}
+{skip 8}В поисках мятежников
+{skip 8}{02} и его отряд
+{skip 8}направились в соседнюю
+{skip 8}деревню.{06}{07}
+{skip 8}У стен деревни их ждал
+{skip 8}старый мечник Аарон. Он
+{skip 8}занял соседний форт и был
+{skip 8}готов дать отпор.{06}{07}
 * Победа
 {skip 3}-{skip 2}Победить Аарона
 * Поражение
@@ -974,20 +976,22 @@ nearby fort to fend them off.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 45}П{font0}адение Калзаса{06}{07}
-Having arrived at Castle Kalxath,
-{02} and the Four Heavenly
-Dragons began a full-scale assault
-on the last anti-imperial stronghold.{06}{07}
-With the Descendants of Light hidden
-inside, {02} was on the
-verge of delivering a fatal blow to
-the Empire's greatest enemy.{06}{07}
-If victorious in battle, the Empire
-would possess the final key to
-unleashing Alhazard's might.{06}{07}
-However, the true objectives
-behind Alhazard's revival
-remain shrouded in mystery ...{06}{07}
+{skip 8}{02} и Четыре
+{skip 8}небесных полководца начали
+{skip 8}штурм Калзаса - последнего
+{skip 8}оплота врагов Империи.{06}{07}
+{skip 8}Здесь укрылись Потомки
+{skip 8}Света. Теперь {02}
+{skip 8}мог нанести смертельный
+{skip 8}удар врагам Империи.{06}{07}
+{skip 8}С победой Империя
+{skip 8}получит последний ключ
+{skip 8}к пробуждению силы
+{skip 8}Альхазарда.{06}{07}
+{skip 8}Но зачем на самом деле
+{skip 8}понадобилось пробуждать
+{skip 8}Альхазард, оставалось
+{skip 8}тайной...{06}{07}
 * Победа
 {skip 3}-{skip 2}Разбить всех, кроме Лианы
 {skip 3}-{skip 2}Эгберт берёт Лиану в плен{06}{07}
@@ -998,23 +1002,23 @@ remain shrouded in mystery ...{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 57}Т{font0}реугольник{06}{07}
-Velzeria, the forbidden land, was
-said to seal the true powers of the
-Demon Tribe, a race of monsters who
-tried to cover the world in darkness.{06}{07}
-Deep in the bowels of Velzeria,
-a dimly lit stone slate was once
-again glowing at the eerie altar
-in the Temple of Darkness.{06}{07}
-As the company drew near, they
-spotted a great sword atop the altar
-with two young maidens on each
-side--both resembling Liana.{06}{07}
-At the foot of the altar,
-a man clad in black mumbled
-an incantation of evil.{06}{07}
-The revival of Alhazard
-was at hand.{06}{07}
+{skip 8}В запретной Вельзерии
+{skip 8}запечатали силу демонов,
+{skip 8}что, по преданию, чуть
+{skip 8}не погрузили мир во тьму.{06}{07}
+{skip 8}В сердце Вельзерии, в храме
+{skip 8}Тьмы, на мрачном алтаре
+{skip 8}вновь слабо засветилась
+{skip 8}каменная скрижаль.{06}{07}
+{skip 8}На алтаре лежал огромный
+{skip 8}меч, а по бокам стояли две
+{skip 8}девушки, похожие на Лиану
+{skip 8}как две капли воды.{06}{07}
+{skip 8}У подножия алтаря человек
+{skip 8}в чёрном бормотал зловещее
+{skip 8}заклинание.{06}{07}
+{skip 8}Близился миг возрождения
+{skip 8}Альхазарда.{06}{07}
 * Победа
 {skip 3}-{skip 2}Победить Бозела
 * Поражение
@@ -1023,21 +1027,20 @@ was at hand.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 59}Л{font0}юбовь Сони{06}{07}
-From the battle between B{3a}ser,
-the Empire and the Army of Light,
-the Empire emerged victorious.{06}{07}
-However, Egbert uncovered B{3a}ser's
-true intent in releasing Alhazard--
-the reawakening of Chaos'
-children, the Demon tribe.{06}{07}
-To stand against B{3a}ser and against
-Chaos' Might, the Empire unsealed
-Langrisser and rushed to Velzeria
-to confront the Prince of Darkness.{06}{07}
-As the company drew near
-Castle Velzeria, they discovered
-Rohga's younger sister, Sonya,
-guarding the gates.{06}{07}
+{skip 8}В битве трёх сил - Империи,
+{skip 8}Бозела и армии Света -
+{skip 8}победа досталась Империи.{06}{07}
+{skip 8}Эгберт разгадал замысел
+{skip 8}Бозела. Силой Альхазарда
+{skip 8}тот хотел возродить детей
+{skip 8}Хаоса - племя демонов.{06}{07}
+{skip 8}Чтобы одолеть Бозела
+{skip 8}и силы Хаоса, имперцы
+{skip 8}сняли печать с Лангриссера
+{skip 8}и поспешили в Вельзерию.{06}{07}
+{skip 8}У замка Вельзерия отряд
+{skip 8}увидел, что ворота охраняет
+{skip 8}младшая сестра Рохги, Соня.{06}{07}
 * Победа
 {skip 3}-{skip 2}Победить Соню или убедить
 {skip 10}её покинуть Бозела{06}{07}
@@ -1047,21 +1050,21 @@ guarding the gates.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 41}С{font0}окрушитель Тьмы{06}{07}
-After all their confrontations,
-Sonya's deep love for her
-brother melted her icy heart.{06}{07}
-{02} thought perhaps
-Sonya's change of heart could
-become a new bridge in human
-and Devil Tribe relations.{06}{07}
-However, for there to be any peace
-in El Sallia's future, it was decided
-B{3a}ser and his chaotic ambitions
-must be smashed once and for all.{06}{07}
-As the gates of Castle Velzeria
-opened, the party followed Sonya on
-foot to find the Prince of Darkness
-in the castle interior.{06}{07}
+{skip 8}Сколько бы ни сражалась
+{skip 8}Соня с братом, любовь
+{skip 8}к нему оказалась сильнее и
+{skip 8}растопила лёд в её сердце.{06}{07}
+{skip 8}Быть может, теперь люди и
+{skip 8}демоны сумеют понять друг
+{skip 8}друга, подумал {02}.{06}{07}
+{skip 8}Но пока Бозел мечтает
+{skip 8}ввергнуть мир в хаос,
+{skip 8}Эль-Саллии не знать покоя.
+{skip 8}С ним пора покончить.{06}{07}
+{skip 8}Ворота замка Вельзерия
+{skip 8}открылись. Вслед за Соней
+{skip 8}отряд пошёл в глубь замка
+{skip 8}на поиски князя Тьмы.{06}{07}
 * Победа
 {skip 3}-{skip 2}Убить Бозела
 * Поражение
@@ -1070,22 +1073,21 @@ in the castle interior.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 34}Р{font0}ассыпанные звёзды{06}{07}
-With the Prince of Darkness
-fallen in the last battle,
-the dawn of darkness faded
-once again into the sunset.{06}{07}
-However, even with the threat
-of evil in the land no more, the
-Descendants of Light continued to
-violently resist unification.{06}{07}
-The imperial forces left Velzeria
-to regroup in the Rayguard capital
-for a final showdown with the
-meddlesome Army of Light.{06}{07}
-However, when the company
-arrived back at the harbour,
-they were ambushed once again
-by Lester and his men.{06}{07}
+{skip 8}В последней битве пал
+{skip 8}князь Тьмы. Так и не успев
+{skip 8}начаться, век Тьмы
+{skip 8}подошёл к концу.{06}{07}
+{skip 8}Угроза миновала,
+{skip 8}но Потомки Света всё так
+{skip 8}же яростно противились
+{skip 8}объединению страны.{06}{07}
+{skip 8}Из Вельзерии имперцы шли
+{skip 8}в столицу Рейгарда собрать
+{skip 8}силы для последней битвы
+{skip 8}с армией Света.{06}{07}
+{skip 8}Но стоило отряду вернуться
+{skip 8}в порт, как из засады вновь
+{skip 8}ударили Лестер и его люди.{06}{07}
 * Победа
 {skip 3}-{skip 2}Убить Лестера
 * Поражение
@@ -1094,21 +1096,24 @@ by Lester and his men.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 55}С{font0}тарый замок{06}{07}
-The army of Light marched south
-and claimed the ancient Twin Castle
-as their new stronghold.{06}{07}
-Despite its ancient construction,
-the dual-tower design remains
-nigh-impenetrable to attack.{06}{07}
-In ancient times, the castle
-belonged to an emperor who claimed
-Langrisser for a short time.{06}{07}
-Their minds fixed on combat, the
-Descendants of Light renamed
-the stronghold "Clashing Castle."{06}{07}
-Within the castle walls, Cherie
-sombrely took up arms to stand
-against {02} once again.{06}{07}
+{skip 8}Армия Света ушла на юг.
+{skip 8}Её новым оплотом стали
+{skip 8}древние Замки-близнецы.{06}{07}
+{skip 8}Хоть крепости и было много
+{skip 8}веков, благодаря двум
+{skip 8}башням она оставалась
+{skip 8}почти неприступной.{06}{07}
+{skip 8}Когда-то крепостью владел
+{skip 8}император, которому
+{skip 8}ненадолго удалось
+{skip 8}завладеть Лангриссером.{06}{07}
+{skip 8}Готовясь к бою, Потомки
+{skip 8}Света дали крепости новое
+{skip 8}имя - "Замок битвы".{06}{07}
+{skip 8}С тяжёлым сердцем Шери
+{skip 8}вновь взялась за оружие.
+{skip 8}Её противником снова
+{skip 8}был {02}.{06}{07}
 * Победа
 {skip 3}-{skip 2}Убить Шери
 * Поражение
@@ -1117,31 +1122,30 @@ against {02} once again.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 48}Р{font0}ешающая битва{06}{07}
-Having scattered Cherie's
-troops, the company moved on
-to the Twin Castle's interior.{06}{07}
-Before them loomed two
-great entrances, only one of
-which would lead to Jessica.{06}{07}
-With no other options, {02}
-carefully divided the troops so
-one group would be guaranteed
-to confront the sorceress.{06}{07}
-However, being forced to divide
-one's forces was only the first
-of the castle's traps designed
-to weaken all attackers.{06}{07}
-The same technique now used by the
-Descendants of Light almost meant
-their doom when used against them
-during the ancient Holy Sword War.{06}{07}
-Within the castle walls,
-the strength of both sides'
-missions, emotions and
-ideals will be tested.{06}{07}
-After this final battle, the
-fate of El Sallia will lie in
-the hands of the victor.{06}{07}
+{skip 8}Рассеяв войска Шери, отряд
+{skip 8}пробился во внутренний
+{skip 8}двор Замков-близнецов.{06}{07}
+{skip 8}Впереди высились двое
+{skip 8}огромных ворот. Лишь одни
+{skip 8}из них вели к Джессике.{06}{07}
+{skip 8}{02} разделил силы
+{skip 8}так, чтобы хоть один
+{skip 8}отряд наверняка добрался
+{skip 8}до волшебницы.{06}{07}
+{skip 8}Заставить врага
+{skip 8}разделить силы - лишь
+{skip 8}первая из многих уловок
+{skip 8}Потомков Света.{06}{07}
+{skip 8}В войне за Священный меч та
+{skip 8}же уловка едва не сгубила
+{skip 8}самих Потомков Света.{06}{07}
+{skip 8}В этих стенах и тех
+{skip 8}и других ждала проверка
+{skip 8}на верность долгу, своим
+{skip 8}чувствам и идеалам.{06}{07}
+{skip 8}Победитель в этой
+{skip 8}последней битве решит
+{skip 8}судьбу Эль-Саллии.{06}{07}
 * Победа
 {skip 3}-{skip 2}Убить Джессику
 * Поражение
@@ -1150,22 +1154,22 @@ the hands of the victor.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 48}Р{font0}ека сожалений{06}{07}
-B{3a}ser's plot to use Rayguard
-as a pawn to release the full
-power of Chaos' Glory was
-foreseen by the sorcerer, Egbert.{06}{07}
-A severely wounded B{3a}ser
-and the Army of Light--now on the
-brink of annihilation--are all that
-remains in the Empire's way.{06}{07}
-Massing its forces for a final
-march to crush the remaining
-Descendants of Light, the company
-set off to realise Rayguard's future.{06}{07}
-The remnants of the Army of Light
-were encamped near the
-riverbank, guarded by Lester
-and a naval detachment.{06}{07}
+{skip 8}Маг Эгберт предвидел,
+{skip 8}что Бозел захочет руками
+{skip 8}Рейгарда высвободить всю
+{skip 8}мощь Славы Хаоса.{06}{07}
+{skip 8}На пути Империи стояли
+{skip 8}лишь тяжело раненный
+{skip 8}Бозел и армия Света, уже
+{skip 8}на краю гибели.{06}{07}
+{skip 8}Ради будущего Рейгарда
+{skip 8}отряд собрал все силы
+{skip 8}для последнего похода
+{skip 8}против Потомков Света.{06}{07}
+{skip 8}Остатки армии Света
+{skip 8}разбили лагерь у реки.
+{skip 8}Подступы к нему охраняли
+{skip 8}Лестер и его моряки.{06}{07}
 * Победа
 {skip 3}-{skip 2}Убить Лестера
 * Поражение
@@ -1174,18 +1178,18 @@ and a naval detachment.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 51}С{font0}вет угасает...{06}{07}
-The imperial troops, having finally
-cornered the Army of Light, were
-shocked to discover the light forces
-had erected a stronghold so quickly.{06}{07}
-The Army of Light constructed
-a small fortress on the sea
-that the company knew would
-be no easy task to breach.{06}{07}
-As friend and foe gathered along
-the shoreline, both sides knew
-this would be the final battle--
-regardless of who emerged victor.{06}{07}
+{skip 8}Загнав армию Света в угол,
+{skip 8}имперцы глазам своим не
+{skip 8}поверили. Когда враг успел
+{skip 8}возвести такие укрепления?{06}{07}
+{skip 8}Прямо в море армия Света
+{skip 8}выстроила небольшую
+{skip 8}крепость. Взять её штурмом
+{skip 8}будет нелегко.{06}{07}
+{skip 8}На берегу сходились два
+{skip 8}войска. Кто бы ни победил,
+{skip 8}все знали, что эта битва
+{skip 8}станет последней.{06}{07}
 * Победа
 {skip 3}-{skip 2}Убить Джессику
 * Поражение
@@ -1194,20 +1198,21 @@ regardless of who emerged victor.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 66}С{font0}ила Тьмы{06}{07}
-Having dealt the Army of Light
-an unrecoverable blow, the
-only remaining enemies were
-B{3a}ser and his Army of Darkness.{06}{07}
-During their battle with the
-Army of Light, Sonya staged an
-attack on the Four Heavenly Dragons
-with a detachment of monsters.{06}{07}
-Though Bernhardt survived and
-their defences held firm, the Empire
-could no longer deny the danger
-the monsters' onslaught posed.{06}{07}
-Wasting no time, they attempted to
-return to the Rayguard capital ...{06}{07}
+{skip 8}Армия Света была разбита
+{skip 8}наголову. Теперь Империи
+{skip 8}противостоял лишь Бозел
+{skip 8}со своей армией Тьмы.{06}{07}
+{skip 8}Пока шёл бой с армией
+{skip 8}Света, Соня во главе отряда
+{skip 8}чудовищ напала на Четырёх
+{skip 8}небесных полководцев.{06}{07}
+{skip 8}Бернхардт уцелел, оборона
+{skip 8}устояла. Но теперь Империя
+{skip 8}поняла, какую угрозу таит
+{skip 8}в себе натиск чудовищ.{06}{07}
+{skip 8}Не теряя ни минуты, имперцы
+{skip 8}попытались вернуться
+{skip 8}в столицу Рейгарда...{06}{07}
 * Победа
 {skip 3}-{skip 2}Победить Соню или убедить
 {skip 10}её покинуть Бозела{06}{07}
@@ -1218,17 +1223,18 @@ return to the Rayguard capital ...{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 18}Г{font0}розный замок Вельзерия{06}{07}
-The Blazing Dragon Army and
-Water Dragon Navy worked
-together to cut a path into the
-Velzerian peninsula's interior.{06}{07}
-Little stood between the company
-and the towering castle--its looming
-shadow cast over the land and tall
-spires poking the grey, angry skies.{06}{07}
-At the castle gates awaited Sonya,
-the demi-human girl whose hatred
-for humanity blazed ever hotter.{06}{07}
+{skip 8}Корпуса Огненного
+{skip 8}и Ледяного драконов сообща
+{skip 8}пробили путь в глубь
+{skip 8}полуострова Вельзерия.{06}{07}
+{skip 8}Путь к замку был почти
+{skip 8}свободен. Его тень легла
+{skip 8}на землю, а острые шпили
+{skip 8}пронзали грозовое небо.{06}{07}
+{skip 8}У ворот ждала Соня,
+{skip 8}дочь человека и демона.
+{skip 8}Ненависть к людям пылала
+{skip 8}в ней всё жарче.{06}{07}
 * Победа
 {skip 3}-{skip 2}Разбить всех врагов
 * Поражение
@@ -1237,18 +1243,18 @@ for humanity blazed ever hotter.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 52}Г{font0}орький штурм{06}{07}
-Though the child of the love between
-a demon and human, Sonya's heart
-remained closed, even as she fell to
-her brother on the battlefield.{06}{07}
-As the company stood
-before the looming doors of
-Castle Velzeria, its gates slowly
-swung open--as if inviting death.{06}{07}
-{02} swore to himself that
-today, B{3a}ser would meet his end.
-But Rohga's heart overflows with
-sadness from the loss of his sister.{06}{07}
+{skip 8}Соню породила любовь
+{skip 8}демона и человека. Но даже
+{skip 8}пав от руки брата, она так
+{skip 8}и не открыла ему сердца.{06}{07}
+{skip 8}Врата замка Вельзерия
+{skip 8}медленно отворились перед
+{skip 8}отрядом, словно приглашая
+{skip 8}войти и погибнуть.{06}{07}
+{skip 8}{02} поклялся,
+{skip 8}что сегодня Бозел умрёт.
+{skip 8}А сердце Рохги разрывалось
+{skip 8}от горя. Он потерял сестру.{06}{07}
 * Победа
 {skip 3}-{skip 2}Убить Бозела
 * Поражение
@@ -1257,22 +1263,22 @@ sadness from the loss of his sister.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 38}В{font0}оенное положение{06}{07}
-Langrisser, the legendary
-blade capable of granting its
-wielder infinite power, has
-come into {02}'s hands.{06}{07}
-Rather than supporting the
-Empire's plan for unification,
-{02} decided peace could be
-better achieved at his own hand.{06}{07}
-Turning his enemies against each
-other, {02} plotted to attack
-the Rayguard capital while the Army
-of Light occupied imperial forces.{06}{07}
-But as the companions drew near
-Rayguard's walls, they were met by
-the Four Heavenly Dragons who had
-prepared an impenetrable defence.{06}{07}
+{skip 8}{02} завладел
+{skip 8}Лангриссером. Легендарный
+{skip 8}меч даровал ему
+{skip 8}безграничную силу.{06}{07}
+{skip 8}{02} решил сам
+{skip 8}принести мир Эль-Саллии
+{skip 8}и отказался объединять её
+{skip 8}под властью Империи.{06}{07}
+{skip 8}Стравив имперцев с армией
+{skip 8}Света, {02} задумал
+{skip 8}ударить по столице
+{skip 8}Рейгарда.{06}{07}
+{skip 8}Но у стен столицы Четыре
+{skip 8}небесных полководца
+{skip 8}выстроили неприступную
+{skip 8}оборону.{06}{07}
 * Победа
 {skip 3}-{skip 2}Разбить всех врагов
 * Поражение
@@ -1281,20 +1287,21 @@ prepared an impenetrable defence.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 31}И{font0}мператор Бернхардт{06}{07}
-Having crushed the generals
-at the gate, the companions
-pressed into the Rayguard interior
-aiming for the Kaiser's head.{06}{07}
-As they reached the throne room,
-they met head-on Bernhardt, a man
-with the piercing eyes of a fighter
-and the dignity of a nobleman.{06}{07}
-The charisma of the menacing Kaiser
-had attracted many of El Sallia's
-bravest warriors to his side.{06}{07}
-After more than a generation of war,
-{02} attempts to close the
-curtains on the Kaiser's ambitions.{06}{07}
+{skip 8}Разбив генералов у ворот,
+{skip 8}друзья ворвались в замок
+{skip 8}Рейгард. Они пришли
+{skip 8}за головой императора.{06}{07}
+{skip 8}В тронном зале перед
+{skip 8}ними предстал Бернхардт.
+{skip 8}Пронзительный взгляд
+{skip 8}воина, осанка вельможи...{06}{07}
+{skip 8}Грозный император сумел
+{skip 8}увлечь за собой храбрейших
+{skip 8}воинов Эль-Саллии.{06}{07}
+{skip 8}На войне выросло поколение.
+{skip 8}Теперь {02} решил
+{skip 8}положить конец мечтам
+{skip 8}императора.{06}{07}
 * Победа
 {skip 3}-{skip 2}Победить Эгберта и
 {skip 10}Бернхардта{06}{07}
@@ -1304,26 +1311,26 @@ curtains on the Kaiser's ambitions.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 57}И{font0}стребление{06}{07}
-Having crushed the Kaiser and
-claimed Alhazard, the companions
-found a new ally in B{3a}ser.{06}{07}
-The dark mage revealed Liana
-was the key to breaking the seal
-on Alhazard, and that was why the
-Empire had been seeking her.{06}{07}
-Liana is currently hidden deep
-within the interior of Castle Kalxath.{06}{07}
-Since the companions still lack the
-power for a full attack on
-Castle Kalxath, they decided to try
-a surprise attack through Salrath.{06}{07}
-If word reaches Kalxath of
-the companions' march, the element
-of surprise will be lost.{06}{07}
-Unable to risk any messenger
-leaving Salrath territory alive, the
-companions had no choice but to
-conduct total war on the territory.{06}{07}
+{skip 8}Друзья одолели императора
+{skip 8}и завладели Альхазардом. Их
+{skip 8}новым союзником стал Бозел.{06}{07}
+{skip 8}Тёмный маг открыл им, зачем
+{skip 8}Империя искала Лиану.
+{skip 8}Только она могла снять
+{skip 8}печать с Альхазарда.{06}{07}
+{skip 8}Лиану укрыли в самом
+{skip 8}сердце замка Калзас.{06}{07}
+{skip 8}Сил на штурм Калзаса
+{skip 8}не хватало. Друзья решили
+{skip 8}пройти через Салрат
+{skip 8}и напасть внезапно.{06}{07}
+{skip 8}Но если в Калзасе прознают
+{skip 8}об их походе, застать врага
+{skip 8}врасплох не удастся.{06}{07}
+{skip 8}Ни один гонец не должен
+{skip 8}был выйти из Салрата живым.
+{skip 8}Друзья решили истребить
+{skip 8}всех до единого.{06}{07}
 * Победа
 {skip 3}-{skip 2}Убить Скотта и Лорена{06}{07}
 * Поражение
@@ -1334,20 +1341,21 @@ conduct total war on the territory.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 42}К{font0}алзас, сдавайся!{06}{07}
-Having left Salrath territory a
-smouldering mess, the companions
-closed in on Castle Kalxath--the
-element of surprise theirs.{06}{07}
-Liana, the only girl able to
-break Alhazard's seal, is guarded
-by the Descendants of Light deep
-within the castle walls.{06}{07}
-The companions decided to
-capture Liana and deal a decisive
-blow to the Army of Light.{06}{07}
-With Alhazard's power, they
-would be free to exercise their
-strategy for peace in El Sallia.{06}{07}
+{skip 8}Оставив за собой дымящиеся
+{skip 8}развалины Салрата, друзья
+{skip 8}незаметно подступили
+{skip 8}к замку Калзас.{06}{07}
+{skip 8}В глубине замка Потомки
+{skip 8}Света охраняли Лиану.
+{skip 8}Лишь она могла снять
+{skip 8}печать с Альхазарда.{06}{07}
+{skip 8}Друзья решили захватить
+{skip 8}Лиану и нанести решающий
+{skip 8}удар по армии Света.{06}{07}
+{skip 8}Сила Альхазарда позволит
+{skip 8}им установить мир
+{skip 8}в Эль-Саллии на своих
+{skip 8}условиях.{06}{07}
 * Победа
 {skip 3}-{skip 2}Разбить всех, кроме Лианы
 {skip 3}-{skip 2}Соня берёт Лиану в плен{06}{07}
@@ -1358,18 +1366,17 @@ strategy for peace in El Sallia.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 15}И{font0}стинная сила Альхазарда{06}{07}
-The two catalysts for unsealing
-Alhazard--the Maiden of Light,
-Liana, and the Dark Rod--were
-collected by the companions.{06}{07}
-Having travelled to the
-secret, underground temple of
-Castle Velzeria, the time for the
-Dark Blade's revival was at hand.{06}{07}
-However, mid-way through
-the ceremony, some unwanted
-guests rudely invited themselves
-into the castle ...{06}{07}
+{skip 8}Друзья добыли Тёмный жезл
+{skip 8}и захватили жрицу Света
+{skip 8}Лиану. Теперь можно было
+{skip 8}снять печать с Альхазарда.{06}{07}
+{skip 8}Они прибыли в тайный храм
+{skip 8}под замком Вельзерия.
+{skip 8}Настал час возрождения
+{skip 8}Тёмного меча.{06}{07}
+{skip 8}Но в самый разгар обряда
+{skip 8}в замок ворвались
+{skip 8}незваные гости...{06}{07}
 * Победа
 {skip 3}-{skip 2}Победить Бернхардта
 * Поражение
@@ -1378,18 +1385,18 @@ into the castle ...{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 48}П{font0}осланник Тьмы{06}{07}
-With the seal on Chaos' Glory
-broken, the sword once again
-had the power to summon and
-control hordes of monsters.{06}{07}
-Though imperial forces managed
-to breach the castle during the
-unsealing ceremony, they could not
-wrest Langrisser from {02}.{06}{07}
-Deciding the Empire had interfered
-for the last time, the companions
-moved to crush it bit-by-bit as the
-imperials fled from Castle Velzeria.{06}{07}
+{skip 8}Печать со Славы Хаоса
+{skip 8}пала. Меч вновь обрёл силу
+{skip 8}призывать полчища чудовищ
+{skip 8}и повелевать ими.{06}{07}
+{skip 8}В разгар обряда имперцы
+{skip 8}ворвались в замок,
+{skip 8}но {02} сумел
+{skip 8}отстоять Лангриссер.{06}{07}
+{skip 8}Имперцы бежали из замка
+{skip 8}Вельзерия. Друзья решили
+{skip 8}покончить с Империей,
+{skip 8}разбив её войска по частям.{06}{07}
 * Победа
 {skip 3}-{skip 2}Убить Варгаса за 20 ходов{06}{07}
 * Поражение
@@ -1400,16 +1407,16 @@ imperials fled from Castle Velzeria.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 48}Р{font0}азбитые волны{06}{07}
-By {02}'s blade, the brave
-General Vargas met his end.
-He secured his Kaiser's
-retreat with his last breath.{06}{07}
-The chase continued, and the
-companions took to sea to pursue
-the fleeing imperial forces.{06}{07}
-Having encountered imperial ships,
-the companions moved to board
-their enemies in a naval battle.{06}{07}
+{skip 8}{02} сразил генерала
+{skip 8}Варгаса. Храбрец до
+{skip 8}конца прикрывал отход
+{skip 8}императора.{06}{07}
+{skip 8}Погоня продолжалась. Вслед
+{skip 8}за отступавшими имперцами
+{skip 8}друзья вышли в море.{06}{07}
+{skip 8}Нагнав имперские корабли,
+{skip 8}друзья пошли на абордаж.
+{skip 8}Завязался морской бой.{06}{07}
 * Победа
 {skip 3}-{skip 2}Убить Имельду за 25 ходов{06}{07}
 * Поражение
@@ -1420,21 +1427,22 @@ their enemies in a naval battle.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 47}З{font0}амки-близнецы{06}{07}
-General of the Blazing Dragon Army,
-Vargas, and general of the
-Water Dragon Navy, Imelda, both
-fell in the line of duty.{06}{07}
-It was only by Egbert's magic
-that the Kaiser escaped once
-again to hide within the walls
-of the ancient Twin Castle.{06}{07}
-In ancient times, the castle
-belonged to another emperor who
-claimed Langrisser for a short time.{06}{07}
-As they drew near the castle,
-the companions were met by
-General Leon, who formed a wall
-with the Blue Dragon Knights.{06}{07}
+{skip 8}Варгас и Имельда, генералы
+{skip 8}корпусов Огненного
+{skip 8}и Ледяного драконов, пали,
+{skip 8}исполняя свой долг.{06}{07}
+{skip 8}Лишь магия Эгберта вновь
+{skip 8}спасла императора. Он
+{skip 8}укрылся за стенами древних
+{skip 8}Замков-близнецов.{06}{07}
+{skip 8}Когда-то крепостью
+{skip 8}владел другой император,
+{skip 8}которому ненадолго удалось
+{skip 8}завладеть Лангриссером.{06}{07}
+{skip 8}У стен крепости путь
+{skip 8}друзьям преградил генерал
+{skip 8}Леон. За ним стеной стояли
+{skip 8}рыцари Синего дракона.{06}{07}
 * Победа
 {skip 3}-{skip 2}Убить всех врагов
 * Поражение
@@ -1443,21 +1451,22 @@ with the Blue Dragon Knights.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 22}П{font0}оследний день Империи{06}{07}
-At the top of Twin Castle, a
-thin bridge connects the two spires.
-The bridge is difficult to attack
-on but easy to defend.{06}{07}
-It was this strategic point the
-Kaiser selected to hole up in and
-meet the companions head-on.{06}{07}
-The elite forces of Rayguard
-have formed a defensive
-wall along with Egbert and
-his Dark Dragon Sorcerers.{06}{07}
-With the sun setting on the
-Kaiser's ambitions, {02}
-and his friends have come
-for Bernhardt's head.{06}{07}
+{skip 8}Башни Замков-близнецов
+{skip 8}соединяет узкий мост.
+{skip 8}Его легко оборонять
+{skip 8}и трудно взять.{06}{07}
+{skip 8}Именно здесь император
+{skip 8}решил закрепиться
+{skip 8}и встретить противника
+{skip 8}лицом к лицу.{06}{07}
+{skip 8}Отборные войска Рейгарда
+{skip 8}встали стеной плечом
+{skip 8}к плечу с Эгбертом и его
+{skip 8}магами Чёрного дракона.{06}{07}
+{skip 8}Мечтам императора приходил
+{skip 8}конец. {02} и его
+{skip 8}друзья пришли за головой
+{skip 8}Бернхардта.{06}{07}
 * Победа
 {skip 3}-{skip 2}Убить Бернхардта
 * Поражение
@@ -1466,19 +1475,19 @@ for Bernhardt's head.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 36}К{font0} легендарной Тьме{06}{07}
-All alone, the Descendants of Light
-cowered as though children
-hiding from a storm in their
-fort on the deserted isle.{06}{07}
-Knowing their end was near,
-they prepared to make one last
-stand against {02} and the
-coming forces of evil.{06}{07}
-However, they were
-surprised by {02}, who had
-come for their lives.{06}{07}
-The climax in the battle between
-light and dark is at hand.{06}{07}
+{skip 8}Оставшись одни, Потомки
+{skip 8}Света укрылись в крепости
+{skip 8}на пустынном острове,
+{skip 8}словно дети от грозы.{06}{07}
+{skip 8}Они знали, что конец близок.
+{skip 8}Впереди был последний
+{skip 8}бой. На них шёл {02}
+{skip 8}во главе сил зла.{06}{07}
+{skip 8}И всё же {02} застал
+{skip 8}их врасплох. Он пришёл
+{skip 8}убить их всех.{06}{07}
+{skip 8}Близился решающий миг
+{skip 8}в битве Света и Тьмы.{06}{07}
 * Победа
 {skip 3}-{skip 2}Убить всех врагов
 * Поражение
@@ -1487,20 +1496,20 @@ light and dark is at hand.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 45}П{font0}уть властелина{06}{07}
-Casting off the way of the light, the
-darkness, and imperial unification,
-{02} decided to follow his
-own road and become king.{06}{07}
-Using all their resources, the
-companions began to chase down
-fleeing imperials to pick apart their
-enemies one man at a time.{06}{07}
-Attempting to protect their Kaiser
-who had sustained serious injuries,
-the imperials were taken by surprise
-when {02} appeared.{06}{07}
-The road to becoming ruler
-of El Sallia begins here.{06}{07}
+{skip 8}{02} отверг и Свет,
+{skip 8}и Тьму, и власть Империи.
+{skip 8}Он решил идти своим путём
+{skip 8}и сам стать королём.{06}{07}
+{skip 8}Бросив все силы в погоню
+{skip 8}за бегущими имперцами,
+{skip 8}друзья решили расправиться
+{skip 8}с врагами поодиночке.{06}{07}
+{skip 8}Имперцы пытались
+{skip 8}спасти тяжело раненного
+{skip 8}императора, когда их застал
+{skip 8}врасплох {02}.{06}{07}
+{skip 8}Здесь начинался путь
+{skip 8}к власти над Эль-Саллией.{06}{07}
 * Победа
 {skip 3}-{skip 2}Победить Варгаса и
 {skip 10}Имельду за 20 ходов{06}{07}
@@ -1512,16 +1521,17 @@ of El Sallia begins here.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 29}П{font0}ламя Синего дракона{06}{07}
-Having been driven back by the
-attack, the imperial forces took
-refuge in Castle Velzeria--home
-of the Prince of Darkness, B{3a}ser.{06}{07}
-The companions arrived at Velzeria
-after scattering the troops of both
-General Vargas and General Imelda.{06}{07}
-But blocking the castle gates ahead
-were General Leon and the entire
-force of the Blue Dragon Knights.{06}{07}
+{skip 8}Отступая под натиском
+{skip 8}врага, имперцы нашли
+{skip 8}убежище в замке Вельзерия,
+{skip 8}обители князя Тьмы Бозела.{06}{07}
+{skip 8}Разгромив войска генералов
+{skip 8}Варгаса и Имельды, друзья
+{skip 8}подошли к Вельзерии.{06}{07}
+{skip 8}Но у ворот встал генерал
+{skip 8}Леон. С ним были все до
+{skip 8}единого рыцари Синего
+{skip 8}дракона.{06}{07}
 * Победа
 {skip 3}-{skip 2}Разбить всех врагов
 * Поражение
@@ -1530,21 +1540,21 @@ force of the Blue Dragon Knights.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 31}И{font0}мператор Бернхардт{06}{07}
-Having smashed Leon's resistance
-at the castle gate, the companions
-entered the castle to root out the
-Kaiser from his hiding place.{06}{07}
-Sitting on a throne not his own,
-Bernhardt's thoughts grew weary
-as he pondered what the future
-held for his great empire.{06}{07}
-The Kaiser wondered how history
-would regard him. A visionary, a
-mercenary, a failure or a butcher.{06}{07}
-Reflecting on the effects his
-quest had on the lives of everyday
-people in El Sallia, he began to
-regret the wars he had started.{06}{07}
+{skip 8}Сломив сопротивление
+{skip 8}Леона у ворот, друзья вошли
+{skip 8}в замок, чтобы выманить
+{skip 8}императора из укрытия.{06}{07}
+{skip 8}Сидя на чужом троне,
+{skip 8}Бернхардт томился тяжкими
+{skip 8}думами. Что ждёт его
+{skip 8}великую империю?{06}{07}
+{skip 8}Кем он войдёт в историю?
+{skip 8}Провидцем? Наёмником?
+{skip 8}Неудачником или палачом?{06}{07}
+{skip 8}Думая о том, чего стоила
+{skip 8}его мечта простым людям
+{skip 8}Эль-Саллии, он начал жалеть
+{skip 8}о развязанных им войнах.{06}{07}
 * Победа
 {skip 3}-{skip 2}Убить Бернхардта
 * Поражение
@@ -1553,24 +1563,24 @@ regret the wars he had started.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 62}Р{font0}уины Гайи{06}{07}
-Once the mightiest man in El Sallia,
-Kaiser Bernhardt breathed his
-last as a cave-in buried he and
-his empire in the pages of history{06}{07}
-Rid of his immediate rival,
-{02} turned his sights to
-the Army of Light.{06}{07}
-The companions tracked down
-the Army of Light to a ravine
-called "The Ruins of Gaia,"
-a site of immense power.{06}{07}
-The goddess of light, Lushiris,
-had ordered Jessica to defend
-the area at all costs.{06}{07}
-Cherie and her forces were left
-to close off the power of the
-ruins and prevent {02}
-from claiming it for himself.{06}{07}
+{skip 8}Под обломками замка погиб
+{skip 8}Бернхардт, некогда самый
+{skip 8}могущественный правитель
+{skip 8}Эль-Саллии. Империя пала.{06}{07}
+{skip 8}Избавившись от главного
+{skip 8}соперника, {02}
+{skip 8}обратил взор на армию
+{skip 8}Света.{06}{07}
+{skip 8}След армии Света привёл
+{skip 8}друзей в ущелье, где
+{skip 8}таилась великая сила. Это
+{skip 8}место звали руинами Гайи.{06}{07}
+{skip 8}Богиня Света Люширис
+{skip 8}велела Джессике любой
+{skip 8}ценой удержать ущелье.{06}{07}
+{skip 8}Шери и её войску поручили
+{skip 8}запечатать силу руин, чтобы
+{skip 8}ею не завладел {02}.{06}{07}
 * Победа
 {skip 3}-{skip 2}Разбить всех врагов
 {skip 3}-{skip 2}Пробудить силу руин{06}{07}
@@ -1582,20 +1592,20 @@ from claiming it for himself.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 59}Н{font0}овая слава{06}{07}
-Even the heavens above where
-Lushiris, the goddess of light, dwells
-have become a battlefield.{06}{07}
-Jessica broke the seal
-on Langrisser herself to take
-the forces of light up to the
-goddess' sublime realm.{06}{07}
-Before the sword's power can
-be stripped, {02} must
-defeat the goddess herself.{06}{07}
-The battle over Langrisser and
-the fate of El Sallia has finally
-spilt over into the realm of the
-gods from whence it all began.{06}{07}
+{skip 8}Полем битвы стали даже
+{skip 8}небеса, где обитала богиня
+{skip 8}Света Люширис.{06}{07}
+{skip 8}Джессика сама сняла печать
+{skip 8}с Лангриссера, чтобы
+{skip 8}перенести силы Света
+{skip 8}в небесную обитель богини.{06}{07}
+{skip 8}Пока меч не лишился силы,
+{skip 8}{02} должен был
+{skip 8}победить саму богиню.{06}{07}
+{skip 8}Битва за Лангриссер
+{skip 8}и судьбу Эль-Саллии
+{skip 8}перенеслась в мир богов,
+{skip 8}туда, где всё началось.{06}{07}
 * Победа
 {skip 3}-{skip 2}Убить Люширис
 * Поражение
@@ -1681,21 +1691,20 @@ gods from whence it all began.{06}{07}
 
 {font4}{skip 54}Сценарий {03}
 {font4}{skip 17}В{font0}даль, навстречу легенде{06}{07}
-The visage of the Castle Velzeria
-sent icy waves into the hearts
-of the company as they
-gazed on its gnarled form.{06}{07}
-Its walls were home to the
-blackest night--a darkness that
-would devour any passing light as
-thought it were a black hole.{06}{07}
-Deep within, B{3a}ser, the
-Prince of Darkness, tried to
-gather what little strength he had
-left for a battle to the end.{06}{07}
-The time for the last battle
-between humanity and the
-Demon Tribe is finally at hand ...{06}{07}
+{skip 8}При виде мрачных,
+{skip 8}искривлённых стен замка
+{skip 8}Вельзерия сердца друзей
+{skip 8}сковал ледяной ужас.{06}{07}
+{skip 8}За этими стенами царила
+{skip 8}непроглядная ночь. Словно
+{skip 8}бездонная пропасть, тьма
+{skip 8}поглощала каждый луч света.{06}{07}
+{skip 8}В глубине замка князь Тьмы
+{skip 8}Бозел собирал остатки сил,
+{skip 8}готовясь биться до конца.{06}{07}
+{skip 8}Настал час последней
+{skip 8}битвы между людьми
+{skip 8}и племенем демонов...{06}{07}
 * Победа
 {skip 3}-{skip 2}Убить Бозела
 * Поражение
