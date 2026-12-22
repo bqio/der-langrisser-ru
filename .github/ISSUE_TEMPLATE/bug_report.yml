@@ -1,0 +1,32 @@
+name: Сообщить об ошибке
+description: Ошибка перевода, обрезанный текст, проблема с графикой или сбой игры.
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Версия перевода
+      description: Укажите номер [релиза](https://github.com/bqio/der-langrisser-ru/releases), из которого вы скачали патч. Для собственной сборки укажите хеш коммита.
+      placeholder: "Например, 1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Где и что случилось?
+      description: Укажите путь и сценарий или название меню. Опишите, что вы сделали и что пошло не так. Если заметили ошибку в тексте, процитируйте реплику.
+      placeholder: "Например, в первом сценарии после выбора команды «Атака» последняя строка подсказки выходит за рамку."
+    validations:
+      required: true
+  - type: upload
+    id: screenshot
+    attributes:
+      label: Скриншот
+      description: Приложите снимок всего игрового экрана с ошибкой. Если игра вылетела, подойдёт снимок сообщения об ошибке или экрана перед сбоем.
+    validations:
+      required: true
+      accept: ".png,.jpg,.jpeg,.webp,.gif"
+  - type: input
+    id: emulator
+    attributes:
+      label: Эмулятор или консоль
+      description: Если игра зависает или графика отображается неправильно, укажите название и версию эмулятора или модель консоли.
