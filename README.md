@@ -1,5 +1,7 @@
 # Локализация Der Langrisser на русский язык
 
+**[Последний релиз](https://github.com/bqio/der-langrisser-ru/releases/latest)** · [Сообщить об ошибке](https://github.com/bqio/der-langrisser-ru/issues/new?template=bug_report.yml)
+
 ## [Прогресс перевода](PROGRESS.md) — 100 %
 
 ## Скриншоты
