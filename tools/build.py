@@ -171,6 +171,15 @@ def localize_result_banners(rom):
             raise ValueError(f"Unexpected sprite count for {word}")
         rom[count_at] = len(word)
 
+    # $06:8CDB regroups letters while $18F0 is set. $06:8D08 only flies
+    # them off once it clears. Keep both transitions and extend the timer
+    # for the last lower sprite: 4 frames per letter, then 3 per 8px step
+    # back to X=$58, plus 5 for state changes (63 / 70 frames total).
+    for offset, frames in ((0x30B59, 64), (0x30C40, 72)):
+        if not rom.startswith(bytes.fromhex("ee f0 18 a9 32 85 ce"), offset - 4):
+            raise ValueError("Unexpected result banner regroup timer")
+        rom[offset] = frames
+
     pointer = 0x40000 + 250 * 3
     if rom[pointer:pointer + 3] != bytes.fromhex("a2 95 06") or any(rom[address:address + len(data)]):
         raise ValueError("Unexpected result graphics pointer or occupied destination")
