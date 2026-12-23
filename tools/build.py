@@ -123,7 +123,23 @@ org $02b96c : lda #$00
     source.write_text(text, encoding="ascii")
 
 
-def localize_level_tiles(stage, rom):
+def localize_status_tiles(stage, rom):
+    # The treasury, shop and battle results shared the P in HP (now З).
+    # Use the separate P tile used by hired units, preserving palette and ОЗ.
+    for offset, pattern, index in (
+        (0x1817E, b"\x90\x00\x09\x0c\xff\xff", 2),
+        (0x1F693, b"\xa9\x09\x0c\x97\x08", 1),
+        (0xE799, b"\x16\x02\x09\x0c\xff\xff", 2),
+    ):
+        if not rom.startswith(pattern, offset):
+            raise ValueError(f"Unexpected currency tile at {offset:#x}")
+        rom[offset + index] = 0x28
+    # The assembler relocates a second copy of the battle results window.
+    summary = bytes.fromhex("fa ff 00 20 f9 ff 00 fb ff 16 02 09 0c ff ff")
+    if rom.count(summary, 0x200000, 0x208000) != 1:
+        raise ValueError("Missing or ambiguous currency tile in battle results")
+    rom[rom.index(summary, 0x200000, 0x208000) + 11] = 0x28
+
     # LV and MV share tile 07. In the Russian font it is Д, while 28
     # supplies Р independently of the HP tiles 08/09 (ОЗ).
     font = (stage / "resources/data/font8.bmp").read_bytes()
@@ -469,8 +485,21 @@ def prepare_windows(stage):
         # Magic and summon lists: backing area, frame and text width.
         ("039259", "0d", outer), ("03926d", "0d", outer), ("0392fb", "0b", inner),
         ("03981e", "0d", outer), ("039832", "0d", outer), ("0398c2", "0b", inner),
+        # Post-battle prompt, centered on the 32-tile screen.
+        ("01eae3", "0a", "08"), ("01eaeb", "0c", "10"), ("01ead7", "0c", "10"),
         ("03ba36", "0a", "0c"), ("03ba18", "0a", "0c"),
         ("03bb53", "0d", "0a"), ("03bb5b", "06", "0c"), ("03bb47", "06", "0c"),
+    ):
+        text = replace_once(text, f"org ${address} : lda #${old}",
+                            f"org ${address} : lda #${new}")
+    source.write_text(text, encoding="ascii")
+
+    source = stage / "resources/asm/text_b.asm"
+    text = source.read_text(encoding="ascii")
+    for address, old, new in (
+        # Both class change captions need 11 interior tiles.
+        ("02f3ef", "0a", "09"), ("02f3f7", "0c", "0d"), ("02f3e3", "0c", "0d"),
+        ("02f517", "07", "06"), ("02f51f", "0b", "0d"), ("02f50b", "0b", "0d"),
     ):
         text = replace_once(text, f"org ${address} : lda #${old}",
                             f"org ${address} : lda #${new}")
@@ -809,7 +838,7 @@ def main():
         run("xkas", f"resources/asm/{name}.asm", "build/dl.sfc")
     run("text12ins", "build/dl.sfc")
     patched = bytearray(dst.read_bytes())
-    localize_level_tiles(stage, patched)
+    localize_status_tiles(stage, patched)
     packed_font = (generated / "font-ru.bin").read_bytes()
     if any(baseline[font_address:font_address + len(packed_font)]):
         raise ValueError("The Russian dialogue font would overwrite existing ROM data")

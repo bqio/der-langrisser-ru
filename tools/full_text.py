@@ -4,7 +4,19 @@ import re
 import struct
 
 
-SAVE_CAPTIONS = {1, 88}
+UI_BANKS = {0, 1, 2, 3, 5, 83, 84, 85, 86, 87, 88}
+# One-based sc00 entry numbers, usable pixels after borders and cursor.
+UNIT_TYPES = range(104, 122)
+MENU_WIDTHS = {
+    1: 120, 2: 80, 3: 24, 4: 24, 5: 192, 6: 144, 7: 144, 8: 168,
+    9: 192, 10: 176, 14: 152, 49: 80, 62: 88, 63: 88, 64: 144,
+    67: 128, 74: 104, 76: 80, 77: 176, 78: 192, 80: 192, 81: 192,
+    82: 128, 83: 144, 84: 192, 85: 192, 86: 192, 87: 192, 88: 192,
+    89: 80, 90: 104, 101: 80, 102: 192, 103: 112,
+    **dict.fromkeys(UNIT_TYPES, 56),
+}
+ITEM_LABEL_WIDTH = 12 * 8
+HIRE_LABEL_WIDTH = 10 * 8
 # Both lists reserve one tile per border, 10px for the cursor and 2px of padding.
 MAGIC_WINDOW_TILES = 18
 MAGIC_LABEL_WIDTH = (MAGIC_WINDOW_TILES - 2) * 8 - 12
@@ -24,19 +36,28 @@ SHORT_LABELS = {
 }
 
 
-def font_widths(build, c_source):
+def encoded_widths(build, c_source):
     table = c_source.split("byte lookup_table[] = {")[1].split("};")[0]
     lookup = [int(value, 16) for value in re.findall(r"0x[0-9a-f]+", table)]
+    russian = (build / "font-ru.bin").read_bytes()[:len(ALPHABET)]
+    result = []
+    for bank in range(6):
+        widths = (build / f"fontv{bank}.bin").read_bytes()[:128]
+        result.append({i: widths[glyph] for i, glyph in enumerate(lookup, 10)}
+                      | dict(enumerate(russian, 0xA0)))
+    return result
+
+
+def font_widths(build, c_source):
     latin = {char: base + index for chars, base in (
         ("ABCDEFGHIJKLMNOPQRSTUVWXYZ", 0x0A), ("abcdefghijklmnopqrs", 0x24),
         ("tuvwxyz", 0x55), ("0123456789", 0x61), (".,!?'", 0x50),
         ("+:*/", 0x71),
     ) for index, char in enumerate(chars)}
     latin.update({" ": 0x5C, "-": 0x72, ":": 0x73, "*": 0x74, "/": 0x75, '"': 0x6B})
-    russian = dict(zip(ALPHABET, (build / "font-ru.bin").read_bytes()[:66], strict=True))
-    return [russian | {
-        char: widths[lookup[code - 10]] for char, code in latin.items()
-    } for widths in [(build / f"fontv{bank}.bin").read_bytes()[:128] for bank in range(6)]]
+    latin.update({char: code for code, char in enumerate(ALPHABET, 0xA0)})
+    return [{char: widths[code] for char, code in latin.items()}
+            for widths in encoded_widths(build, c_source)]
 
 
 def fit_script(text, fonts, limit, keep_rows):
@@ -92,13 +113,31 @@ def fit_script(text, fonts, limit, keep_rows):
     return "\n".join(rows).strip() + "\n\n"
 
 
+def window_width(script, entry):
+    if script == 0:
+        if entry in MAGIC_LABELS:
+            return MAGIC_LABEL_WIDTH
+        return MENU_WIDTHS.get(entry + 1, 166)
+    if script == 2 and entry < 37:
+        return ITEM_LABEL_WIDTH
+    if script == 83 and entry < 4:
+        return 80 if entry == 0 else 72
+    if script == 88 or (script == 84 and entry in (7, 8)):
+        return 160
+    if script == 86 and 6 <= entry < 86 and (entry - 6) % 4:
+        return 152
+    return 176 if script in {85, 86, 87} else 192
+
+
 def window_rows(script, entry):
     if script == 84:
         # Demo dialogue and starfield pages, then one line per scroll entry.
         return 4 if entry < 14 else 1
     if script == 86 and 6 <= entry < 86 and (entry - 6) % 4 != 0:
         return 1
-    if script == 0 and (entry in SAVE_CAPTIONS or entry in MAGIC_LABELS):
+    if script == 0 and (entry + 1 in MENU_WIDTHS or entry in MAGIC_LABELS):
+        return 1
+    if script in {1, 2, 83}:
         return 1
     if script in {86, 87, 88}:
         return 3
@@ -108,8 +147,6 @@ def window_rows(script, entry):
 def install_scripts(stage, translations, c_source):
     files = stage / "resources/scripts/en"
     fonts = font_widths(stage / "build", c_source)
-    raw_widths = c_source.split("byte line_width[] = {")[1].split("};")[0]
-    widths = [int(s) for s in re.findall(r"\d+", re.sub(r"//[^\n]*", "", raw_widths))]
     for path in sorted(translations.glob("sc[0-9][0-9].txt")):
         n = int(path.stem[2:])
         source = files / path.name
@@ -117,7 +154,6 @@ def install_scripts(stage, translations, c_source):
         reference = source.read_text(encoding="cp1251")
         if localized == reference:
             continue
-        goal = 176 if n in {86, 87} else 166 if n == 0 else widths[n] or 192
         original = reference.split("{end}")
         translated = localized.split("{end}")
         if len(original) != len(translated) or translated[-1].strip():
@@ -125,7 +161,7 @@ def install_scripts(stage, translations, c_source):
         shaped = []
         for index, (english, russian) in enumerate(zip(original[:-1], translated[:-1], strict=True)):
             magic_label = n == 0 and index in MAGIC_LABELS
-            if not magic_label and english.strip() == russian.strip():
+            if n not in {0, 1, 2, 83} and english.strip() == russian.strip():
                 shaped.append(english.lstrip("\n") + "{end}")
                 continue
             if n == 3 and index == 0 and "{03}" not in russian:
@@ -145,12 +181,8 @@ def install_scripts(stage, translations, c_source):
                 continue
             # Each quiz question is followed by three separate cursor rows.
             quiz_answer = n == 86 and 6 <= index < 86 and (index - 6) % 4 != 0
-            limit = 152 if quiz_answer else 80 if n == 0 and index in SAVE_CAPTIONS else goal
-            if n == 88 or (n == 84 and index in (7, 8)):
-                # Portrait windows in the opening scenes are narrower than the starfield.
-                limit = 160
+            limit = window_width(n, index)
             if magic_label:
-                limit = MAGIC_LABEL_WIDTH
                 if len(russian.strip().splitlines()) != 1 or "{07}" in russian:
                     raise ValueError(f"{source.name}:{index}: magic list requires a single line")
             if n in {86, 87} and not quiz_answer:
@@ -160,7 +192,7 @@ def install_scripts(stage, translations, c_source):
                 fitted = fit_script(russian.strip() + "{end}", fonts, limit,
                                     keep_rows=quiz_answer or n in {0, 1, 2, 83, 84, 88}).strip()
             except ValueError as error:
-                raise ValueError(f"{source.name}:{index}: {error}") from error
+                raise ValueError(f"{source.name}:{index + 1}: {error}") from error
             max_rows = window_rows(n, index)
             if max_rows is not None:
                 for page in fitted.split("{06}{07}"):
@@ -197,7 +229,7 @@ def encode_labels(stage, translations, glyph_widths, symbols):
             label = SHORT_LABELS.get(raw, raw).strip()
             if not label or any(c not in codes for c in label):
                 raise ValueError(f"{filename}: unsupported label {raw!r}")
-            if len(label) > 15 or sum(widths[c] for c in label) > 80:
+            if len(label) > 15 or sum(widths[c] for c in label) > HIRE_LABEL_WIDTH:
                 raise ValueError(f"{filename}: add a shorter label for {raw!r} in SHORT_LABELS")
             content.extend(codes[char] for char in label)
             content.append(0xFF)
@@ -207,8 +239,47 @@ def encode_labels(stage, translations, glyph_widths, symbols):
         (build / (filename + ".bin")).write_bytes(content)
 
 
+def verify_window_widths(bank, script, fonts):
+    """Measure final rows, including compiler-generated spacing and runtime inserts."""
+    data = iter(script)
+    entry = font = pixels = inserts = 0
+    for code in data:
+        if code in (0, 7, 8):
+            limit = window_width(bank, entry)
+            if pixels > limit:
+                raise ValueError(f"sc{bank:02}:{entry + 1}: compiled row {pixels}px exceeds {limit}px")
+            pixels = 0
+            if code != 8:
+                font = 0
+            if code == 0:
+                entry += 1
+                inserts = 0
+        elif code == 6:
+            continue
+        elif code == 0x9F:
+            pixels += next(data)
+        elif 0x90 <= code <= 0x95:
+            font = code - 0x90
+        elif code == 0x82:
+            pixels += 35  # Up to five digits.
+        elif code == 2:
+            number = entry + 1
+            if bank == 0 and number in {9, 10, 50, 51, 85, 86}:
+                pixels += ITEM_LABEL_WIDTH
+            elif bank == 0 and number == 61:
+                pixels += 100  # Class name.
+            elif bank == 0 and number == 64:
+                pixels += 67 if inserts == 0 else 56  # Affiliation and unit type.
+            else:
+                pixels += 64
+            inserts += 1
+        else:
+            pixels += fonts[font][code]
+
+
 def verify_scripts(stage, rom):
     build = stage / "build"
+    fonts = encoded_widths(build, (stage / "toolchain/custom/text12i.c").read_text())
     source = stage / "resources/scripts/en"
     pointers = (build / "sc.bin").read_bytes()
     if len(pointers) != 94 * 3:
@@ -220,6 +291,8 @@ def verify_scripts(stage, rom):
         pointer = int.from_bytes(pointers[3 * index:3 * index + 3], "little")
         if 0x120000 + pointer != offset or rom[offset:offset + len(script)] != script:
             raise ValueError(f"sc{index:02}: inconsistent ROM pointer or data")
+        if index in UI_BANKS:
+            verify_window_widths(index, script, fonts)
         file = source / f"sc{index:02}.txt"
         if file.exists():
             text = file.read_text(encoding="cp1251")

@@ -120,7 +120,7 @@
 
 {end}
 
-{skip 1}{font4}--{font0} {font4}И{font0}сполнительный продюсер {font4}--{end}
+{font4}--{font0} {font4}И{font0}сполнительный продюсер {font4}--{end}
 
 {skip 49}Мицуо Сибутани{end}
 
