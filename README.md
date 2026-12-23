@@ -1,6 +1,6 @@
 # Локализация Der Langrisser на русский язык
 
-**[Последний релиз](https://github.com/bqio/der-langrisser-ru/releases/latest)** · [Сообщить об ошибке](https://github.com/bqio/der-langrisser-ru/issues/new?template=bug_report.yml) · [Вопросы богини](GODDESS.md)
+**[Последний релиз](https://github.com/bqio/der-langrisser-ru/releases/latest)** · [Сообщить об ошибке](https://github.com/bqio/der-langrisser-ru/issues/new?template=bug_report.yml) · [Вопросы богини](GODDESS.md) · [Развитие классов](CLASSES.md)
 
 ## [Прогресс перевода](PROGRESS.md) — 100 %
 
