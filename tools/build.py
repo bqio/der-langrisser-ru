@@ -123,6 +123,61 @@ org $02b96c : lda #$00
     source.write_text(text, encoding="ascii")
 
 
+def localize_result_banners(rom):
+    # Victory and defeat share block 250, two rows of eight 16x32 sprites.
+    slots = "ЦСЕИАГНОПКЧЙРД"
+    glyphs = (ROOT / "assets/result-tiles.txt").read_text(encoding="utf8").strip().split("\n\n")
+    planes = [bytearray(1024) for _ in range(4)]
+    for index, (letter, block) in enumerate(zip(slots, glyphs, strict=True)):
+        name, *rows = block.splitlines()
+        if name != letter or len(rows) != 24 or any(len(row) != 16 for row in rows):
+            raise ValueError(f"Invalid result sprite {letter}")
+        for y, row in enumerate(rows):
+            for x, pixel in enumerate(row):
+                tile = index // 8 * 64 + index % 8 * 2 + y // 8 * 16 + x // 8
+                color = 0 if pixel == "." else int(pixel, 16)
+                for bit, plane in enumerate(planes):
+                    if color & (1 << bit):
+                        plane[tile * 8 + y % 8] |= 0x80 >> (x % 8)
+
+    # Literal runs in the native graphics format, terminated per plane.
+    data = bytearray.fromhex("00 10 08")
+    for plane in planes:
+        for start in range(0, len(plane), 128):
+            data.extend(b"\x9f\x7f" + plane[start:start + 128])
+        data.append(0)
+
+    # Keep the animation loops and their eight-pixel movement steps.
+    # Relocate the tile and destination X tables to fit both longer second rows.
+    address = 0x215000  # $42:D000
+
+    def install_table(offset, old, values):
+        if rom[offset - 1:offset + 3] != struct.pack("<BHB", 0xBF, old, 6):
+            raise ValueError("Unexpected result banner table reference")
+        struct.pack_into("<HB", rom, offset, 0xD000 + len(data), 0x42)
+        data.extend(values)
+
+    for word, tiles_at, positions_at, old_tiles, old_x, count_at, original_count in (
+        ("СЦЕНАРИЙ", 0x30AD4, 0x30ADA, 0x8B78, 0x8B85, 0x30AF2, 8),
+        ("ПРОЙДЕН", 0x30B0F, 0x30B15, 0x8B80, 0x8B8D, 0x30B2D, 5),
+        ("ИГРА", 0x30BC3, 0x30BC9, 0x8C5F, 0x8C67, 0x30BE1, 4),
+        ("ОКОНЧЕНА", 0x30BFE, 0x30C04, 0x8C63, 0x8C6B, 0x30C1C, 4),
+    ):
+        indices = [slots.index(char) for char in word]
+        install_table(tiles_at, old_tiles, [i // 8 * 64 + i % 8 * 2 for i in indices])
+        left = 128 - 8 * len(word)
+        install_table(positions_at, old_x, range(left, 256 - left, 16))
+        if rom[count_at - 1:count_at + 1] != bytes((0xE0, original_count)):
+            raise ValueError(f"Unexpected sprite count for {word}")
+        rom[count_at] = len(word)
+
+    pointer = 0x40000 + 250 * 3
+    if rom[pointer:pointer + 3] != bytes.fromhex("a2 95 06") or any(rom[address:address + len(data)]):
+        raise ValueError("Unexpected result graphics pointer or occupied destination")
+    rom[pointer:pointer + 3] = (address - 0x40000).to_bytes(3, "little")
+    rom[address:address + len(data)] = data
+
+
 def localize_status_tiles(stage, rom):
     # The treasury, shop and battle results shared the P in HP (now З).
     # Use the separate P tile used by hired units, preserving palette and ОЗ.
@@ -899,6 +954,7 @@ def main():
     run("text12ins", "build/dl.sfc")
     patched = bytearray(dst.read_bytes())
     localize_status_tiles(stage, patched)
+    localize_result_banners(patched)
     packed_font = (generated / "font-ru.bin").read_bytes()
     if any(baseline[font_address:font_address + len(packed_font)]):
         raise ValueError("The Russian dialogue font would overwrite existing ROM data")
