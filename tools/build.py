@@ -476,6 +476,65 @@ org $5e8000""")
     source.write_text(text, encoding="ascii")
 
 
+def prepare_save_screen(stage):
+    # The between-scenario screen loads a private list of 8x16 glyphs.
+    # Each label indexes the top and bottom 8x8 halves separately.
+    labels = (
+        ("save", " Запись ", 8),
+        ("load", "Загрузка", 8),
+        ("next", "След. сценарий", 14),
+        ("resume", "Продолжить", 12),
+        ("scenario", "Сценарий", 8),
+        ("nodata", " Нет данных", 18),
+        ("broken", " Данные повреждены", 18),
+        ("skip", "Проп.", 6),
+    )
+    source = stage / "resources/asm/text_b.asm"
+    text = source.read_text(encoding="ascii")
+    path = stage / "build/font16.bin"
+    font = bytearray(path.read_bytes())
+    chars = sorted(set("".join(label for _, label, _ in labels)) - {" "})
+    glyphs = fixed_glyphs(ROOT / "assets/fixed-6x13.bdf", 13, chars)
+    # Keep the original Latin alphabet for other lists, including the X
+    # marker, and leave the numeric slots 53..62 intact.
+    slots = list(range(63))
+    codes = {" ": 0}
+    for slot, char in enumerate(chars, 1):
+        index = 324 + slot - 1
+        start = index * 32
+        if slot >= 50 or start + 32 > len(font) or any(font[start:start + 32]):
+            raise ValueError("No free save screen glyph slot")
+        points = {(x + 1, y + 1) for x, y in glyphs[char]}
+        font[start:start + 32] = tiles(points, 8, 16)
+        slots[slot] = index
+        codes[char] = slot * 2
+    path.write_bytes(font)
+
+    def tile_list(indices):
+        return "tile_list:\n" + "".join(
+            "  dw " + ",".join(f"${i:04x}" for i in indices[p:p + 16]) + "\n"
+            for p in range(0, len(indices), 16))
+
+    text = replace_once(text, tile_list(range(63)), tile_list(slots))
+    for name, label, width in labels:
+        if len(label) > width:
+            raise ValueError(f"Save screen label exceeds {width} tiles: {label}")
+        for half in (0, 1):
+            joined = name in {"broken", "nodata"}
+            suffix = "" if joined else str(half) + ("a" if name == "scenario" else "")
+            prefix = f"t_{name}{suffix}:\n"
+            row = half if joined else 0
+            rows = text.split(prefix)[1].splitlines()[:row + 1]
+            original = prefix + "\n".join(rows)
+            previous = rows[row].split(",")
+            if len(previous) != width + (not joined):
+                raise ValueError(f"Unexpected save screen layout for {name}")
+            values = [f"${codes[c] + half:02x}" for c in label.ljust(width)]
+            rows[row] = "  db " + ",".join(values + previous[width:])
+            text = replace_once(text, original, prefix + "\n".join(rows))
+    source.write_text(text, encoding="ascii")
+
+
 def prepare_windows(stage):
     source = stage / "resources/asm/window.asm"
     text = source.read_text(encoding="ascii")
@@ -826,6 +885,7 @@ def main():
     run("dcconv")
     small_widths = write_fonts(stage)
     prepare_windows(stage)
+    prepare_save_screen(stage)
     install_scripts(stage, TRANSLATIONS, (stage / "toolchain/custom/text12i.c").read_text())
     symbols = {c: NAME_SYMBOL_SHORT + NAME_SYMBOLS.index(c) for c in ".-"}
     encode_labels(stage, TRANSLATIONS, small_widths, symbols)

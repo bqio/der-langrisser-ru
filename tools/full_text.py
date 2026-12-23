@@ -243,8 +243,13 @@ def verify_window_widths(bank, script, fonts):
     """Measure final rows, including compiler-generated spacing and runtime inserts."""
     data = iter(script)
     entry = font = pixels = inserts = 0
+    first_line = True
     for code in data:
         if code in (0, 7, 8):
+            # The game appends sc00 #60 directly to the spell name.
+            if bank == 0 and entry == 59 and first_line and (code != 8 or pixels > 1):
+                raise ValueError("sc00:60: expected a leading line break after the spell")
+            first_line = code == 0
             limit = window_width(bank, entry)
             if pixels > limit:
                 raise ValueError(f"sc{bank:02}:{entry + 1}: compiled row {pixels}px exceeds {limit}px")
